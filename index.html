@@ -1026,30 +1026,27 @@
               <h2>El mercado de agentes: precio, licencia y quién corre qué</h2>
               <ul class="slide-list">
                 <li>
-                  <strong>El benchmark de referencia se rompió:</strong> OpenAI
-                  auditó las 138 tareas más difíciles (27,6%) de <abbr title="Software Engineering Benchmark (punto de referencia de ingeniería de software)">SWE-bench</abbr> Verified,
-                  halló tests o enunciados defectuosos en el 59,4% y dejó de
-                  reportarlo; <abbr title="Generative Pre-trained Transformer (transformador preentrenado generativo)">GPT</abbr>-6 Sol salió sin esa cifra <cite class="cite-multi"><span>(Jimenez et al., 2024;</span> <span>OpenAI, 2026)</span></cite>.
+                  <strong>El benchmark se rompió:</strong> OpenAI halló
+                  defectos en el 59,4% de las 138 tareas más difíciles de
+                  <abbr title="Software Engineering Benchmark (punto de referencia de ingeniería de software)">SWE-bench</abbr> Verified y dejó de reportarlo <cite class="cite-multi"><span>(Jimenez et al., 2024;</span> <span>OpenAI, 2026)</span></cite>.
                 </li>
                 <li>
-                  <strong>Sin cifra comparable, quedan los hechos duros:</strong>
-                  precio por token, licencia y qué harness corre qué modelo <cite class="cite-multi"><span>(Alibaba Cloud, 2026;</span> <span>Anthropic, s. f.-a;</span> <span>DeepSeek, s. f.;</span> <span>OpenAI, s. f.-a, s. f.-b)</span></cite>.
+                  <strong>Tres niveles:</strong> Claude Code es
+                  propietario y oficialmente solo corre Claude <cite>(Anthropic, s. f.-a, s. f.-b)</cite>;
+                  el <abbr title="Command-Line Interface (interfaz de línea de comandos)">CLI</abbr> de Codex es Apache-2.0 y admite otros proveedores <cite>(OpenAI, s. f.-a, s. f.-b)</cite>;
+                  OpenCode y Pi son <abbr title="Massachusetts Institute of Technology (institución que da nombre a la licencia MIT)">MIT</abbr> y agnósticos <cite class="cite-multi"><span>(Anomaly, s. f.-a, s. f.-b;</span> <span>Earendil, s. f.)</span></cite>.
                 </li>
                 <li>
-                  <strong>Pagos y cerrados:</strong> Claude Code (Anthropic) y
-                  Codex (OpenAI) —harness propio y modelo propietario, por
-                  suscripción o consumo. <strong>Abiertos:</strong> OpenCode
-                  —open source, más de 200 proveedores con tu propia llave.
+                  <strong>Otros:</strong> cerrados, Antigravity y Copilot <abbr title="Command-Line Interface (interfaz de línea de comandos)">CLI</abbr>;
+                  abiertos, Gemini <abbr title="Command-Line Interface (interfaz de línea de comandos)">CLI</abbr>, Qwen Code, Cline y Goose <cite class="cite-multi"><span>(Agentic AI Foundation, s. f.;</span> <span>Cline, s. f.;</span> <span>GitHub, s. f.;</span> <span>Google, s. f.-a, s. f.-b;</span> <span>Qwen Team, s. f.)</span></cite>.
                 </li>
                 <li>
-                  <strong>La brecha hoy se mide en precio:</strong> de $4 por
-                  millón de tokens de entrada (Claude Opus 5.5) a $0,30
-                  (DeepSeek-V4.1-Flash, <abbr title="Massachusetts Institute of Technology (institución que da nombre a la licencia MIT)">MIT</abbr>, tarifa pico) y $0,10 (<abbr title="Generative Pre-trained Transformer (transformador preentrenado generativo)">GPT</abbr>-6 Luna).
+                  <strong>La mayor brecha de precio, 40× en entrada, separa a
+                  dos cerrados:</strong> Claude Opus 5.5 ($4) y <abbr title="Generative Pre-trained Transformer (transformador preentrenado generativo)">GPT</abbr>-6 Luna ($0,10) <cite class="cite-multi"><span>(Anthropic, s. f.-c;</span> <span>DeepSeek, s. f.-a, s. f.-b;</span> <span>Moonshot AI, s. f.-a, s. f.-b;</span> <span>OpenAI, s. f.-c, s. f.-d;</span> <span>Z.ai, s. f.-a, s. f.-b)</span></cite>.
                 </li>
                 <li>
                   <strong>La decisión es de arquitectura:</strong> ya en 2025 un
-                  modelo abierto razonó al nivel de los cerrados de su generación <cite>(Guo et al., 2025)</cite>;
-                  lo que se elige es qué modelo conviene para cada tarea del ciclo.
+                  modelo abierto razonó al nivel de los cerrados de su generación <cite>(Guo et al., 2025)</cite>.
                 </li>
               </ul>
             </div>
@@ -1059,36 +1056,42 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Comparacion de agentes de codigo pagos y cerrados (Claude Code de Anthropic, Codex de OpenAI) frente a los abiertos (OpenCode, harness open source con mas de 200 proveedores y llave propia). Debajo, el precio oficial de API por millon de tokens de entrada y salida al 1 de diciembre de 2026: GPT-6 Sol de OpenAI 2 y 10 dolares (GPT-6 Luna 0,10 y 0,50), Claude Opus 5.5 de Anthropic 4 y 20, Kimi K3 de Moonshot 3 y 15 (tarifa de Alibaba Model Studio), qwen3-coder-flash de Alibaba 0,30 y 1,50, y DeepSeek-V4.1-Flash con licencia MIT 0,30 y 1,20 en tarifa pico. Hasta cuarenta veces de diferencia en precio de entrada entre el modelo mas caro y el mas barato"
+                aria-label="Agentes de codigo en tres niveles. Propietario: Claude Code de Anthropic, codigo cerrado y oficialmente solo modelos Claude; tambien Antigravity y Copilot CLI. CLI abierto: Codex de OpenAI, CLI Apache-2.0 que usa OpenAI por defecto y admite otros proveedores; tambien Gemini CLI y Qwen Code. Abierto y agnostico: OpenCode y Pi, licencia MIT, gratis, mas de 200 proveedores y modelos locales; tambien Cline y Goose. Debajo, el precio oficial de API por millon de tokens de entrada y salida al 1 de diciembre de 2026: GPT-6.2 Sol de OpenAI 2 y 10 dolares (GPT-6 Luna 0,10 y 0,50) y Claude Opus 5.5 de Anthropic 4 y 20, ambos cerrados; con pesos descargables, Kimi K3 de Moonshot AI 3 y 15 y GLM-5.3 de Z.ai 1,40 y 4,40, con licencias propias, y DeepSeek-V4.1-Flash, licencia MIT, 0,30 y 1,20 en tarifa pico. Hasta cuarenta veces de diferencia en precio de entrada entre dos modelos cerrados, Opus 5.5 y GPT-6 Luna; unas trece veces entre Opus y DeepSeek en tarifa pico. Oficialmente, Claude Code solo corre Claude; Codex, OpenCode y Pi aceptan otros"
               >
                 <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">AGENTES DE CÓDIGO EN EL MERCADO</text>
-                <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">tarifas oficiales de API · 1 de diciembre de 2026</text>
+                <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">licencia, modelos y tarifas oficiales de API · 1 de diciembre de 2026</text>
 
-                <text x="140" y="54" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="600" letter-spacing="1">PAGOS / CERRADOS</text>
-                <text x="380" y="54" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="600" letter-spacing="1">GRATUITOS / ABIERTOS</text>
+                <text x="94" y="52" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="600" letter-spacing="1">PROPIETARIO</text>
+                <rect x="16" y="60" width="156" height="94" rx="9" fill="#EDF1F7" stroke="#7189B8" stroke-width="1.4" />
+                <text x="94" y="80" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="700">Claude Code</text>
+                <text x="94" y="95" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">Anthropic · código cerrado</text>
+                <text x="94" y="111" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="7.5">oficialmente solo modelos Claude</text>
+                <line x1="30" y1="122" x2="158" y2="122" stroke="#B8C2D0" stroke-width="0.8" />
+                <text x="94" y="138" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5" font-style="italic">también: Antigravity · Copilot CLI</text>
 
-                <rect x="40" y="64" width="200" height="42" rx="9" fill="#EDF1F7" stroke="#4E93B0" stroke-width="1.4" />
-                <text x="140" y="83" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="700">Claude Code</text>
-                <text x="140" y="98" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">Anthropic · suscripción o API</text>
+                <text x="260" y="52" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="600" letter-spacing="1">CLI ABIERTO</text>
+                <rect x="182" y="60" width="156" height="94" rx="9" fill="#EAF3F6" stroke="#4E93B0" stroke-width="1.4" />
+                <text x="260" y="80" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="700">Codex</text>
+                <text x="260" y="95" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">OpenAI · CLI Apache-2.0</text>
+                <text x="260" y="111" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="7.5">OpenAI por defecto; admite otros</text>
+                <line x1="196" y1="122" x2="324" y2="122" stroke="#B8C2D0" stroke-width="0.8" />
+                <text x="260" y="138" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5" font-style="italic">también: Gemini CLI · Qwen Code</text>
 
-                <rect x="40" y="112" width="200" height="42" rx="9" fill="#EDF1F7" stroke="#7189B8" stroke-width="1.4" />
-                <text x="140" y="131" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="700">Codex</text>
-                <text x="140" y="146" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">OpenAI · suscripción o API</text>
-
-                <rect x="280" y="64" width="200" height="42" rx="9" fill="#E4EFD3" stroke="#66862E" stroke-width="1.4" />
-                <text x="380" y="83" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="700">OpenCode</text>
-                <text x="380" y="98" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">harness open source</text>
-
-                <rect x="280" y="112" width="200" height="42" rx="9" fill="#E4EFD3" stroke="#66862E" stroke-width="1.4" />
-                <text x="380" y="129" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="700">+200 proveedores (BYOK)</text>
-                <text x="380" y="144" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">DeepSeek · Qwen · Kimi · GLM</text>
+                <text x="426" y="52" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="600" letter-spacing="1">ABIERTO Y AGNÓSTICO</text>
+                <rect x="348" y="60" width="156" height="94" rx="9" fill="#E4EFD3" stroke="#66862E" stroke-width="1.4" />
+                <text x="426" y="80" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="700">OpenCode · Pi</text>
+                <text x="426" y="95" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">MIT · gratis (pagas el modelo)</text>
+                <text x="426" y="111" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="7.5">+200 proveedores y modelos locales</text>
+                <line x1="362" y1="122" x2="490" y2="122" stroke="#B8C2D0" stroke-width="0.8" />
+                <text x="426" y="138" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5" font-style="italic">también: Cline · Goose</text>
 
                 <line x1="16" y1="168" x2="504" y2="168" stroke="#B8C2D0" stroke-width="1" />
                 <text x="16" y="184" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">¿QUÉ CUESTAN? (ENTRADA / SALIDA POR M TOK)</text>
+                <text x="504" y="184" text-anchor="end" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5" font-style="italic">pesos descargables →</text>
 
-                <!-- GPT-6 Sol/Luna -->
+                <!-- GPT-6.2 Sol / GPT-6 Luna -->
                 <rect x="28" y="196" width="88" height="84" rx="8" fill="#F4F7FA" stroke="#A8781A" stroke-width="1.3" />
-                <text x="72" y="212" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">GPT-6 Sol</text>
+                <text x="72" y="212" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">GPT-6.2 Sol</text>
                 <text x="72" y="230" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">OpenAI · cerrado</text>
                 <text x="72" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$2 / $10</text>
                 <text x="72" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">Luna: $0,10 / $0,50</text>
@@ -1098,7 +1101,7 @@
                 <text x="166" y="212" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">Claude Opus 5.5</text>
                 <text x="166" y="230" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">Anthropic · cerrado</text>
                 <text x="166" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$4 / $20</text>
-                <text x="166" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">frontier</text>
+                <text x="166" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">gama alta</text>
 
                 <line x1="216" y1="210" x2="216" y2="266" stroke="#B8C2D0" stroke-width="1" stroke-dasharray="3 3" />
 
@@ -1107,25 +1110,25 @@
                 <text x="266" y="212" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">Kimi K3</text>
                 <text x="266" y="230" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">Moonshot AI</text>
                 <text x="266" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$3 / $15</text>
-                <text x="266" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">vía Alibaba Cloud</text>
+                <text x="266" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">licencia propia</text>
 
-                <!-- qwen3-coder-flash -->
+                <!-- GLM-5.3 -->
                 <rect x="316" y="196" width="88" height="84" rx="8" fill="#F4F7FA" stroke="#4E8F82" stroke-width="1.3" />
-                <text x="360" y="212" text-anchor="middle" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="8.5" font-weight="700">qwen3-coder-flash</text>
-                <text x="360" y="230" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">Alibaba</text>
-                <text x="360" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$0,30 / $1,50</text>
-                <text x="360" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">hasta 32K tokens</text>
+                <text x="360" y="212" text-anchor="middle" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">GLM-5.3</text>
+                <text x="360" y="230" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">Z.ai</text>
+                <text x="360" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$1,40 / $4,40</text>
+                <text x="360" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">licencia propia</text>
 
                 <!-- DeepSeek-V4.1-Flash -->
                 <rect x="410" y="196" width="88" height="84" rx="8" fill="#F4F7FA" stroke="#B86F24" stroke-width="1.3" />
                 <text x="454" y="212" text-anchor="middle" fill="#9A5B12" font-family="Space Grotesk,sans-serif" font-size="8" font-weight="700">DeepSeek-V4.1-Flash</text>
                 <text x="454" y="230" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">DeepSeek</text>
                 <text x="454" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$0,30 / $1,20</text>
-                <text x="454" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">MIT · pico (valle −50%)</text>
+                <text x="454" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">MIT · pico (valle −50%)</text>
 
                 <text x="260" y="300" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">hasta 40× de diferencia en precio de entrada</text>
-                <text x="260" y="316" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8">precio de entrada / salida por millón de tokens, según tarifa oficial de cada proveedor</text>
-                <text x="260" y="336" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9">Claude Code y Codex corren los cerrados; OpenCode puede correr cualquiera</text>
+                <text x="260" y="316" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8">entre dos cerrados (Opus 5.5 y GPT-6 Luna); Opus frente a DeepSeek (MIT): ≈13× en pico</text>
+                <text x="260" y="336" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9">Oficialmente, Claude Code solo corre Claude; Codex, OpenCode y Pi aceptan otros</text>
               </svg>
             </figure>
           </article>
@@ -2561,7 +2564,7 @@
                 <li>
                   <strong>Hipótesis:</strong> −40 % a −80 % en tokens por tarea,
                   según el tamaño del proyecto; la caché solo abarata el
-                  prefijo repetido, no reduce tokens <cite>(Anthropic, s. f.-b)</cite>. Se
+                  prefijo repetido, no reduce tokens <cite>(Anthropic, s. f.-d)</cite>. Se
                   validará con un A/B real.
                 </li>
               </ul>
@@ -3898,23 +3901,46 @@
           >
             <div class="slide-content">
               <p class="slide-kicker">41 &middot; Fuentes</p>
-              <h2>Fuentes (1/2)</h2>
+              <h2>Fuentes (1/3)</h2>
               <ul class="slide-list slide-references">
                 <li>
-                  Alibaba Cloud. (2026, 1 de diciembre). <em>Alibaba Cloud Model Studio:
-                  Model invocation pricing</em>. Recuperado el 1 de diciembre de 2026, de
-                  <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing"
-                    >https://www.alibabacloud.com/&hellip;</a
+                  Agentic AI Foundation. (s. f.). <em>goose</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/aaif-goose/goose"
+                    >https://github.com/aaif-goose/goose</a
                   >
                 </li>
                 <li>
-                  Anthropic. (s. f.-a). <em>Pricing</em>. Claude Platform Docs. Recuperado el 1 de diciembre de 2026, de
+                  Anomaly. (s. f.-a). <em>opencode</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/anomalyco/opencode"
+                    >https://github.com/anomalyco/opencode</a
+                  >
+                </li>
+                <li>
+                  Anomaly. (s. f.-b). <em>OpenCode: The open source coding agent for any model</em>. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://opencode.ai/"
+                    >https://opencode.ai/</a
+                  >
+                </li>
+                <li>
+                  Anthropic. (s. f.-a). <em>claude-code</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/anthropics/claude-code"
+                    >https://github.com/anthropics/claude-code</a
+                  >
+                </li>
+                <li>
+                  Anthropic. (s. f.-b). <em>Other <abbr title="Large Language Model (modelo de lenguaje grande)">LLM</abbr> gateways</em>. Claude Code Docs. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://code.claude.com/docs/en/llm-gateway"
+                    >https://code.claude.com/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Anthropic. (s. f.-c). <em>Pricing</em>. Claude Platform Docs. Recuperado el 1 de diciembre de 2026, de
                   <a href="https://platform.claude.com/docs/en/about-claude/pricing"
                     >https://platform.claude.com/&hellip;</a
                   >
                 </li>
                 <li>
-                  Anthropic. (s. f.-b). <em>Prompt caching</em>. Claude Platform Docs.
+                  Anthropic. (s. f.-d). <em>Prompt caching</em>. Claude Platform Docs.
                   Precio de lectura de caché (&asymp;0,1&times; en general; 0,05&times;
                   en Claude Opus 5.5): reduce el costo del prefijo repetido, no la
                   cantidad de tokens. Recuperado el 1 de diciembre de 2026, de
@@ -3949,6 +3975,12 @@
                   >
                 </li>
                 <li>
+                  Cline. (s. f.). <em>cline</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/cline/cline"
+                    >https://github.com/cline/cline</a
+                  >
+                </li>
+                <li>
                   DeBellis, D., Storer, K., Harvey, N., Beane, M., Edwards, R.,
                   Fraser, E., Good, B., Kalliamvakou, E., Kim, G., Maxwell, E.,
                   D&rsquo;Angelo, S., Inman, S., Murillo, A., &amp; Villalba, D.
@@ -3959,7 +3991,13 @@
                   >
                 </li>
                 <li>
-                  DeepSeek. (s. f.). <em>Models &amp; pricing</em>. DeepSeek API Docs.
+                  DeepSeek. (s. f.-a). <em>DeepSeek-V4.1-Flash</em> [Modelo]. Hugging Face. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+                    >https://huggingface.co/deepseek-ai/&hellip;</a
+                  >
+                </li>
+                <li>
+                  DeepSeek. (s. f.-b). <em>Models &amp; pricing</em>. DeepSeek API Docs.
                   Recuperado el 1 de diciembre de 2026, de
                   <a href="https://api-docs.deepseek.com/quick_start/pricing"
                     >https://api-docs.deepseek.com/&hellip;</a
@@ -3972,6 +4010,26 @@
                   revisado por pares.
                   <a href="https://ai.engineer/talks/tbDDYKRFjhk-ai-developer-productivity"
                     >https://ai.engineer/talks/&hellip;</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="41"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">42 &middot; Fuentes</p>
+              <h2>Fuentes (2/3)</h2>
+              <ul class="slide-list slide-references">
+                <li>
+                  Earendil. (s. f.). <em>pi</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/earendil-works/pi"
+                    >https://github.com/earendil-works/pi</a
                   >
                 </li>
                 <li>
@@ -4001,6 +4059,24 @@
                   >
                 </li>
                 <li>
+                  GitHub. (s. f.). <em>copilot-cli</em> [Software]. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/github/copilot-cli"
+                    >https://github.com/github/copilot-cli</a
+                  >
+                </li>
+                <li>
+                  Google. (s. f.-a). <em>gemini-cli</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/google-gemini/gemini-cli"
+                    >https://github.com/google-gemini/gemini-cli</a
+                  >
+                </li>
+                <li>
+                  Google. (s. f.-b). <em>Google Antigravity: Terms of service</em>. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://antigravity.google/terms"
+                    >https://antigravity.google/terms</a
+                  >
+                </li>
+                <li>
                   Guo, D., Yang, D., Zhang, H., Song, J., Wang, P., Zhu, Q.,
                   Xu, R., Zhang, R., Ma, S., Bi, X., Zhang, X., Yu, X., Wu, Y.,
                   Wu, Z. F., Gou, Z., Shao, Z., Li, Z., Gao, Z., Liu, A.,
@@ -4021,20 +4097,6 @@
                     >https://doi.org/10.1145/3695988</a
                   >
                 </li>
-              </ul>
-            </div>
-          </article>
-
-          <article
-            class="slide is-wide"
-            data-index="41"
-            data-module="5"
-            data-tone="blue"
-          >
-            <div class="slide-content">
-              <p class="slide-kicker">42 &middot; Fuentes</p>
-              <h2>Fuentes (2/2)</h2>
-              <ul class="slide-list slide-references">
                 <li>
                   Huang, H., Jaisri, P., Shimizu, S., Chen, L., Nakashima, S.,
                   &amp; Rodríguez-Pérez, G. (2026). <em>More code, less
@@ -4072,14 +4134,52 @@
                   >
                 </li>
                 <li>
-                  OpenAI. (s. f.-a). <em>GPT-6 Luna</em>. Recuperado el 1 de diciembre de 2026, de
+                  Moonshot AI. (s. f.-a). <em>Kimi-K3</em> [Modelo]. Hugging Face. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://huggingface.co/moonshotai/Kimi-K3"
+                    >https://huggingface.co/moonshotai/Kimi-K3</a
+                  >
+                </li>
+                <li>
+                  Moonshot AI. (s. f.-b). <em>Model inference pricing</em>. Kimi API Platform. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://platform.kimi.ai/docs/pricing/chat"
+                    >https://platform.kimi.ai/&hellip;</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="42"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">43 &middot; Fuentes</p>
+              <h2>Fuentes (3/3)</h2>
+              <ul class="slide-list slide-references">
+                <li>
+                  OpenAI. (s. f.-a). <em>Advanced configuration</em>. ChatGPT Learn. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://learn.chatgpt.com/docs/config-file/config-advanced"
+                    >https://learn.chatgpt.com/&hellip;</a
+                  >
+                </li>
+                <li>
+                  OpenAI. (s. f.-b). <em>codex</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/openai/codex"
+                    >https://github.com/openai/codex</a
+                  >
+                </li>
+                <li>
+                  OpenAI. (s. f.-c). <em>GPT-6 Luna</em>. Recuperado el 1 de diciembre de 2026, de
                   <a href="https://developers.openai.com/api/docs/models/gpt-6-luna"
                     >https://developers.openai.com/&hellip;</a
                   >
                 </li>
                 <li>
-                  OpenAI. (s. f.-b). <em>GPT-6 Sol</em>. Recuperado el 1 de diciembre de 2026, de
-                  <a href="https://developers.openai.com/api/docs/models/gpt-6-sol"
+                  OpenAI. (s. f.-d). <em>GPT-6.2 Sol</em>. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://developers.openai.com/api/docs/models/gpt-6.2-sol"
                     >https://developers.openai.com/&hellip;</a
                   >
                 </li>
@@ -4109,6 +4209,12 @@
                   en el GitHub Blog el 7 de septiembre de 2022.
                   <a href="https://doi.org/10.48550/arXiv.2302.06590"
                     >https://doi.org/10.48550/arXiv.2302.06590</a
+                  >
+                </li>
+                <li>
+                  Qwen Team. (s. f.). <em>qwen-code</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/QwenLM/qwen-code"
+                    >https://github.com/QwenLM/qwen-code</a
                   >
                 </li>
                 <li>
@@ -4153,6 +4259,18 @@
                   Science</em>, <em>18</em>(6), Artículo 186345.
                   <a href="https://doi.org/10.1007/s11704-024-40231-1"
                     >https://doi.org/10.1007/s11704-024-40231-1</a
+                  >
+                </li>
+                <li>
+                  Z.ai. (s. f.-a). <em>GLM-5.3</em> [Modelo]. Hugging Face. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://huggingface.co/zai-org/GLM-5.3"
+                    >https://huggingface.co/zai-org/GLM-5.3</a
+                  >
+                </li>
+                <li>
+                  Z.ai. (s. f.-b). <em>Pricing</em>. Z.ai Developer Document. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://docs.z.ai/guides/overview/pricing"
+                    >https://docs.z.ai/&hellip;</a
                   >
                 </li>
               </ul>
