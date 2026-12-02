@@ -924,6 +924,15 @@ cite {
   opacity: 0.85;
 }
 
+/* Citas con varias fuentes: se parten entre fuentes, nunca dentro de una */
+cite.cite-multi {
+  white-space: normal;
+}
+
+cite.cite-multi > span {
+  white-space: nowrap;
+}
+
 .slide-references {
   font-size: 0.78rem;
   line-height: 1.45;
