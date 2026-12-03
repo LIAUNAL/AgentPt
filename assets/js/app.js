@@ -42,7 +42,7 @@ function buildDots() {
       const pip = document.createElement("button");
       pip.className = "rail-pip";
       pip.dataset.slide = slideIdx;
-      pip.setAttribute("aria-label", `Slide ${slideIdx + 1}`);
+      pip.setAttribute("aria-label", `Diapositiva ${slideIdx + 1}`);
       pip.addEventListener("click", () => render(slideIdx));
       container.appendChild(pip);
     });

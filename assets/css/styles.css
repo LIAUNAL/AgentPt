@@ -921,7 +921,6 @@ cite {
   font-size: 0.82em;
   color: var(--subtext);
   white-space: nowrap;
-  opacity: 0.85;
 }
 
 /* Citas con varias fuentes: se parten entre fuentes, nunca dentro de una */
