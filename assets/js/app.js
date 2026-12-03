@@ -174,6 +174,12 @@ function render(index, options = {}) {
   // Lo que esté sonando en la diapositiva que se deja no sigue oculto.
   previousSlide.querySelectorAll("video, audio").forEach((media) => media.pause());
 
+  // El video no se descarga al abrir el deck: sus metadatos (la duración)
+  // se piden al llegar a su diapositiva.
+  currentSlide.querySelectorAll('video[preload="none"]').forEach((video) => {
+    video.preload = "metadata";
+  });
+
   // Cualquier slide ajeno a la transicion vuelve a su estado de reposo.
   slides.forEach((slide, idx) => {
     if (idx !== current && idx !== previous) {
