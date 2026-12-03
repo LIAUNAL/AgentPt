@@ -69,10 +69,12 @@ body {
   z-index: 1;
   height: 100dvh;
   max-height: 100dvh;
-  padding: clamp(8px, 1vw, 14px);
-  padding-left: max(clamp(8px, 1vw, 14px), env(safe-area-inset-left));
-  padding-right: max(clamp(8px, 1vw, 14px), env(safe-area-inset-right));
-  padding-bottom: max(clamp(8px, 1vw, 14px), env(safe-area-inset-bottom));
+  /* Margen del deck: nunca menor que la zona segura de una pantalla con muesca */
+  --pad: clamp(8px, 1vw, 14px);
+  padding-top: max(var(--pad), env(safe-area-inset-top));
+  padding-right: max(var(--pad), env(safe-area-inset-right));
+  padding-bottom: max(var(--pad), env(safe-area-inset-bottom));
+  padding-left: max(var(--pad), env(safe-area-inset-left));
   display: grid;
   grid-template-rows: auto 1fr auto;
   grid-template-columns: minmax(0, 1fr);
@@ -667,7 +669,7 @@ body.focus-mode .deck-app {
   .deck-app {
     height: 100dvh;
     max-height: 100dvh;
-    padding: 10px;
+    --pad: 10px;
     gap: 8px;
   }
 
@@ -760,7 +762,7 @@ body.focus-mode .deck-app {
 /* ---------- Móvil ---------- */
 @media (max-width: 560px) {
   .deck-app {
-    padding: 8px;
+    --pad: 8px;
     gap: 6px;
   }
 
@@ -849,7 +851,7 @@ body.focus-mode .deck-app {
 
 @media (max-height: 520px) and (orientation: landscape) {
   .deck-app {
-    padding: 6px;
+    --pad: 6px;
     gap: 6px;
   }
 
