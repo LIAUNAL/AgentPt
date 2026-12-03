@@ -3538,21 +3538,21 @@
               <ul class="slide-list">
                 <li>
                   <strong>micro<abbr title="Virtual Machine (m&aacute;quina virtual)">Virtual Machine (VM)</abbr> Firecracker:</strong>
-                  kernel propio, procesador y memoria dedicados, su propio
+                  kernel propio, procesador y memoria propios, su propio
                   espacio de red y sistema de archivos ext4. El aislamiento por
-                  hardware es el piso, no un extra que se paga aparte <cite>(Fly.io, s. f.-b)</cite>.
+                  hardware es el piso, no un extra que se paga aparte <cite>(Fly.io, s. f.-a)</cite>.
                 </li>
                 <li>
                   <strong>Persistencia de verdad:</strong> un disco real de
                   100&nbsp;GB que sobrevive al sue&ntilde;o &mdash;instal&aacute;s
                   una vez y est&aacute; ah&iacute; en cada corrida. Se factura lo
-                  que us&aacute;s, no el tama&ntilde;o que reservaste.
+                  que us&aacute;s, no el tama&ntilde;o que reservaste <cite>(Fly.io, s. f.-e)</cite>.
                 </li>
                 <li>
                   <strong>Checkpoints en ~1 segundo:</strong> instant&aacute;nea
                   de todo el sistema de archivos, copy-on-write y en vivo &mdash;no
                   interrumpe lo que est&eacute; corriendo. Restaurar rebobina el
-                  disco a ese punto exacto.
+                  disco a ese punto exacto <cite>(Fly.io, s. f.-b, s. f.-e)</cite>.
                 </li>
                 <li>
                   <strong>Direcci&oacute;n propia:</strong> cada Sprite tiene su
@@ -3573,7 +3573,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Anatomia de un Sprite. A la izquierda, una microVM Firecracker que contiene cuatro piezas: kernel propio, procesador y memoria dedicados, espacio de red propio y sistema de archivos ext4. A la derecha, tres capacidades: direccion HTTPS propia con TLS que se despierta con una peticion, checkpoint en un segundo copy-on-write y en vivo, y disco de 100 gigabytes que sobrevive al sueno y se cobra por uso. Abajo, los tres estados: running que se factura, y warm y cold que no se facturan, con la nota de que pasa a reposo a los segundos de inactividad"
+                aria-label="Anatomia de un Sprite. A la izquierda, una microVM Firecracker que contiene cuatro piezas: kernel propio, procesador y memoria propios, espacio de red propio y sistema de archivos ext4. A la derecha, tres capacidades: direccion HTTPS propia con TLS que se despierta con una peticion, checkpoint en un segundo copy-on-write y en vivo, y disco de 100 gigabytes que sobrevive al sueno y se cobra por uso. Abajo, los tres estados: running que se factura, y warm y cold que no se facturan, con la nota de que pasa a reposo a los segundos de inactividad"
               >
                 <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">ANATOM&Iacute;A DE UN SPRITE</text>
                 <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">una computadora Linux, no un contenedor</text>
@@ -3590,7 +3590,7 @@
                 <rect x="178" y="92" width="130" height="58" rx="9" fill="#FFFFFF" stroke="#B8C2D0" stroke-width="1.2" />
                 <text x="243" y="112" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9" font-weight="700">procesador y</text>
                 <text x="243" y="125" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9" font-weight="700">memoria propios</text>
-                <text x="243" y="140" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">dedicados</text>
+                <text x="243" y="140" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">asignados a la VM</text>
 
                 <rect x="36" y="158" width="130" height="54" rx="9" fill="#FFFFFF" stroke="#B8C2D0" stroke-width="1.2" />
                 <text x="101" y="180" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9" font-weight="700">red propia</text>
@@ -3639,34 +3639,31 @@
                 <li>
                   <strong>Aislamiento por hardware:</strong> cada Sprite es una
                   micro<abbr title="Virtual Machine (m&aacute;quina virtual)">VM</abbr>
-                  con kernel propio. Un agente que se descarrile no sale del
-                  sobre &mdash;no comparte n&uacute;cleo con nadie.
+                  con kernel propio; un agente que se descarrile no alcanza el
+                  host <cite>(Fly.io, s. f.-a)</cite>.
                 </li>
                 <li>
                   <strong>La red se controla desde afuera:</strong> la salida
-                  arranca abierta y se acota con una pol&iacute;tica de dominios
-                  permitidos. El c&oacute;digo de adentro <strong>puede leer la
-                  pol&iacute;tica pero no ampliarla</strong>.
+                  arranca abierta y se acota con una lista de dominios que el
+                  agente <strong>puede leer pero no ampliar</strong> <cite>(Fly.io, s. f.-d)</cite>.
                 </li>
                 <li>
                   <strong>Las credenciales no entran:</strong> con
-                  <em>Connectors</em> el agente llama a GitHub, Slack, OpenRouter
-                  o cualquier <abbr title="Application Programming Interface (interfaz de programaci&oacute;n de aplicaciones)">API</abbr>
-                  por conexi&oacute;n, no por llave. El secreto vive en el plano
-                  de control y la pasarela lo adjunta en la salida.
+                  <em>Connectors</em> el agente llama a GitHub, Slack o cualquier
+                  <abbr title="Application Programming Interface (interfaz de programaci&oacute;n de aplicaciones)">API</abbr>
+                  sin la llave, y cada conector deniega por defecto <cite>(Fly.io, s. f.-c, s. f.-e)</cite>.
                 </li>
                 <li>
-                  <strong>Deniega por defecto:</strong> se habilita por etiqueta o
-                  prefijo de nombre, se acotan las rutas permitidas, y cada
-                  petici&oacute;n pasa un guardia contra
-                  <abbr title="Server-Side Request Forgery (falsificaci&oacute;n de peticiones del lado del servidor)">Server-Side Request Forgery (SSRF)</abbr>
-                  que bloquea direcciones privadas y auto-referencias.
+                  <strong>Lo que el aislamiento no frena:</strong> la inyecci&oacute;n
+                  de prompt, primer riesgo de
+                  <abbr title="Open Worldwide Application Security Project (proyecto abierto y mundial de seguridad de aplicaciones)">OWASP</abbr>.
+                  Un README o un issue hostil lleva al agente a usar las salidas
+                  permitidas o a dejar algo que otra herramienta ejecuta fuera del
+                  sandbox, como en Cursor, Codex, Gemini CLI y Antigravity <cite class="cite-multi"><span>(Cohen et al., 2026;</span> <span>OWASP Gen AI Security Project, 2026)</span></cite>.
                 </li>
                 <li>
-                  <strong>El checkpoint tambi&eacute;n es seguridad:</strong> si
-                  algo sale mal no audit&aacute;s qu&eacute; toc&oacute;
-                  &mdash;rebobin&aacute;s el disco entero y volv&eacute;s a
-                  empezar.
+                  <strong>El checkpoint deshace el disco, no lo que ya sali&oacute;:</strong>
+                  un push o un mensaje no vuelven, y el diff se revisa igual <cite>(Fly.io, s. f.-b)</cite>.
                 </li>
               </ul>
             </div>
@@ -3676,7 +3673,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama de seguridad en capas. Tres cajas anidadas: la exterior es la microVM Firecracker con kernel propio y aislamiento por hardware; dentro esta la politica de salida que solo permite dominios de una lista y se define desde fuera; y en el centro el agente, que puede leer la politica pero no ampliarla. A la derecha, los Connectors guardan la credencial fuera del Sprite y la pasarela la adjunta al salir hacia GitHub, Slack, OpenRouter o cualquier API HTTP. Una franja inferior resume que deniega por defecto, se habilita por etiqueta y por ruta, cada salida pasa un guardia contra SSRF, y que si algo sale mal el checkpoint revierte el disco entero"
+                aria-label="Diagrama de seguridad en capas. Tres cajas anidadas: la exterior es la microVM Firecracker con kernel propio y aislamiento por hardware; dentro esta la politica de salida que solo permite dominios de una lista y se define desde fuera; y en el centro el agente, que puede leer la politica pero no ampliarla. A la derecha, los Connectors guardan la credencial fuera del Sprite, deniegan por defecto, y la pasarela la adjunta al salir hacia GitHub, Slack, OpenRouter o cualquier API HTTP. Una franja inferior advierte lo que estas capas no frenan: la inyeccion de prompt, primer riesgo de OWASP, con la que un README o un issue hostil usa las salidas permitidas o deja algo que otra herramienta ejecuta; y el checkpoint revierte el disco, pero no lo que ya salio"
               >
                 <defs>
                   <marker id="ar-s29" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -3704,8 +3701,8 @@
 
                 <rect x="344" y="90" width="156" height="66" rx="10" fill="#F4F7FA" stroke="#D45FAE" stroke-width="1.5" />
                 <text x="422" y="112" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="700">Connectors</text>
-                <text x="422" y="128" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">la credencial vive fuera</text>
-                <text x="422" y="141" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">del Sprite</text>
+                <text x="422" y="128" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">credencial fuera del Sprite</text>
+                <text x="422" y="141" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">deniega por defecto</text>
 
                 <path d="M422 156 L422 168" stroke="#6C7A8C" stroke-width="1.2" marker-end="url(#ar-s29)" />
 
@@ -3715,10 +3712,10 @@
                 <text x="422" y="225" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">API <tspan font-weight="700">HTTP</tspan></text>
 
                 <rect x="20" y="256" width="480" height="58" rx="10" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.2" />
-                <text x="260" y="278" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">Deniega por defecto: por etiqueta, por prefijo y por ruta</text>
-                <text x="260" y="296" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">cada salida pasa un guardia contra <tspan font-weight="700">SSRF</tspan>: privadas, link-local y auto-referencia</text>
+                <text x="260" y="278" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">Lo que no frenan: la inyecci&oacute;n de prompt (OWASP, riesgo n.&ordm; 1)</text>
+                <text x="260" y="296" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">un README o issue hostil usa las salidas permitidas o deja algo que otro ejecuta</text>
 
-                <text x="260" y="338" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5" font-style="italic">y si algo sale mal, el checkpoint revierte el disco entero</text>
+                <text x="260" y="338" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5" font-style="italic">y el checkpoint revierte el disco, no lo que ya sali&oacute;</text>
               </svg>
             </figure>
           </article>
@@ -3744,7 +3741,7 @@
                   <strong>La referencia de Fly:</strong> una sesi&oacute;n de 4
                   horas con un agente de c&oacute;digo &mdash;picos de 8
                   n&uacute;cleos y 8 GB, promedio de 30%&mdash; cuesta
-                  <strong>US$0,23</strong> <cite>(Fly.io, s. f.-a)</cite>.
+                  <strong>US$0,23</strong> <cite>(Fly.io, s. f.-e)</cite>.
                 </li>
                 <li>
                   <strong>Dos personas, 8 horas semanales:</strong> unas 69 horas
@@ -3760,10 +3757,11 @@
                   las corri&oacute;.
                 </li>
                 <li>
-                  <strong>Y cierra el riesgo del m&eacute;todo:</strong> el
-                  checkpoint es el deshacer de un cambio que sali&oacute; mal, y
-                  la pol&iacute;tica de salida deja al agente leer el repositorio
-                  y el modelo, y nada m&aacute;s.
+                  <strong>Y acota el riesgo del m&eacute;todo:</strong> el
+                  checkpoint deshace en disco un cambio que sali&oacute; mal, y
+                  una pol&iacute;tica escrita a mano limita la salida al
+                  repositorio y al modelo; el preset <code>defaults</code> abre
+                  adem&aacute;s npm, PyPI y Docker Hub <cite>(Fly.io, s. f.-d)</cite>.
                 </li>
               </ul>
             </div>
@@ -3981,6 +3979,15 @@
                   >
                 </li>
                 <li>
+                  Cohen, E., Lisichkin, D., &amp; Fogel, A. (2026, 20 de julio).
+                  <em>The week of sandbox escapes</em>. Pillar Security. Cursor,
+                  Codex, Gemini CLI y Antigravity: el agente escribe algo que un
+                  componente de confianza ejecuta fuera del sandbox.
+                  <a href="https://www.pillar.security/blog/the-week-of-sandbox-escapes"
+                    >https://www.pillar.security/&hellip;</a
+                  >
+                </li>
+                <li>
                   DeBellis, D., Storer, K., Harvey, N., Beane, M., Edwards, R.,
                   Fraser, E., Good, B., Kalliamvakou, E., Kim, G., Maxwell, E.,
                   D&rsquo;Angelo, S., Inman, S., Murillo, A., &amp; Villalba, D.
@@ -4012,6 +4019,12 @@
                     >https://ai.engineer/talks/&hellip;</a
                   >
                 </li>
+                <li>
+                  Earendil. (s. f.). <em>pi</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/earendil-works/pi"
+                    >https://github.com/earendil-works/pi</a
+                  >
+                </li>
               </ul>
             </div>
           </article>
@@ -4027,27 +4040,46 @@
               <h2>Fuentes (2/3)</h2>
               <ul class="slide-list slide-references">
                 <li>
-                  Earendil. (s. f.). <em>pi</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
-                  <a href="https://github.com/earendil-works/pi"
-                    >https://github.com/earendil-works/pi</a
+                  Fly.io. (s. f.-a). <em>Agents need their own computer</em>.
+                  Cada Sprite es una micro<abbr title="Virtual Machine (máquina virtual)">VM</abbr>
+                  Firecracker con kernel propio y sistema de archivos ext4.
+                  Recuperado el 2 de diciembre de 2026, de
+                  <a href="https://fly.io/agents-need-a-computer/"
+                    >https://fly.io/agents-need-a-computer/</a
                   >
                 </li>
                 <li>
-                  Fly.io. (s. f.-a). <em>Sprites: Linux computers for agents</em>.
+                  Fly.io. (s. f.-b). <em>Checkpoints</em>. Capturan el sistema de
+                  archivos, no los procesos, la memoria ni las conexiones abiertas.
+                  Recuperado el 2 de diciembre de 2026, de
+                  <a href="https://docs.fly.io/sprites/concepts/checkpoints"
+                    >https://docs.fly.io/sprites/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Fly.io. (s. f.-c). <em>Connectors</em>. Recuperado el 2 de
+                  diciembre de 2026, de
+                  <a href="https://docs.fly.io/sprites/concepts/connectors"
+                    >https://docs.fly.io/sprites/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Fly.io. (s. f.-d). <em>Sprite networking</em>. Salida libre por
+                  defecto; el preset <code>defaults</code> abre GitHub, npm, PyPI,
+                  Docker Hub y las principales <abbr title="Application Programming Interfaces (interfaces de programación de aplicaciones)">APIs</abbr>
+                  de <abbr title="Inteligencia Artificial">IA</abbr>.
+                  Recuperado el 2 de diciembre de 2026, de
+                  <a href="https://docs.fly.io/sprites/concepts/networking"
+                    >https://docs.fly.io/sprites/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Fly.io. (s. f.-e). <em>Sprites: Linux computers for agents</em>.
                   Tarifas por hora de uso vigentes desde el 1 de octubre de 2026
                   (procesador, memoria y almacenamiento), los tres estados de
                   facturación y el ejemplo de sesión de 4 horas. Recuperado el 1 de diciembre de 2026, de
                   <a href="https://fly.io/sprites"
                     >https://fly.io/sprites</a
-                  >
-                </li>
-                <li>
-                  Fly.io. (s. f.-b). <em>Sprites overview</em>. Arquitectura de
-                  micro<abbr title="Virtual Machine (máquina virtual)">VM</abbr>, checkpoints, política de salida de red y Connectors
-                  &mdash;base de las afirmaciones de aislamiento y manejo de
-                  credenciales. Recuperado el 1 de diciembre de 2026, de
-                  <a href="https://docs.fly.io/sprites/"
-                    >https://docs.fly.io/sprites/</a
                   >
                 </li>
                 <li>
@@ -4188,6 +4220,14 @@
                   measures frontier coding capabilities</em>.
                   <a href="https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
                     >https://openai.com/index/&hellip;</a
+                  >
+                </li>
+                <li>
+                  OWASP Gen AI Security Project. (2026). <em>2026 Top 10 critical
+                  security risks for <abbr title="Large Language Model (modelo de lenguaje grande)">LLM</abbr> applications</em>. La inyección de
+                  prompt (LLM01:2026) encabeza la lista.
+                  <a href="https://genai.owasp.org/top-10-for-llm-applications-2026/"
+                    >https://genai.owasp.org/&hellip;</a
                   >
                 </li>
                 <li>
