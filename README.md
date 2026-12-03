@@ -28,14 +28,17 @@ Cierra siempre con las diapositivas de **Fuentes** (repartidas en varias si la l
 | Acción | Teclas |
 |--------|--------|
 | Siguiente slide | `→`, `PageDown`, `Espacio` |
-| Slide anterior | `←`, `PageUp` |
+| Slide anterior | `←`, `PageUp`, `Mayús+Espacio` |
 | Primer / último slide | `Home` / `End` |
+| Ocultar o mostrar la barra de módulos | `f` |
+
+Con el video enfocado, `Espacio` y las flechas controlan el reproductor en vez de cambiar de slide; al salir de su diapositiva, el video se pausa.
 
 También hay botones de flecha atrás/adelante y contador en la esquina inferior derecha, y una barra superior con los módulos.
 
 Cada diapositiva tiene enlace directo: el número que muestra el contador va tras `#` en la dirección (por ejemplo, `https://liaunal.github.io/AgentPt/#12` abre la 12). La dirección se actualiza sola al navegar, así que basta copiarla para compartir la diapositiva que se está viendo.
 
-En móvil y tablet: desliza el dedo a izquierda o derecha para cambiar de slide.
+En móvil y tablet: desliza el dedo a izquierda o derecha para cambiar de slide. El scroll vertical, la barra de módulos y el video no cuentan como deslizamiento.
 
 ## Responsive
 
