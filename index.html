@@ -13,7 +13,7 @@
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:wght@500;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261203_0150" />
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261203_0200" />
   </head>
   <body>
     <div class="ambient"></div>
@@ -1016,7 +1016,7 @@
           </article>
 
           <article
-            class="slide"
+            class="slide is-dense"
             data-index="7"
             data-module="2"
             data-tone="cyan"
@@ -1412,7 +1412,7 @@
           </article>
 
           <article
-            class="slide"
+            class="slide is-text-wide"
             data-index="11"
             data-module="3"
             data-tone="red"
@@ -1508,7 +1508,7 @@
           <!-- M4: 5. La respuesta: ingeniería aplicada -->
 
           <article
-            class="slide"
+            class="slide is-dense"
             data-index="12"
             data-module="4"
             data-tone="purple"
@@ -3280,44 +3280,46 @@
                 <p class="doc-excerpt-heading">Requirement: Registro de solicitud de crédito con datos socioeconómicos</p>
                 <p>El sistema SHALL soportar registro de solicitud de crédito con datos socioeconómicos.</p>
               </div>
-              <div class="doc-excerpt">
-                <p class="doc-excerpt-heading">Scenario: Completa el formulario con ingresos del hogar, número de dependientes, estrato y ocupación</p>
-                <dl class="gwt-list">
-                  <dt class="gwt-key">GIVEN</dt>
-                  <dd>un estudiante autenticado sin solicitud activa</dd>
+              <div class="excerpt-grid">
+                <div class="doc-excerpt">
+                  <p class="doc-excerpt-heading">Scenario: Completa el formulario con ingresos del hogar, número de dependientes, estrato y ocupación</p>
+                  <dl class="gwt-list">
+                    <dt class="gwt-key">GIVEN</dt>
+                    <dd>un estudiante autenticado sin solicitud activa</dd>
 
-                  <dt class="gwt-key">WHEN</dt>
-                  <dd>completa el formulario con ingresos del hogar, número de dependientes, estrato y ocupación del acudiente y lo envía</dd>
+                    <dt class="gwt-key">WHEN</dt>
+                    <dd>completa el formulario con ingresos del hogar, número de dependientes, estrato y ocupación del acudiente y lo envía</dd>
 
-                  <dt class="gwt-key">THEN</dt>
-                  <dd>el sistema crea la solicitud con estado <code>borrador</code>, le asigna un identificador único y la asocia al estudiante</dd>
-                </dl>
-              </div>
-              <div class="doc-excerpt">
-                <p class="doc-excerpt-heading">Scenario: Intenta crear una segunda solicitud para el mismo periodo académico</p>
-                <dl class="gwt-list">
-                  <dt class="gwt-key">GIVEN</dt>
-                  <dd>un estudiante que ya tiene una solicitud activa en curso</dd>
+                    <dt class="gwt-key">THEN</dt>
+                    <dd>el sistema crea la solicitud con estado <code>borrador</code>, le asigna un identificador único y la asocia al estudiante</dd>
+                  </dl>
+                </div>
+                <div class="doc-excerpt">
+                  <p class="doc-excerpt-heading">Scenario: Intenta crear una segunda solicitud para el mismo periodo académico</p>
+                  <dl class="gwt-list">
+                    <dt class="gwt-key">GIVEN</dt>
+                    <dd>un estudiante que ya tiene una solicitud activa en curso</dd>
 
-                  <dt class="gwt-key">WHEN</dt>
-                  <dd>intenta crear una segunda solicitud para el mismo periodo académico</dd>
+                    <dt class="gwt-key">WHEN</dt>
+                    <dd>intenta crear una segunda solicitud para el mismo periodo académico</dd>
 
-                  <dt class="gwt-key">THEN</dt>
-                  <dd>el sistema rechaza la creación y muestra el estado de la solicitud existente</dd>
-                </dl>
-              </div>
-              <div class="doc-excerpt">
-                <p class="doc-excerpt-heading">Scenario: El estudiante intenta enviar la solicitud</p>
-                <dl class="gwt-list">
-                  <dt class="gwt-key">GIVEN</dt>
-                  <dd>un formulario con campos socioeconómicos obligatorios vacíos</dd>
+                    <dt class="gwt-key">THEN</dt>
+                    <dd>el sistema rechaza la creación y muestra el estado de la solicitud existente</dd>
+                  </dl>
+                </div>
+                <div class="doc-excerpt">
+                  <p class="doc-excerpt-heading">Scenario: El estudiante intenta enviar la solicitud</p>
+                  <dl class="gwt-list">
+                    <dt class="gwt-key">GIVEN</dt>
+                    <dd>un formulario con campos socioeconómicos obligatorios vacíos</dd>
 
-                  <dt class="gwt-key">WHEN</dt>
-                  <dd>el estudiante intenta enviar la solicitud</dd>
+                    <dt class="gwt-key">WHEN</dt>
+                    <dd>el estudiante intenta enviar la solicitud</dd>
 
-                  <dt class="gwt-key">THEN</dt>
-                  <dd>el sistema bloquea el envío y resalta los campos faltantes</dd>
-                </dl>
+                    <dt class="gwt-key">THEN</dt>
+                    <dd>el sistema bloquea el envío y resalta los campos faltantes</dd>
+                  </dl>
+                </div>
               </div>
             </div>
           </article>
@@ -3514,7 +3516,7 @@
           </article>
 
           <article
-            class="slide"
+            class="slide is-dense"
             data-index="34"
             data-module="5"
             data-tone="purple"
@@ -3614,7 +3616,7 @@
           </article>
 
           <article
-            class="slide"
+            class="slide is-dense"
             data-index="35"
             data-module="5"
             data-tone="red"
@@ -3708,7 +3710,7 @@
           </article>
 
           <article
-            class="slide"
+            class="slide is-dense"
             data-index="36"
             data-module="5"
             data-tone="green"

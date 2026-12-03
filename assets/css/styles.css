@@ -911,30 +911,6 @@ body.focus-mode .deck-app {
   }
 }
 
-/* ---------- Pantallas muy grandes ---------- */
-@media (min-width: 1900px) {
-  .slide {
-    padding: clamp(18px, 1.4vw, 30px);
-  }
-
-  h2 {
-    font-size: clamp(2.15rem, 1.6vw, 2.8rem);
-  }
-
-  .slide-kicker {
-    font-size: 0.92rem;
-  }
-
-  p,
-  .slide-list {
-    font-size: 1.22rem;
-  }
-
-  .slide-list {
-    line-height: 1.6;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .slide.is-entering,
   .slide.is-leaving {
@@ -1088,7 +1064,8 @@ cite.cite-multi > span {
   margin-top: 0.875rem;
 }
 
-.doc-excerpt + .doc-excerpt {
+.doc-excerpt + .doc-excerpt,
+.doc-excerpt + .excerpt-grid {
   margin-top: 0.75rem;
 }
 
@@ -1330,63 +1307,203 @@ cite.cite-multi > span {
   }
 }
 
-/* ---------- Pantallas de presentación (>= 1200px) ---------- */
-@media (min-width: 1200px) {
+/* ---------- Escritorio: el deck se ajusta a la ventana ----------
+   Desde 1041 x 561 px la raíz deja de medir 16 px fijos y pasa a ser
+   proporcional a la ventana: 16 px exactos a 1440 x 900, la referencia de
+   diseño, y la misma proporción en cualquier otro tamaño, limitada por el
+   lado que primero se quede corto. Como las medidas están en rem, el deck
+   entero escala a la vez: lo que cabe a 1440 x 900 cabe en cualquier
+   pantalla de escritorio, y en una más ancha o más alta sobra espacio.
+
+   Las medidas que en la base dependen de vw o vh se fijan aquí al valor
+   que toman en la referencia. El suelo de 12 px evita una letra ilegible:
+   por debajo de 1080 x 675 px el texto deja de encoger y vuelve el scroll.
+
+   Al añadir o alargar una diapositiva, comprobar que cabe a 1440 x 900. */
+@media (min-width: 1041px) and (min-height: 561px) {
+  html {
+    font-size: max(12px, min(calc(100vw / 90), calc(100dvh / 56.25)));
+  }
+
+  .deck-app {
+    --pad: 0.875rem;
+  }
+
+  .controls-logo {
+    height: 2.4375rem;
+  }
+
+  .controls-logo-unal {
+    height: 2.625rem;
+  }
+
+  .slide {
+    padding: 1.125rem;
+    gap: 1rem;
+  }
+
+  .slide-content {
+    padding: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.89rem;
+  }
+
+  /* Slides con más texto del que cabe en la referencia: letra algo menor
+     o, si la figura lo permite, una columna de texto más ancha */
+  .slide.is-dense .slide-list {
+    font-size: 0.96rem;
+  }
+
+  .slide.is-text-wide {
+    grid-template-columns: minmax(17.5rem, 45%) minmax(0, 1fr);
+  }
+
+  /* Portada */
+  .cover-content {
+    gap: 1.0125rem;
+  }
+
+  .cover-project {
+    font-size: 2.3625rem;
+  }
+
+  .cover-logo {
+    height: 16.875rem;
+  }
+
+  .cover-meta {
+    gap: 0.3375rem;
+    font-size: 1.06875rem;
+  }
+
+  .cover-team {
+    gap: 0.45rem;
+    font-size: 0.84375rem;
+  }
+
+  .cover-team-list {
+    gap: 0.5625rem;
+  }
+
+  .cover-member {
+    padding: 0.5625rem 1rem;
+  }
+
+  /* Tutorial: el diagrama ocupa el alto que deja el resto del slide */
+  .cmd-flow {
+    padding: 1rem 1.5rem;
+  }
+
+  .cmd-flow svg {
+    height: 100%;
+    max-height: 100%;
+  }
+
+  /* Tutorial: extractos de prd.md, epics.md y spec.md */
+  .doc-excerpt {
+    padding: 1.35rem 1.75rem;
+  }
+
   .doc-excerpt-heading {
-    font-size: 1.35rem;
+    margin-bottom: 0.65rem;
+    font-size: 1.2rem;
+  }
+
+  .req-list,
+  .gwt-list {
+    grid-template-columns: minmax(4.6rem, 5.75rem) minmax(0, 1fr);
+    gap: 0.65rem 1rem;
   }
 
   .req-list dt {
-    font-size: 1.18rem;
+    font-size: 1.03rem;
   }
 
   .req-list dd,
   .gwt-list dd,
   .story-list {
-    font-size: 1.24rem;
-    line-height: 1.65;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  /* Los escenarios de un spec.md, lado a lado: caben los tres sin scroll */
+  .excerpt-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .excerpt-grid .doc-excerpt {
+    margin-top: 0;
+    padding: 1.1rem 1.25rem;
+  }
+
+  .excerpt-grid .doc-excerpt-heading {
+    font-size: 1.08rem;
+    line-height: 1.3;
+  }
+
+  .excerpt-grid .gwt-list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.1rem 0;
+  }
+
+  .excerpt-grid .gwt-list dd {
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+  }
+
+  .excerpt-grid .gwt-list dd:last-child {
+    margin-bottom: 0;
+  }
+
+  .req-tag {
+    font-size: 0.8rem;
+  }
+
+  .gwt-key {
+    font-size: 0.97rem;
   }
 
   .epics-summary-title {
-    font-size: 1.1rem;
+    font-size: 0.96rem;
   }
 
   .epics-pills li {
-    font-size: 1.05rem;
-  }
-}
-
-/* ---------- Pantallas grandes / proyectores 1080p (>= 1600px) ---------- */
-@media (min-width: 1600px) {
-  .doc-excerpt {
-    padding: 26px 34px;
+    font-size: 0.9rem;
+    padding: 0.36rem 0.75rem;
   }
 
-  .doc-excerpt-heading {
-    font-size: 1.45rem;
+  .code-block {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
   }
 
-  .req-list dt {
-    font-size: 1.24rem;
+  .slide-diagram {
+    margin: 0.7rem 0 0.6rem;
   }
 
-  .req-list dd,
-  .gwt-list dd,
-  .story-list {
-    font-size: 1.28rem;
-    line-height: 1.7;
+  .slide-diagram svg {
+    max-height: 10.5rem;
+  }
+
+  .excerpt-row {
+    margin-top: 0.9rem;
+    gap: 1.45rem;
+  }
+
+  .excerpt-row .story-list {
+    gap: 0.84rem;
   }
 
   .excerpt-label {
-    font-size: 1.08rem;
+    font-size: 0.9rem;
   }
 
-  .epics-summary-title {
-    font-size: 1.15rem;
-  }
-
-  .epics-pills li {
-    font-size: 1.08rem;
-    padding: 7px 14px;
+  .video-embed {
+    max-height: 30.9375rem;
   }
 }
