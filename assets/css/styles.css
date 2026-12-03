@@ -77,7 +77,7 @@ body {
   grid-template-rows: auto 1fr auto;
   grid-template-columns: minmax(0, 1fr);
   overflow: hidden;
-  gap: 8px;
+  gap: 0.5rem;
 }
 
 /* Texto que solo anuncian los lectores de pantalla */
@@ -94,7 +94,7 @@ body {
 }
 
 .eyebrow {
-  margin: 0 0 6px;
+  margin: 0 0 0.375rem;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   color: var(--subtext);
@@ -106,7 +106,7 @@ body {
   width: auto;
   flex: 0 0 auto;
   object-fit: contain;
-  margin-right: 4px;
+  margin-right: 0.25rem;
 }
 
 .controls-logo-unal {
@@ -118,7 +118,7 @@ body {
   font-size: 0.68rem;
   color: var(--accent);
   font-variant-numeric: tabular-nums;
-  min-width: 44px;
+  min-width: 2.75rem;
   text-align: center;
 }
 
@@ -127,7 +127,7 @@ body {
   min-width: 0;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 8px;
+  gap: 0.5rem;
   overflow: hidden;
 }
 
@@ -136,13 +136,13 @@ body {
   min-width: 0;
   max-height: 10dvh;
   border: 1px solid var(--line-strong);
-  border-radius: 14px;
+  border-radius: 0.875rem;
   background: var(--gray0);
-  padding: 6px 8px;
+  padding: 0.375rem 0.5rem;
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 6px;
+  gap: 0.375rem;
   min-height: 0;
   overflow-x: auto;
   overflow-y: hidden;
@@ -156,9 +156,9 @@ body {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 6px;
+  gap: 0.375rem;
   flex: 0 0 auto;
-  padding: 3px 6px 3px 3px;
+  padding: 0.1875rem 0.375rem 0.1875rem 0.1875rem;
   border-radius: 999px;
   border: 1px solid transparent;
 }
@@ -178,7 +178,7 @@ body {
   background: transparent;
   color: var(--subtext);
   text-align: left;
-  padding: 4px 6px;
+  padding: 0.25rem 0.375rem;
   font-family: inherit;
   font-size: 0.82rem;
   font-weight: 500;
@@ -205,15 +205,15 @@ body {
 
 .rail-dots {
   display: flex;
-  gap: 4px;
+  gap: 0.25rem;
   padding: 0;
   flex-wrap: nowrap;
 }
 
 .rail-pip {
   position: relative;
-  width: 7px;
-  height: 7px;
+  width: 0.4375rem;
+  height: 0.4375rem;
   border-radius: 999px;
   border: 1px solid var(--line-strong);
   background: transparent;
@@ -226,7 +226,7 @@ body {
 .rail-pip::after {
   content: "";
   position: absolute;
-  inset: -8px -2px;
+  inset: -0.5rem -0.125rem;
 }
 
 .rail-pip:hover {
@@ -243,7 +243,7 @@ body {
   min-height: 0;
   min-width: 0;
   border: 1px solid var(--line-strong);
-  border-radius: 18px;
+  border-radius: 1.125rem;
   background: var(--gray0);
   overflow: hidden;
   box-shadow:
@@ -268,7 +268,7 @@ body {
   min-width: 0;
   padding: clamp(10px, 1.6vw, 18px);
   display: grid;
-  grid-template-columns: minmax(280px, 36%) minmax(0, 1fr);
+  grid-template-columns: minmax(17.5rem, 36%) minmax(0, 1fr);
   gap: clamp(10px, 1.4vw, 16px);
   align-items: stretch;
   opacity: 0;
@@ -373,7 +373,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: clamp(10px, 1.8vh, 22px);
-  max-width: min(900px, 92%);
+  max-width: min(56.25rem, 92%);
   min-height: 0;
 }
 
@@ -422,7 +422,7 @@ body {
   flex-direction: column;
   align-items: center;
   gap: clamp(4px, 0.8vh, 10px);
-  width: min(880px, 100%);
+  width: min(55rem, 100%);
   font-size: clamp(0.8rem, 1.5vh, 0.98rem);
 }
 
@@ -449,10 +449,10 @@ body {
 .cover-member {
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 0.125rem;
   padding: clamp(6px, 1vh, 10px) clamp(10px, 1.4vw, 16px);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 0.75rem;
   background: var(--gray0);
 }
 
@@ -477,7 +477,7 @@ body {
 
 .slide-content {
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 1rem;
   padding: clamp(16px, 2vw, 24px);
   background: var(--gray1);
   box-shadow:
@@ -491,7 +491,7 @@ body {
 }
 
 .slide-kicker {
-  margin: 0 0 10px;
+  margin: 0 0 0.625rem;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   color: var(--accent);
@@ -500,7 +500,7 @@ body {
 }
 
 h2 {
-  margin: 0 0 12px;
+  margin: 0 0 0.75rem;
   font-family: "Source Serif 4", serif;
   font-size: clamp(1.5rem, 2.1vw, 2.15rem);
   line-height: 1.2;
@@ -547,8 +547,8 @@ abbr[title] {
 .slide-figure {
   margin: 0;
   border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 10px;
+  border-radius: 1rem;
+  padding: 0.625rem;
   background: var(--gray0);
   box-shadow:
     0 22px 42px rgba(30, 41, 59, 0.12),
@@ -564,14 +564,14 @@ abbr[title] {
   height: 100%;
   max-height: 100%;
   object-fit: contain;
-  border-radius: 12px;
+  border-radius: 0.75rem;
   background: var(--figure-bg);
   display: block;
 }
 
 /* Prueba visual del producto: mas espacio para la figura (~65-70% de la fila) */
 .slide.is-figure-wide {
-  grid-template-columns: minmax(200px, 30%) minmax(0, 1fr);
+  grid-template-columns: minmax(12.5rem, 30%) minmax(0, 1fr);
 }
 
 .deck-controls {
@@ -579,7 +579,7 @@ abbr[title] {
   min-width: 0;
   justify-content: flex-end;
   align-items: center;
-  gap: 6px;
+  gap: 0.375rem;
 }
 
 .running-title {
@@ -594,9 +594,9 @@ abbr[title] {
 }
 
 .deck-controls button {
-  border-radius: 7px;
+  border-radius: 0.4375rem;
   border: 1px solid var(--line-strong);
-  padding: 5px 9px;
+  padding: 0.3125rem 0.5625rem;
   font-family: inherit;
   line-height: 0;
   color: var(--fg);
@@ -607,8 +607,8 @@ abbr[title] {
 }
 
 .deck-controls button svg {
-  width: 17px;
-  height: 17px;
+  width: 1.0625rem;
+  height: 1.0625rem;
   display: block;
   fill: none;
   stroke: currentColor;
@@ -993,18 +993,30 @@ cite.cite-multi > span {
   background: var(--gray2);
   color: var(--fg);
   padding: 0.1em 0.4em;
-  border-radius: 4px;
+  border-radius: 0.25rem;
+}
+
+/* Diagrama intercalado en el texto de un slide ancho (p. ej. tubería de pruebas) */
+.slide-diagram {
+  margin: 0.875rem 0 0.75rem;
+}
+
+.slide-diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 11.5625rem;
 }
 
 /* Contenedor del diagrama de flujo primario (comandos CLI / "/") */
 .cmd-flow {
-  margin: 10px auto 6px;
+  margin: 0.625rem auto 0.375rem;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 1rem;
   background: var(--figure-bg);
   padding: clamp(12px, 1.8vh, 20px) clamp(14px, 1.8vw, 24px);
   width: 100%;
-  max-width: 1440px;
+  max-width: 90rem;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -1016,22 +1028,22 @@ cite.cite-multi > span {
 .cmd-flow svg {
   display: block;
   width: 100%;
-  max-width: 1400px;
+  max-width: 87.5rem;
   height: auto;
   max-height: clamp(400px, 58vh, 560px);
   margin: 0 auto;
 }
 
 .slide[data-tone="yellow"] .cmd-flow svg {
-  max-width: 1180px;
+  max-width: 73.75rem;
 }
 
 .slide[data-tone="purple"] .cmd-flow svg {
-  max-width: 1400px;
+  max-width: 87.5rem;
 }
 
 .cmd-pills-caption {
-  margin: 10px 0 2px;
+  margin: 0.625rem 0 0.125rem;
   font-size: 0.95rem;
   color: var(--subtext);
   font-style: italic;
@@ -1040,8 +1052,8 @@ cite.cite-multi > span {
 .cmd-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin: 6px 0 0;
+  gap: 0.625rem;
+  margin: 0.375rem 0 0;
   padding: 0;
   list-style: none;
 }
@@ -1057,29 +1069,29 @@ cite.cite-multi > span {
   background: var(--gray2);
   border: 1px solid var(--line);
   border-radius: 999px;
-  padding: 5px 15px;
+  padding: 0.3125rem 0.9375rem;
 }
 
 /* Excerpts reales de artefactos (prd.md / epics.md / spec.md), renderizados */
 .doc-excerpt {
   background: var(--gray2);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 0.75rem;
   padding: clamp(16px, 1.6vw, 24px) clamp(18px, 1.8vw, 28px);
 }
 
 /* Varios .doc-excerpt apilados (p. ej. spec.md completo, un escenario por bloque) */
 .slide-list + .doc-excerpt,
 .slide-list + .excerpt-label {
-  margin-top: 14px;
+  margin-top: 0.875rem;
 }
 
 .doc-excerpt + .doc-excerpt {
-  margin-top: 12px;
+  margin-top: 0.75rem;
 }
 
 .doc-excerpt-heading {
-  margin: 0 0 14px;
+  margin: 0 0 0.875rem;
   font-size: clamp(1.22rem, 1.3vw, 1.45rem);
   font-weight: 700;
   color: var(--subtext1);
@@ -1089,8 +1101,8 @@ cite.cite-multi > span {
 .gwt-list {
   margin: 0;
   display: grid;
-  grid-template-columns: minmax(88px, 110px) minmax(0, 1fr);
-  gap: 14px 18px;
+  grid-template-columns: minmax(5.5rem, 6.875rem) minmax(0, 1fr);
+  gap: 0.875rem 1.125rem;
 }
 
 .req-list dt {
@@ -1117,10 +1129,10 @@ cite.cite-multi > span {
   color: var(--subtext);
   background: var(--gray0);
   border: 1px solid var(--line-strong);
-  border-radius: 4px;
-  padding: 3px 8px;
-  margin-right: 2px;
-  vertical-align: 1px;
+  border-radius: 0.25rem;
+  padding: 0.1875rem 0.5rem;
+  margin-right: 0.125rem;
+  vertical-align: 0.0625rem;
 }
 
 .gwt-key {
@@ -1156,20 +1168,20 @@ cite.cite-multi > span {
   font-weight: 700;
   color: var(--accent);
   background: var(--gray0);
-  border-radius: 4px;
-  padding: 3px 8px;
-  margin-left: 6px;
+  border-radius: 0.25rem;
+  padding: 0.1875rem 0.5rem;
+  margin-left: 0.375rem;
   white-space: nowrap;
 }
 
 .epics-summary {
   margin-top: auto;
-  padding-top: 14px;
+  padding-top: 0.875rem;
   border-top: 1px solid var(--line);
 }
 
 .epics-summary-title {
-  margin: 0 0 10px;
+  margin: 0 0 0.625rem;
   font-size: clamp(1.05rem, 1.1vw, 1.18rem);
   font-weight: 700;
   color: var(--subtext);
@@ -1181,7 +1193,7 @@ cite.cite-multi > span {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 0.5rem;
 }
 
 .epics-pills li {
@@ -1190,8 +1202,8 @@ cite.cite-multi > span {
   color: var(--subtext1);
   background: var(--gray0);
   border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 6px 12px;
+  border-radius: 0.375rem;
+  padding: 0.375rem 0.75rem;
 }
 
 .code-block {
@@ -1202,8 +1214,8 @@ cite.cite-multi > span {
   color: var(--fg);
   background: var(--gray2);
   border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 16px 20px;
+  border-radius: 0.625rem;
+  padding: 1rem 1.25rem;
   white-space: pre-wrap;
   overflow-x: auto;
 }
@@ -1258,7 +1270,7 @@ cite.cite-multi > span {
 }
 
 .excerpt-label {
-  margin: 0 0 8px;
+  margin: 0 0 0.5rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent);
@@ -1269,12 +1281,12 @@ cite.cite-multi > span {
 .video-embed {
   position: relative;
   width: 100%;
-  max-width: 1060px;
+  max-width: 66.25rem;
   height: auto;
   max-height: clamp(380px, 55vh, 520px);
   aspect-ratio: 16 / 9;
-  margin: 16px auto 0;
-  border-radius: 12px;
+  margin: 1rem auto 0;
+  border-radius: 0.75rem;
   overflow: hidden;
   border: 1px solid var(--line);
   background: var(--gray0);
