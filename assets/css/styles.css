@@ -211,6 +211,7 @@ body {
 }
 
 .rail-pip {
+  position: relative;
   width: 7px;
   height: 7px;
   border-radius: 999px;
@@ -219,6 +220,13 @@ body {
   padding: 0;
   cursor: pointer;
   transition: 180ms ease;
+}
+
+/* El punto mide 7 px; la zona pulsable, 11 x 23 px, sin pisar a sus vecinos */
+.rail-pip::after {
+  content: "";
+  position: absolute;
+  inset: -8px -2px;
 }
 
 .rail-pip:hover {
