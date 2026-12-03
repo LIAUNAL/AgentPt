@@ -1128,8 +1128,8 @@ cite.cite-multi > span {
   font-family: ui-monospace, monospace;
   font-size: 0.85em;
   font-weight: 700;
-  color: var(--accent-sub);
-  background: var(--accent-bg);
+  color: var(--accent);
+  background: var(--gray0);
   border-radius: 4px;
   padding: 3px 8px;
   margin-left: 6px;
