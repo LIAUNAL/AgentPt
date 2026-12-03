@@ -5,6 +5,7 @@ const counter = document.getElementById("counter");
 const prevBtn = document.getElementById("prev");
 const nextBtn = document.getElementById("next");
 const deckApp = document.querySelector(".deck-app");
+const STORAGE_KEY = "deck-slide-v2";
 
 let current = 0;
 let cleanupTimer = null;
@@ -46,6 +47,23 @@ function buildDots() {
       container.appendChild(pip);
     });
   });
+}
+
+// El almacenamiento puede estar bloqueado (modo privado, cookies de
+// terceros en un iframe): el deck debe arrancar igual, sin recordar posición.
+function savedPosition() {
+  try {
+    const saved = Number(localStorage.getItem(STORAGE_KEY));
+    return Number.isInteger(saved) && saved > 0 ? saved : 0;
+  } catch (_) {
+    return 0;
+  }
+}
+
+function savePosition() {
+  try {
+    localStorage.setItem(STORAGE_KEY, current);
+  } catch (_) {}
 }
 
 function pad(value) {
@@ -110,7 +128,7 @@ function render(index, options = {}) {
 
   const previous = current;
   current = next;
-  try { localStorage.setItem("deck-slide-v2", current); } catch (_) {}
+  savePosition();
 
   // Una pulsacion nueva cancela la transicion en curso en vez de descartarse.
   if (cleanupTimer) {
@@ -198,5 +216,4 @@ window.addEventListener("touchend", (event) => {
 });
 
 buildDots();
-const saved = Number(localStorage.getItem("deck-slide-v2")) || 0;
-render(Math.min(saved, slides.length - 1), { animate: false });
+render(savedPosition(), { animate: false });
