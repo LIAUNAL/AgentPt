@@ -42,14 +42,16 @@ En móvil y tablet: desliza el dedo a izquierda o derecha para cambiar de slide.
 
 ## Responsive
 
-Se adapta a la resolución sin configuración extra:
+Se adapta a la ventana sin configuración extra:
 
-- **Escritorio (≥1040px):** texto a la izquierda, diagrama a la derecha.
-- **Portátil / tablet horizontal:** mismo layout con tipografía reducida.
+- **Escritorio (desde 1041 × 561 px):** texto a la izquierda, diagrama a la derecha. Todo el deck escala en proporción a la ventana —texto, márgenes y figuras a la vez—, así que cada slide cabe entero, sin scroll, lo mismo en un portátil de 1280 × 720 que en un proyector de 1920 × 1080 o una pantalla 4K.
+- **Ventana angosta o tablet horizontal (hasta 1040 px de ancho):** mismo layout con tipografía reducida y scroll dentro del panel de texto si hace falta.
 - **Tablet vertical y móvil:** una sola columna (texto arriba, diagrama abajo) con scroll dentro del slide.
-- **Móvil (≤560px):** los botones pasan a flechas, se oculta el running title y los logos se reducen.
-- **Móvil horizontal (alto ≤520px):** modo compacto para no perder el cuerpo del slide.
-- **Pantallas ≥1900px:** tipografía ampliada para proyección en sala.
+- **Menos de 760 px de ancho:** se oculta el título del pie.
+- **Móvil (≤560 px):** tipografía, logos y botones más pequeños.
+- **Móvil horizontal (alto ≤520 px):** modo compacto para no perder el cuerpo del slide.
+
+En escritorio el tamaño del texto lo fija la ventana: el zoom del navegador no lo agranda mientras el deck quepa (hasta unos 1080 × 675 px equivalentes); por debajo, el texto deja de encoger y vuelve el scroll.
 
 ## Ejecutar localmente
 
