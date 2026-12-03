@@ -186,9 +186,9 @@ railTitles.forEach((title) => {
 prevBtn.addEventListener("click", () => render(current - 1));
 nextBtn.addEventListener("click", () => render(current + 1));
 
-// Elementos que usan las mismas teclas para lo suyo: el reproductor busca
-// con las flechas y pausa con Espacio; un campo de texto las escribe.
-const OWN_KEYS = "video, audio, input, textarea, select, [contenteditable]";
+// Elementos que ya usan esas teclas y gestos para lo suyo: el reproductor
+// busca con las flechas y pausa con Espacio; un campo de texto las escribe.
+const OWN_INPUT = "video, audio, input, textarea, select, [contenteditable]";
 
 function hasKeyboardFocus(element) {
   try {
@@ -204,7 +204,7 @@ window.addEventListener("keydown", (event) => {
   if (event.defaultPrevented || event.ctrlKey || event.altKey || event.metaKey) return;
 
   const target = event.target instanceof Element ? event.target : null;
-  if (target && target.closest(OWN_KEYS)) return;
+  if (target && target.closest(OWN_INPUT)) return;
 
   const opts = { animate: !event.repeat };
 
@@ -246,17 +246,43 @@ window.addEventListener("keydown", (event) => {
   }
 });
 
-let touchStartX = 0;
+// Un gesto cambia de diapositiva solo si es claramente horizontal y no
+// empezó sobre algo que ya se desliza de lado, como la barra de módulos.
+function scrollsSideways(element) {
+  for (let node = element; node && node !== document.body; node = node.parentElement) {
+    if (node.scrollWidth > node.clientWidth + 1) {
+      const overflowX = getComputedStyle(node).overflowX;
+      if (overflowX === "auto" || overflowX === "scroll") return true;
+    }
+  }
+  return false;
+}
+
+let touchStart = null;
+
 window.addEventListener("touchstart", (event) => {
-  touchStartX = event.changedTouches[0].screenX;
-});
+  const target = event.target instanceof Element ? event.target : null;
+  if (event.touches.length !== 1 || !target || target.closest(OWN_INPUT) || scrollsSideways(target)) {
+    touchStart = null;
+    return;
+  }
+  const touch = event.changedTouches[0];
+  touchStart = { x: touch.clientX, y: touch.clientY };
+}, { passive: true });
+
 window.addEventListener("touchend", (event) => {
-  const touchEndX = event.changedTouches[0].screenX;
-  const delta = touchEndX - touchStartX;
-  if (Math.abs(delta) < 40) return;
-  if (delta < 0) render(current + 1);
-  if (delta > 0) render(current - 1);
-});
+  if (!touchStart) return;
+  const touch = event.changedTouches[0];
+  const dx = touch.clientX - touchStart.x;
+  const dy = touch.clientY - touchStart.y;
+  touchStart = null;
+  if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+  render(current + (dx < 0 ? 1 : -1));
+}, { passive: true });
+
+window.addEventListener("touchcancel", () => {
+  touchStart = null;
+}, { passive: true });
 
 buildDots();
 render(savedPosition(), { animate: false });
