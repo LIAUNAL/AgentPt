@@ -5,6 +5,7 @@ const counter = document.getElementById("counter");
 const prevBtn = document.getElementById("prev");
 const nextBtn = document.getElementById("next");
 const deckApp = document.querySelector(".deck-app");
+const statusRegion = document.getElementById("slide-status");
 const STORAGE_KEY = "deck-slide-v2";
 
 let current = 0;
@@ -98,10 +99,22 @@ function cleanupTransitionClasses(slide) {
   );
 }
 
+// El cambio de diapositiva es solo visual: sin este aviso, un lector de
+// pantalla no se entera de que el contenido es otro.
+function announceSlide() {
+  if (!statusRegion) return;
+  const heading = slides[current].querySelector("h1, h2");
+  const title = heading ? heading.textContent.replace(/\s+/g, " ").trim() : "";
+  statusRegion.textContent = `Diapositiva ${current + 1} de ${slides.length}${title ? `: ${title}` : ""}`;
+}
+
 function updateChrome() {
   const pips = Array.from(document.querySelectorAll(".rail-pip"));
   pips.forEach((pip) => {
-    pip.classList.toggle("is-active", Number(pip.dataset.slide) === current);
+    const isCurrent = Number(pip.dataset.slide) === current;
+    pip.classList.toggle("is-active", isCurrent);
+    if (isCurrent) pip.setAttribute("aria-current", "true");
+    else pip.removeAttribute("aria-current");
   });
 
   const currentModule = slides[current]?.dataset.module;
@@ -135,7 +148,7 @@ function updateChrome() {
 }
 
 function render(index, options = {}) {
-  const { animate = true } = options;
+  const { animate = true, announce = true } = options;
   const next = Math.max(0, Math.min(index, slides.length - 1));
 
   if (next === current) {
@@ -147,6 +160,7 @@ function render(index, options = {}) {
   current = next;
   savePosition();
   updateHash();
+  if (announce) announceSlide();
 
   // Una pulsacion nueva cancela la transicion en curso en vez de descartarse.
   if (cleanupTimer) {
@@ -312,4 +326,4 @@ window.addEventListener("hashchange", () => {
 
 buildDots();
 const initial = slideFromHash();
-render(initial !== null ? initial : savedPosition(), { animate: false });
+render(initial !== null ? initial : savedPosition(), { animate: false, announce: false });
