@@ -186,20 +186,63 @@ railTitles.forEach((title) => {
 prevBtn.addEventListener("click", () => render(current - 1));
 nextBtn.addEventListener("click", () => render(current + 1));
 
+// Elementos que usan las mismas teclas para lo suyo: el reproductor busca
+// con las flechas y pausa con Espacio; un campo de texto las escribe.
+const OWN_KEYS = "video, audio, input, textarea, select, [contenteditable]";
+
+function hasKeyboardFocus(element) {
+  try {
+    return element.matches(":focus-visible");
+  } catch (_) {
+    return true;
+  }
+}
+
 window.addEventListener("keydown", (event) => {
+  // Con Ctrl, Alt o Meta la tecla es un atajo del navegador (Alt+← vuelve
+  // atrás, Ctrl+F busca): no es una orden para el deck.
+  if (event.defaultPrevented || event.ctrlKey || event.altKey || event.metaKey) return;
+
+  const target = event.target instanceof Element ? event.target : null;
+  if (target && target.closest(OWN_KEYS)) return;
+
   const opts = { animate: !event.repeat };
-  if (event.key === "ArrowRight" || event.key === "PageDown" || event.key === " ") {
+
+  if (event.key === " ") {
+    // Espacio activa el control al que se llegó con el teclado; en cualquier
+    // otro caso avanza, y con Mayús retrocede.
+    if (target && target.closest("button, a[href], summary") && hasKeyboardFocus(target)) return;
     event.preventDefault();
-    render(current + 1, opts);
+    render(current + (event.shiftKey ? -1 : 1), opts);
+    return;
   }
-  if (event.key === "ArrowLeft" || event.key === "PageUp") {
-    event.preventDefault();
-    render(current - 1, opts);
+
+  if (event.key === "f" || event.key === "F") {
+    if (!event.repeat) document.body.classList.toggle("focus-mode");
+    return;
   }
-  if (event.key === "Home") render(0);
-  if (event.key === "End") render(slides.length - 1);
-  if (event.key.toLowerCase() === "f") {
-    document.body.classList.toggle("focus-mode");
+
+  if (event.shiftKey) return;
+
+  switch (event.key) {
+    case "ArrowRight":
+    case "PageDown":
+      event.preventDefault();
+      render(current + 1, opts);
+      break;
+    case "ArrowLeft":
+    case "PageUp":
+      event.preventDefault();
+      render(current - 1, opts);
+      break;
+    case "Home":
+      event.preventDefault();
+      render(0);
+      break;
+    case "End":
+      event.preventDefault();
+      render(slides.length - 1);
+      break;
   }
 });
 
