@@ -33,6 +33,8 @@ Cierra siempre con las diapositivas de **Fuentes** (repartidas en varias si la l
 
 También hay botones de flecha atrás/adelante y contador en la esquina inferior derecha, y una barra superior con los módulos.
 
+Cada diapositiva tiene enlace directo: el número que muestra el contador va tras `#` en la dirección (por ejemplo, `https://liaunal.github.io/AgentPt/#12` abre la 12). La dirección se actualiza sola al navegar, así que basta copiarla para compartir la diapositiva que se está viendo.
+
 En móvil y tablet: desliza el dedo a izquierda o derecha para cambiar de slide.
 
 ## Responsive

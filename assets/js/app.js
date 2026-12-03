@@ -66,6 +66,23 @@ function savePosition() {
   } catch (_) {}
 }
 
+// «#12» en la dirección abre la diapositiva 12: el mismo número que
+// muestran el contador y el rótulo de cada lámina.
+function slideFromHash() {
+  const match = /^#(\d+)$/.exec(window.location.hash);
+  if (!match) return null;
+  const number = Number(match[1]);
+  return number >= 1 && number <= slides.length ? number - 1 : null;
+}
+
+// replaceState no añade entradas al historial: «atrás» sigue saliendo del
+// deck en vez de recorrer las diapositivas vistas.
+function updateHash() {
+  try {
+    history.replaceState(null, "", `#${current + 1}`);
+  } catch (_) {}
+}
+
 function pad(value) {
   return String(value).padStart(2, "0");
 }
@@ -129,6 +146,7 @@ function render(index, options = {}) {
   const previous = current;
   current = next;
   savePosition();
+  updateHash();
 
   // Una pulsacion nueva cancela la transicion en curso en vez de descartarse.
   if (cleanupTimer) {
@@ -287,5 +305,11 @@ window.addEventListener("touchcancel", () => {
   touchStart = null;
 }, { passive: true });
 
+window.addEventListener("hashchange", () => {
+  const linked = slideFromHash();
+  if (linked !== null) render(linked);
+});
+
 buildDots();
-render(savedPosition(), { animate: false });
+const initial = slideFromHash();
+render(initial !== null ? initial : savedPosition(), { animate: false });
