@@ -139,6 +139,9 @@ function render(index, options = {}) {
   const currentSlide = slides[current];
   const previousSlide = slides[previous];
 
+  // Lo que esté sonando en la diapositiva que se deja no sigue oculto.
+  previousSlide.querySelectorAll("video, audio").forEach((media) => media.pause());
+
   // Cualquier slide ajeno a la transicion vuelve a su estado de reposo.
   slides.forEach((slide, idx) => {
     if (idx !== current && idx !== previous) {
