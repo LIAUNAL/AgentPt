@@ -5,7 +5,6 @@ const counter = document.getElementById("counter");
 const prevBtn = document.getElementById("prev");
 const nextBtn = document.getElementById("next");
 const deckApp = document.querySelector(".deck-app");
-const modeBadge = document.getElementById("mode-badge");
 
 let current = 0;
 let cleanupTimer = null;
@@ -98,10 +97,6 @@ function updateChrome() {
 
   if (tone) deckApp.classList.add(`tone-${tone}`);
   deckApp.classList.add(`mode-${mode}`);
-
-  if (modeBadge) {
-    modeBadge.textContent = mode.toUpperCase();
-  }
 }
 
 function render(index, options = {}) {
