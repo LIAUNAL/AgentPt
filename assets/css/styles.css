@@ -653,8 +653,13 @@ abbr[title] {
 .deck-app.mode-replace { --mode-bg: var(--orange); --mode-fg: var(--ink); }
 .deck-app.mode-inactive { --mode-bg: var(--line-strong); --mode-fg: var(--ink); }
 
+/* Modo foco (tecla f): sin barra de módulos, su alto pasa a la diapositiva */
 body.focus-mode .rail {
   display: none;
+}
+
+body.focus-mode .deck-app {
+  grid-template-rows: 1fr auto;
 }
 
 /* ---------- Portátiles y tablets en horizontal ---------- */
