@@ -6,25 +6,75 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, viewport-fit=cover"
     />
+    <!-- El deck solo tiene tema claro. Sin esta declaración, el oscurecimiento
+         automático de páginas de Chrome invierte el texto pero no las figuras,
+         y deja rótulos claros sobre cajas claras. -->
+    <meta name="color-scheme" content="only light" />
     <title>Propuesta: agentes en el ciclo de vida del desarrollo</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:wght@500;700&display=swap"
-      rel="stylesheet"
+    <meta
+      name="description"
+      content="Presentación del Laboratorio de Inteligencia Artificial de la Universidad Nacional de Colombia sede Manizales: evidencia, riesgos y método para adoptar agentes de IA en el desarrollo de software."
     />
-    <link rel="stylesheet" href="assets/css/styles.css?v=20260929_1730" />
+    <link rel="canonical" href="https://liaunal.github.io/AgentPt/" />
+    <!-- Tono del borde superior del fondo, para la barra del navegador en móvil -->
+    <meta name="theme-color" content="#cce0d9" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192.png" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+
+    <!-- Vista previa al compartir el enlace. Open Graph exige direcciones
+         absolutas; la imagen es la portada sin autores ni navegación, y hay
+         que rehacerla si la portada cambia. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:url" content="https://liaunal.github.io/AgentPt/" />
+    <meta
+      property="og:title"
+      content="Agentes de IA en el ciclo de vida del desarrollo de software: motivación y propuesta"
+    />
+    <meta
+      property="og:description"
+      content="Presentación del Laboratorio de Inteligencia Artificial de la Universidad Nacional de Colombia sede Manizales: evidencia, riesgos y método para adoptar agentes de IA en el desarrollo de software."
+    />
+    <meta
+      property="og:image"
+      content="https://liaunal.github.io/AgentPt/assets/images/og-portada.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Portada del deck: «Agentes de IA en el ciclo de vida del desarrollo de software: motivación y propuesta», con el logo del Laboratorio de Inteligencia Artificial de la UNAL."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link
+      rel="preload"
+      href="assets/fonts/space-grotesk-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/source-serif-4-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261203_0330" />
   </head>
   <body>
     <div class="ambient"></div>
     <div class="deck-app">
-      <nav class="rail" aria-label="Modulos">
+      <nav class="rail" aria-label="Módulos">
         <div class="rail-module" data-module="0">
-          <button class="rail-title" data-first="1">1. Motivacion: de fases a bucles</button>
+          <button class="rail-title" data-first="1">1. Motivación: de fases a bucles</button>
           <div class="rail-dots" id="dots-0"></div>
         </div>
         <div class="rail-module" data-module="1">
-          <button class="rail-title" data-first="3">2. Perfiles en evolucion</button>
+          <button class="rail-title" data-first="3">2. Perfiles en evolución</button>
           <div class="rail-dots" id="dots-1"></div>
         </div>
         <div class="rail-module" data-module="2">
@@ -32,11 +82,11 @@
           <div class="rail-dots" id="dots-2"></div>
         </div>
         <div class="rail-module" data-module="3">
-          <button class="rail-title" data-first="8">4. Evidencia: que dicen los datos</button>
+          <button class="rail-title" data-first="8">4. Evidencia: qué dicen los datos</button>
           <div class="rail-dots" id="dots-3"></div>
         </div>
         <div class="rail-module" data-module="4">
-          <button class="rail-title" data-first="12">5. La respuesta: ingenieria aplicada</button>
+          <button class="rail-title" data-first="12">5. La respuesta: ingeniería aplicada</button>
           <div class="rail-dots" id="dots-4"></div>
         </div>
         <div class="rail-module" data-module="5">
@@ -54,13 +104,15 @@
             data-tone="cyan"
           >
             <div class="cover-content">
-              <p class="cover-project">
+              <h1 class="cover-project">
                 Agentes de <abbr title="Inteligencia Artificial">IA</abbr> en el ciclo de vida del desarrollo de software:
                 motivación y propuesta
-              </p>
+              </h1>
               <img
                 class="cover-logo"
                 src="assets/images/logo_labIA.png"
+                width="512"
+                height="512"
                 alt="Laboratorio de Inteligencia Artificial UNAL"
               />
               <div class="cover-team">
@@ -101,7 +153,7 @@
             </div>
           </article>
 
-          <!-- M0: 1. Motivacion: de fases a bucles -->
+          <!-- M0: 1. Motivación: de fases a bucles -->
 
           <article
             class="slide"
@@ -142,7 +194,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama del ciclo de vida tradicional del software: seis fases secuenciales con retroalimentacion de semanas a meses"
+                aria-label="Diagrama del ciclo de vida tradicional del software: seis fases secuenciales con retroalimentación de semanas a meses"
               >
                 <defs>
                   <marker
@@ -259,7 +311,8 @@
               <ul class="slide-list">
                 <li>
                   <strong>Los artefactos se generan, no se redactan:</strong>
-                  specs, código, pruebas y documentación salen en minutos <cite>(Hou et al., 2024)</cite>.
+                  hay modelos en cada etapa del ciclo <cite>(Hou et al., 2024)</cite> y
+                  specs, código, pruebas y documentación salen en minutos.
                 </li>
                 <li>
                   <strong>El cuello de botella se mueve:</strong> deja de estar
@@ -365,7 +418,7 @@
             </figure>
           </article>
 
-          <!-- M1: 2. Perfiles en evolucion -->
+          <!-- M1: 2. Perfiles en evolución -->
 
           <article
             class="slide"
@@ -407,7 +460,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama de los perfiles tradicionales de software: front-end, back-end y full stack, con la capa de produccion de codigo ya cubierta por la IA y la capa de criterio que sigue siendo humana"
+                aria-label="Diagrama de los perfiles tradicionales de software: front-end, back-end y full stack, con la capa de producción de código ya cubierta por la IA y la capa de criterio que sigue siendo humana"
               >
                 <defs>
                   <marker
@@ -518,7 +571,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama de gestion de requerimientos: el agente propone preguntas de aclaracion, el PO o analista decide alcance y prioridad, y la ambiguedad resuelta tarde en codigo cuesta un reproceso"
+                aria-label="Diagrama de gestión de requerimientos: el agente propone preguntas de aclaración, el PO o analista decide alcance y prioridad, y la ambigüedad resuelta tarde en código cuesta un reproceso"
               >
                 <defs>
                   <marker
@@ -612,11 +665,12 @@
                 <li>
                   <strong>El humano verifica:</strong> lee el diff, corre las
                   pruebas que importan y responde por seguridad y datos
-                  sensibles <cite>(<abbr title="National Institute of Standards and Technology (Instituto Nacional de Estándares y Tecnología (EE. UU.))">NIST</abbr>, 2023)</cite>.
+                  sensibles, según el marco de riesgos del <abbr title="National Institute of Standards and Technology (Instituto Nacional de Estándares y Tecnología (EE. UU.))">NIST</abbr> <cite>(Tabassi, 2023)</cite>.
                 </li>
                 <li>
                   <strong>Puertas irrenunciables:</strong> merge, despliegue a
-                  producción y cualquier operación destructiva o irreversible <cite>(Unión Europea, 2024)</cite>.
+                  producción y operaciones irreversibles; la ley europea exige
+                  supervisión humana en la <abbr title="Inteligencia Artificial">IA</abbr> de alto riesgo <cite>(Unión Europea, 2024)</cite>.
                 </li>
               </ul>
             </div>
@@ -626,7 +680,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama de reparto de responsabilidades por etapa entre la IA y el humano, incluyendo requisitos, con puertas humanas obligatorias en verificacion y entrega"
+                aria-label="Diagrama de reparto de responsabilidades por etapa entre la IA y el humano, incluyendo requisitos, con puertas humanas obligatorias en verificación y entrega"
               >
                 <text
                   x="260"
@@ -714,7 +768,7 @@
                   <strong>Un agente actúa:</strong> lee código, edita archivos, ejecuta tests y guarda aprendizaje <cite>(Wang et al., 2024)</cite>.
                 </li>
                 <li>
-                  <strong>La diferencia:</strong> pedir consejo frente a tener un par-programmer con acceso al proyecto.
+                  <strong>La diferencia:</strong> pedir consejo frente a tener un pair programmer con acceso al proyecto.
                 </li>
               </ul>
             </div>
@@ -724,7 +778,7 @@
                 xmlns="http://www.w3.org/2000/svg"
                 font-family="Space Grotesk,sans-serif"
                 role="img"
-                aria-label="Comparativa chat vs agente"
+                aria-label="Comparativa entre chat y agente: el chat recibe una pregunta y solo genera texto; el agente lee código, edita archivos, ejecuta tests, guarda memoria y actúa sobre el entorno"
               >
                 <defs>
                   <filter
@@ -897,7 +951,7 @@
                   font-size="11"
                   fill="#1B2029"
                 >
-                  Lee codigo
+                  Lee código
                 </text>
                 <line
                   x1="390"
@@ -1007,14 +1061,14 @@
                   font-weight="500"
                   font-style="italic"
                 >
-                  Actua sobre el entorno
+                  Actúa sobre el entorno
                 </text>
               </svg>
             </figure>
           </article>
 
           <article
-            class="slide"
+            class="slide is-dense"
             data-index="7"
             data-module="2"
             data-tone="cyan"
@@ -1024,35 +1078,27 @@
               <h2>El mercado de agentes: precio, licencia y quién corre qué</h2>
               <ul class="slide-list">
                 <li>
-                  <strong>El benchmark de referencia se rompió:</strong> OpenAI
-                  auditó el 27,6% de <abbr title="Software Engineering Benchmark (punto de referencia de ingeniería de software)">SWE-bench</abbr> Verified y halló tests
-                  defectuosos en el 59,4% de los problemas difíciles sin
-                  resolver; dejó de reportarlo y <abbr title="Generative Pre-trained Transformer (transformador preentrenado generativo)">GPT</abbr>-6 Sol se lanzó sin
-                  esa cifra.
+                  <strong>El benchmark se rompió:</strong> OpenAI halló
+                  defectos en el 59,4% de las 138 tareas más difíciles de
+                  <abbr title="Software Engineering Benchmark (punto de referencia de ingeniería de software)">SWE-bench</abbr> Verified y dejó de reportarlo <cite class="cite-multi"><span>(Jimenez et al., 2024;</span> <span>OpenAI, 2026)</span></cite>.
                 </li>
                 <li>
-                  <strong>Sin cifra comparable, quedan los hechos duros:</strong>
-                  precio por token, licencia y qué harness puede correr qué
-                  modelo. Eso sí se verifica en la tarifa oficial de cada
-                  proveedor.
+                  <strong>Tres niveles:</strong> Claude Code es
+                  propietario y oficialmente solo corre Claude <cite>(Anthropic, s. f.-a, s. f.-b)</cite>;
+                  el <abbr title="Command-Line Interface (interfaz de línea de comandos)">CLI</abbr> de Codex es Apache-2.0 y admite otros proveedores <cite>(OpenAI, s. f.-a, s. f.-b)</cite>;
+                  OpenCode y Pi son <abbr title="Massachusetts Institute of Technology (institución que da nombre a la licencia MIT)">MIT</abbr> y agnósticos <cite class="cite-multi"><span>(Anomaly, s. f.-a, s. f.-b;</span> <span>Earendil, s. f.)</span></cite>.
                 </li>
                 <li>
-                  <strong>Pagos y cerrados:</strong> Claude Code (Anthropic) y
-                  Codex (OpenAI) —harness propio y modelo propietario, por
-                  suscripción o consumo. <strong>Abiertos:</strong> OpenCode
-                  —open source, más de 75 proveedores con tu propia llave.
+                  <strong>Otros:</strong> cerrados, Antigravity y Copilot <abbr title="Command-Line Interface (interfaz de línea de comandos)">CLI</abbr>;
+                  abiertos, Gemini <abbr title="Command-Line Interface (interfaz de línea de comandos)">CLI</abbr>, Qwen Code, Cline y Goose <cite class="cite-multi"><span>(Agentic AI Foundation, s. f.;</span> <span>Cline, s. f.;</span> <span>GitHub, s. f.;</span> <span>Google, s. f.-a, s. f.-b;</span> <span>Qwen Team, s. f.)</span></cite>.
                 </li>
                 <li>
-                  <strong>La brecha hoy se mide en precio:</strong> de $10 por
-                  millón de tokens de entrada (<abbr title="Generative Pre-trained Transformer (transformador preentrenado generativo)">GPT</abbr>-6 Sol/Luna, Claude Opus 5.5)
-                  a $0,66 (DeepSeek-V4.1-Flash, licencia <abbr title="Massachusetts Institute of Technology (institución que da nombre a la licencia MIT)">MIT</abbr>) —hasta 15× de
-                  diferencia por el mismo trabajo.
+                  <strong>La mayor brecha de precio, 40× en entrada, separa a
+                  dos cerrados:</strong> Claude Opus 5.5 ($4) y <abbr title="Generative Pre-trained Transformer (transformador preentrenado generativo)">GPT</abbr>-6 Luna ($0,10) <cite class="cite-multi"><span>(Anthropic, s. f.-c;</span> <span>DeepSeek, s. f.-a, s. f.-b;</span> <span>Moonshot AI, s. f.-a, s. f.-b;</span> <span>OpenAI, s. f.-c, s. f.-d;</span> <span>Z.ai, s. f.-a, s. f.-b)</span></cite>.
                 </li>
                 <li>
-                  <strong>La decisión es de arquitectura:</strong> el frontier
-                  dejó de ser exclusivo de quien paga premium. Lo que se
-                  elige ya no es quién puntea un ranking, sino qué modelo
-                  conviene para cada tarea del ciclo.
+                  <strong>La decisión es de arquitectura:</strong> ya en 2025 un
+                  modelo abierto razonó al nivel de los cerrados de su generación <cite>(Guo et al., 2025)</cite>.
                 </li>
               </ul>
             </div>
@@ -1062,46 +1108,52 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Comparacion de agentes de codigo pagos y cerrados (Claude Code de Anthropic, Codex de OpenAI) frente a los abiertos (OpenCode, harness open source con mas de 75 proveedores y llave propia). Debajo, el precio oficial de API por millon de tokens de entrada y salida en septiembre de 2026: GPT-6 Sol y GPT-6 Luna de OpenAI 10 y 50 dolares, Claude Opus 5.5 de Anthropic 10 y 50, Kimi K3 (ultimo checkpoint) de Moonshot 3 y 15, Qwen3.8-Coder de Alibaba 1 y 5, y DeepSeek-V4.1-Flash con licencia MIT 0,66 y 1,98. Hasta quince veces de diferencia de precio por el mismo trabajo"
+                aria-label="Agentes de código en tres niveles. Propietario: Claude Code de Anthropic, código cerrado y oficialmente solo modelos Claude; también Antigravity y Copilot CLI. CLI abierto: Codex de OpenAI, CLI Apache-2.0 que usa OpenAI por defecto y admite otros proveedores; también Gemini CLI y Qwen Code. Abierto y agnóstico: OpenCode y Pi, licencia MIT, gratis, más de 200 proveedores y modelos locales; también Cline y Goose. Debajo, el precio oficial de API por millón de tokens de entrada y salida al 1 de diciembre de 2026: GPT-6.2 Sol de OpenAI 2 y 10 dólares (GPT-6 Luna 0,10 y 0,50) y Claude Opus 5.5 de Anthropic 4 y 20, ambos cerrados; con pesos descargables, Kimi K3 de Moonshot AI 3 y 15 y GLM-5.3 de Z.ai 1,40 y 4,40, con licencias propias, y DeepSeek-V4.1-Flash, licencia MIT, 0,30 y 1,20 en tarifa pico. Hasta cuarenta veces de diferencia en precio de entrada entre dos modelos cerrados, Opus 5.5 y GPT-6 Luna; unas trece veces entre Opus y DeepSeek en tarifa pico. Oficialmente, Claude Code solo corre Claude; Codex, OpenCode y Pi aceptan otros"
               >
                 <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">AGENTES DE CÓDIGO EN EL MERCADO</text>
-                <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">tarifas oficiales de API · septiembre 2026</text>
+                <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">licencia, modelos y tarifas oficiales de API · 1 de diciembre de 2026</text>
 
-                <text x="140" y="54" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="600" letter-spacing="1">PAGOS / CERRADOS</text>
-                <text x="380" y="54" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="600" letter-spacing="1">GRATUITOS / ABIERTOS</text>
+                <text x="94" y="52" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="600" letter-spacing="1">PROPIETARIO</text>
+                <rect x="16" y="60" width="156" height="94" rx="9" fill="#EDF1F7" stroke="#7189B8" stroke-width="1.4" />
+                <text x="94" y="80" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="700">Claude Code</text>
+                <text x="94" y="95" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">Anthropic · código cerrado</text>
+                <text x="94" y="111" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="7.5">oficialmente solo modelos Claude</text>
+                <line x1="30" y1="122" x2="158" y2="122" stroke="#B8C2D0" stroke-width="0.8" />
+                <text x="94" y="138" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5" font-style="italic">también: Antigravity · Copilot CLI</text>
 
-                <rect x="40" y="64" width="200" height="42" rx="9" fill="#EDF1F7" stroke="#4E93B0" stroke-width="1.4" />
-                <text x="140" y="83" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="700">Claude Code</text>
-                <text x="140" y="98" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">Anthropic · suscripción o API</text>
+                <text x="260" y="52" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="600" letter-spacing="1">CLI ABIERTO</text>
+                <rect x="182" y="60" width="156" height="94" rx="9" fill="#EAF3F6" stroke="#4E93B0" stroke-width="1.4" />
+                <text x="260" y="80" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="700">Codex</text>
+                <text x="260" y="95" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">OpenAI · CLI Apache-2.0</text>
+                <text x="260" y="111" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="7.5">OpenAI por defecto; admite otros</text>
+                <line x1="196" y1="122" x2="324" y2="122" stroke="#B8C2D0" stroke-width="0.8" />
+                <text x="260" y="138" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5" font-style="italic">también: Gemini CLI · Qwen Code</text>
 
-                <rect x="40" y="112" width="200" height="42" rx="9" fill="#EDF1F7" stroke="#7189B8" stroke-width="1.4" />
-                <text x="140" y="131" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="700">Codex</text>
-                <text x="140" y="146" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">OpenAI · suscripción o API</text>
-
-                <rect x="280" y="64" width="200" height="42" rx="9" fill="#E4EFD3" stroke="#66862E" stroke-width="1.4" />
-                <text x="380" y="83" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="700">OpenCode</text>
-                <text x="380" y="98" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">harness open source</text>
-
-                <rect x="280" y="112" width="200" height="42" rx="9" fill="#E4EFD3" stroke="#66862E" stroke-width="1.4" />
-                <text x="380" y="129" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="700">+75 proveedores (BYOK)</text>
-                <text x="380" y="144" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">DeepSeek · Qwen · Kimi · GLM</text>
+                <text x="426" y="52" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="600" letter-spacing="1">ABIERTO Y AGNÓSTICO</text>
+                <rect x="348" y="60" width="156" height="94" rx="9" fill="#E4EFD3" stroke="#66862E" stroke-width="1.4" />
+                <text x="426" y="80" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="700">OpenCode · Pi</text>
+                <text x="426" y="95" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">MIT · gratis (pagas el modelo)</text>
+                <text x="426" y="111" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="7.5">+200 proveedores y modelos locales</text>
+                <line x1="362" y1="122" x2="490" y2="122" stroke="#B8C2D0" stroke-width="0.8" />
+                <text x="426" y="138" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5" font-style="italic">también: Cline · Goose</text>
 
                 <line x1="16" y1="168" x2="504" y2="168" stroke="#B8C2D0" stroke-width="1" />
                 <text x="16" y="184" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">¿QUÉ CUESTAN? (ENTRADA / SALIDA POR M TOK)</text>
+                <text x="504" y="184" text-anchor="end" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5" font-style="italic">pesos descargables →</text>
 
-                <!-- GPT-6 Sol/Luna -->
+                <!-- GPT-6.2 Sol / GPT-6 Luna -->
                 <rect x="28" y="196" width="88" height="84" rx="8" fill="#F4F7FA" stroke="#A8781A" stroke-width="1.3" />
-                <text x="72" y="212" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">GPT-6 Sol/Luna</text>
+                <text x="72" y="212" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">GPT-6.2 Sol</text>
                 <text x="72" y="230" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">OpenAI · cerrado</text>
-                <text x="72" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$10 / $50</text>
-                <text x="72" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">frontier</text>
+                <text x="72" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$2 / $10</text>
+                <text x="72" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">Luna: $0,10 / $0,50</text>
 
                 <!-- Claude Opus 5.5 -->
                 <rect x="122" y="196" width="88" height="84" rx="8" fill="#F4F7FA" stroke="#7189B8" stroke-width="1.3" />
                 <text x="166" y="212" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">Claude Opus 5.5</text>
                 <text x="166" y="230" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">Anthropic · cerrado</text>
-                <text x="166" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$10 / $50</text>
-                <text x="166" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">frontier</text>
+                <text x="166" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$4 / $20</text>
+                <text x="166" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">gama alta</text>
 
                 <line x1="216" y1="210" x2="216" y2="266" stroke="#B8C2D0" stroke-width="1" stroke-dasharray="3 3" />
 
@@ -1110,30 +1162,30 @@
                 <text x="266" y="212" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">Kimi K3</text>
                 <text x="266" y="230" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">Moonshot AI</text>
                 <text x="266" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$3 / $15</text>
-                <text x="266" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">latest checkpoint</text>
+                <text x="266" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">licencia propia</text>
 
-                <!-- Qwen3.8-Coder -->
+                <!-- GLM-5.3 -->
                 <rect x="316" y="196" width="88" height="84" rx="8" fill="#F4F7FA" stroke="#4E8F82" stroke-width="1.3" />
-                <text x="360" y="212" text-anchor="middle" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">Qwen3.8-Coder</text>
-                <text x="360" y="230" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">Alibaba</text>
-                <text x="360" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$1 / $5</text>
-                <text x="360" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">open weights</text>
+                <text x="360" y="212" text-anchor="middle" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">GLM-5.3</text>
+                <text x="360" y="230" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">Z.ai</text>
+                <text x="360" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$1,40 / $4,40</text>
+                <text x="360" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">licencia propia</text>
 
                 <!-- DeepSeek-V4.1-Flash -->
                 <rect x="410" y="196" width="88" height="84" rx="8" fill="#F4F7FA" stroke="#B86F24" stroke-width="1.3" />
                 <text x="454" y="212" text-anchor="middle" fill="#9A5B12" font-family="Space Grotesk,sans-serif" font-size="8" font-weight="700">DeepSeek-V4.1-Flash</text>
                 <text x="454" y="230" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">DeepSeek</text>
-                <text x="454" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$0,66 / $1,98</text>
-                <text x="454" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">MIT · fast tier</text>
+                <text x="454" y="248" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700">$0,30 / $1,20</text>
+                <text x="454" y="266" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7">MIT · pico (valle −50%)</text>
 
-                <text x="260" y="300" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">hasta 15× de diferencia de precio por el mismo trabajo</text>
-                <text x="260" y="316" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8">precio de entrada / salida por millón de tokens, según tarifa oficial de cada proveedor</text>
-                <text x="260" y="336" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9">Claude Code y Codex corren los cerrados; OpenCode puede correr cualquiera</text>
+                <text x="260" y="300" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">hasta 40× de diferencia en precio de entrada</text>
+                <text x="260" y="316" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8">entre dos cerrados (Opus 5.5 y GPT-6 Luna); Opus frente a DeepSeek (MIT): ≈13× en pico</text>
+                <text x="260" y="336" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9">Oficialmente, Claude Code solo corre Claude; Codex, OpenCode y Pi aceptan otros</text>
               </svg>
             </figure>
           </article>
 
-          <!-- M3: 4. Evidencia: que dicen los datos -->
+          <!-- M3: 4. Evidencia: qué dicen los datos -->
 
           <article
             class="slide"
@@ -1146,29 +1198,24 @@
               <h2>Velocidad y adopción: lo que miden los estudios</h2>
               <ul class="slide-list">
                 <li>
-                  <strong>55% más rápido:</strong> 95 desarrolladores completaron
-                  la misma tarea con y sin GitHub Copilot —1h11 frente a
-                  2h41— en un experimento controlado <cite>(Kalliamvakou, 2024)</cite>.
+                  <strong>55% menos tiempo:</strong> en un experimento
+                  con una sola tarea, el grupo con GitHub Copilot tardó 1h11
+                  frente a 2h41 (35 por grupo) <cite>(Peng et al., 2023)</cite>.
                 </li>
                 <li>
-                  <strong>21% menos tiempo en tareas complejas de empresa:</strong>
-                  ensayo controlado con 96 ingenieros de Google usando
-                  autocompletado y generación de código con <abbr title="Inteligencia Artificial">IA</abbr> <cite>(Paradis et al., 2024)</cite>.
+                  <strong>~21% menos tiempo en una tarea compleja de empresa:</strong> ensayo
+                  controlado con 96 ingenieros de Google; intervalo de
+                  confianza amplio <cite>(Paradis et al., 2025)</cite>.
                 </li>
                 <li>
-                  <strong>Hasta 2x más rápido en tareas puntuales:</strong> los
-                  equipos que adoptan <abbr title="Inteligencia Artificial">IA</abbr> generativa reportan 20-30% más
-                  eficiencia <cite>(Karaci Deniz et al., 2023)</cite>.
+                  <strong>Hasta 2× más rápido en tareas rutinarias:</strong> generar o
+                  documentar código, y mucho menos en las complejas, según un
+                  estudio interno de McKinsey <cite>(Karaci Deniz et al., 2023)</cite>.
                 </li>
                 <li>
                   <strong>La adopción ya es mayoritaria:</strong> 90% de casi
-                  5.000 profesionales usa <abbr title="Inteligencia Artificial">IA</abbr> a diario, y más del 80% percibe
-                  una mejora de productividad <cite>(<abbr title="DevOps Research and Assessment (investigación y evaluación de DevOps (Google Cloud))">DevOps Research and Assessment (DORA)</abbr>, 2025)</cite>.
-                </li>
-                <li>
-                  <strong>Pero adoptar no es suficiente:</strong> la misma
-                  medición encuentra que la <abbr title="Inteligencia Artificial">IA</abbr> amplifica tanto las fortalezas
-                  como las debilidades de cada organización <cite>(<abbr title="DevOps Research and Assessment (investigación y evaluación de DevOps (Google Cloud))">DORA</abbr>, 2025)</cite>.
+                  5.000 profesionales usa <abbr title="Inteligencia Artificial">IA</abbr> en su trabajo y más del 80%
+                  percibe una mejora de productividad <cite>(DeBellis et al., 2025)</cite>.
                 </li>
               </ul>
             </div>
@@ -1178,10 +1225,10 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Grafico de barras con la reduccion de tiempo en tareas medida por tres estudios controlados (GitHub, Google, McKinsey), y dos indicadores de adopcion diaria y productividad percibida segun DORA 2025"
+                aria-label="Gráfico de barras con la reducción de tiempo en tareas medida por dos experimentos controlados (GitHub Copilot 55%, Google cerca de 21%) y un estudio interno de McKinsey (hasta 2 veces más rápido en tareas rutinarias), y dos indicadores de DORA 2025: 90% usa IA en su trabajo y más del 80% percibe mejora de productividad"
               >
                 <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">REDUCCIÓN DE TIEMPO EN TAREAS CON IA</text>
-                <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">muestras y metodologías distintas, todas con grupo de control</text>
+                <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">muestras y metodologías distintas · McKinsey: estudio interno, sin revisión por pares</text>
 
                 <!-- Barra 1: GitHub Copilot -->
                 <text x="170" y="70" text-anchor="end" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="500">GitHub Copilot</text>
@@ -1194,17 +1241,17 @@
                 <text x="272" y="114" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">21%</text>
 
                 <!-- Barra 3: McKinsey -->
-                <text x="170" y="158" text-anchor="end" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="500">McKinsey (equipos)</text>
-                <rect x="180" y="140" width="108" height="28" rx="6" fill="#F4F7FA" stroke="#7189B8" stroke-width="1.3" />
-                <text x="296" y="158" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">20&ndash;30%</text>
+                <text x="170" y="158" text-anchor="end" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="500">McKinsey (rutinarias)</text>
+                <rect x="180" y="140" width="200" height="28" rx="6" fill="#F4F7FA" stroke="#7189B8" stroke-width="1.3" stroke-dasharray="4 3" />
+                <text x="388" y="158" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">hasta 2&times;</text>
 
                 <line x1="16" y1="186" x2="504" y2="186" stroke="#B8C2D0" stroke-width="1" />
                 <text x="16" y="202" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">ADOPCIÓN YA ES MAYORITARIA</text>
 
-                <!-- Tile 1: adopcion diaria -->
+                <!-- Tile 1: adopcion en el trabajo -->
                 <rect x="40" y="212" width="200" height="96" rx="12" fill="#EDF1F7" stroke="#4E93B0" stroke-width="1.4" />
                 <text x="140" y="254" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="28" font-weight="700">90%</text>
-                <text x="140" y="272" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">usa IA a diario</text>
+                <text x="140" y="272" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">usa IA en su trabajo</text>
                 <text x="140" y="298" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8">DORA · n≈5.000 · 2025</text>
 
                 <!-- Tile 2: productividad percibida -->
@@ -1230,30 +1277,25 @@
               <h2>El matiz: el contexto decide cuánto ayuda la <abbr title="Inteligencia Artificial">IA</abbr></h2>
               <ul class="slide-list">
                 <li>
-                  <strong>No es parejo:</strong> en código nuevo y de baja
-                  complejidad la <abbr title="Inteligencia Artificial">IA</abbr> aporta 30-40% de productividad; en código
-                  existente y complejo, apenas 0-10% <cite>(Denisov-Blanch, Stanford <abbr title="Stanford Software Engineering Productivity Research (investigación de productividad en ingeniería de software (Stanford))">SWEPR</abbr>)</cite>.
+                  <strong>No es parejo:</strong> en código nuevo y simple la <abbr title="Inteligencia Artificial">IA</abbr>
+                  aporta 30-40%; en código existente y complejo, 0-10% o incluso
+                  menos <cite>(Denisov-Blanch, 2025)</cite>.
                 </li>
                 <li>
-                  <strong>A veces resta:</strong> un ensayo con 16
-                  desarrolladores experimentados y 246 tareas reales encontró
-                  que usar <abbr title="Inteligencia Artificial">IA</abbr> los hizo 19% más lentos en repos complejos que
-                  ya conocían <cite>(Becker et al., 2025)</cite>.
+                  <strong>A veces resta:</strong> 16 desarrolladores
+                  experimentados, 246 tareas reales y herramientas de inicios de
+                  2025: 19% más lentos <cite>(Becker et al., 2025)</cite>. El
+                  seguimiento de 2026 sugiere aceleración, pero <abbr title="Model Evaluation and Threat Research (evaluación e investigación de modelos)">METR</abbr> lo
+                  considera evidencia débil <cite>(Becker et al., 2026)</cite>.
                 </li>
                 <li>
-                  <strong>La percepción engaña:</strong> esos mismos
-                  desarrolladores estimaron que la <abbr title="Inteligencia Artificial">IA</abbr> los había hecho 20% más
-                  rápidos —la brecha entre sentirse productivo y serlo es
-                  real <cite>(Becker et al., 2025)</cite>.
+                  <strong>La percepción engaña:</strong> al terminar, esos
+                  mismos desarrolladores creían que la <abbr title="Inteligencia Artificial">IA</abbr> los había hecho 20%
+                  más rápidos <cite>(Becker et al., 2025)</cite>.
                 </li>
                 <li>
-                  <strong>La ganancia neta no es el código generado:</strong>
-                  depende de cuánto se pierde después en revisión y reproceso <cite>(Denisov-Blanch, Stanford <abbr title="Stanford Software Engineering Productivity Research (investigación de productividad en ingeniería de software (Stanford))">SWEPR</abbr>)</cite>.
-                </li>
-                <li>
-                  <strong>Pero adoptar no es suficiente:</strong> la misma
-                  medición encuentra que la <abbr title="Inteligencia Artificial">IA</abbr> amplifica tanto las fortalezas
-                  como las debilidades de cada organización <cite>(<abbr title="DevOps Research and Assessment (investigación y evaluación de DevOps (Google Cloud))">DevOps Research and Assessment (DORA)</abbr>, 2025)</cite>.
+                  <strong>La ganancia neta no es el código generado:</strong> la que
+                  reporta el estudio ronda 15-20% tras revisión y reproceso <cite>(Denisov-Blanch, 2025)</cite>.
                 </li>
                 <li>
                   <strong>La conclusión no cambia:</strong> la <abbr title="Inteligencia Artificial">IA</abbr> rinde más
@@ -1268,7 +1310,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Comparacion de la ganancia de productividad de la IA segun la complejidad del codigo, y grafico divergente que contrasta la velocidad percibida frente a la velocidad medida en un ensayo controlado"
+                aria-label="Comparación de la ganancia de productividad de la IA según la complejidad del código, y gráfico divergente que contrasta la velocidad percibida frente a la velocidad medida en un ensayo controlado"
               >
                 <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">CONTEXTO IMPORTA: DOS ESTUDIOS</text>
                 <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">misma tecnología, resultados opuestos</text>
@@ -1287,7 +1329,7 @@
                 <text x="380" y="110" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="20" font-weight="700">0&ndash;10%</text>
                 <text x="380" y="126" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8.5">ganancia de productividad</text>
 
-                <text x="260" y="150" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8">Stanford Software Engineering Productivity Research</text>
+                <text x="260" y="150" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8">Stanford SWEPR · Denisov-Blanch, 2025 (charla, 136 equipos)</text>
 
                 <line x1="16" y1="168" x2="504" y2="168" stroke="#B8C2D0" stroke-width="1" />
                 <text x="16" y="184" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">EXPECTATIVA VS REALIDAD (METR, 2025)</text>
@@ -1295,7 +1337,7 @@
                 <line x1="260" y1="204" x2="260" y2="280" stroke="#B8C2D0" stroke-width="1" />
 
                 <!-- Percepcion (positiva, derecha) -->
-                <text x="294" y="210" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8.5">Percepción (antes de empezar)</text>
+                <text x="294" y="210" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8.5">Percepción (al terminar)</text>
                 <rect x="260" y="214" width="68" height="24" rx="5" fill="#E4EFD3" stroke="#66862E" stroke-width="1.3" />
                 <text x="332" y="230" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700">+20%</text>
 
@@ -1324,7 +1366,7 @@
                 <li>
                   <strong>El hallazgo:</strong> la misma medición de <abbr title="DevOps Research and Assessment (investigación y evaluación de DevOps (Google Cloud))">DevOps Research and Assessment (DORA)</abbr>
                   encuentra que la <abbr title="Inteligencia Artificial">IA</abbr> amplifica tanto las fortalezas como las
-                  debilidades de cada organización <cite>(<abbr title="DevOps Research and Assessment (investigación y evaluación de DevOps (Google Cloud))">DORA</abbr>, 2025)</cite>.
+                  debilidades de cada organización <cite>(DeBellis et al., 2025)</cite>.
                 </li>
                 <li>
                   <strong>Sin reglas, amplifica el caos:</strong> procesos
@@ -1338,9 +1380,11 @@
                   del desarrollador, no en un generador ciego.
                 </li>
                 <li>
-                  <strong>La diferencia no es el modelo:</strong> es el
+                  <strong>El modelo solo no basta:</strong> cuenta el
                   contexto que se le entrega —specs, arquitectura, límites—
-                  antes de dejarlo actuar.
+                  antes de dejarlo actuar, y cuenta que sea preciso: por sí
+                  solo, un archivo de contexto no suele mejorar la tasa de
+                  éxito <cite>(Gloaguen et al., 2026)</cite>.
                 </li>
                 <li>
                   <strong>Por eso el criterio humano no desaparece:</strong>
@@ -1355,7 +1399,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama del efecto amplificador de la IA: sin reglas explicitas y especificaciones amplifica el caos organizacional, con reglas y especificaciones amplifica el criterio y se convierte en extension del desarrollador"
+                aria-label="Diagrama del efecto amplificador de la IA: sin reglas explícitas y especificaciones amplifica el caos organizacional, con reglas y especificaciones amplifica el criterio y se convierte en extensión del desarrollador"
               >
                 <defs>
                   <marker
@@ -1422,7 +1466,7 @@
           </article>
 
           <article
-            class="slide"
+            class="slide is-text-wide"
             data-index="11"
             data-module="3"
             data-tone="red"
@@ -1432,31 +1476,29 @@
               <h2>Riesgos consolidados: qué falla cuando la <abbr title="Inteligencia Artificial">IA</abbr> actúa sin reglas</h2>
               <ul class="slide-list">
                 <li>
-                  <strong>Riesgo de seguridad:</strong> sin revisión, el
-                  código generado introduce vulnerabilidades en 45% de los
-                  casos —hasta 72% en Java— y acumula 2.74x más fallos que el
-                  código escrito por humanos <cite>(Veracode, 2025)</cite>.
+                  <strong>Riesgo de seguridad:</strong> sin revisión, 45%
+                  de las muestras generadas falla pruebas de seguridad (72% en Java) <cite>(Veracode, 2025)</cite>;
+                  en pull requests reales, el código con <abbr title="Inteligencia Artificial">IA</abbr> tiene ~1,7× más
+                  problemas <cite>(Loker, 2025)</cite>.
                 </li>
                 <li>
                   <strong>Memoria escasa del agente:</strong> decidir bien
                   exige conocer el sistema y las reglas ya documentadas, pero
                   los archivos de contexto casi nunca cubren seguridad
-                  (14.8%) ni rendimiento (14.5%) —el agente decide sin esa
+                  (14,8%) ni rendimiento (14,5%) —el agente decide sin esa
                   memoria <cite>(Chatlatanagulchai et al., 2025)</cite>.
                 </li>
                 <li>
-                  <strong>Desconexión con el código y las reglas:</strong> el
-                  uso libre del agente ignora oportunidades de reutilización
-                  y genera redundancia <cite>(Huang et al., 2026)</cite>;
-                  entre 2020 y 2024 el refactor cayó de 24.1% a 9.5% de los
-                  commits mientras el código copiado y pegado subió de 8.3% a
-                  12.3% <cite>(GitClear, 2025)</cite>.
+                  <strong>Desconexión con el código y las reglas:</strong> los
+                  agentes suelen ignorar la reutilización y generan redundancia <cite>(Huang et al., 2026)</cite>;
+                  de 2020 a 2024 las líneas movidas (proxy de refactor) bajaron
+                  de 24,1% a 9,5% del total cambiado y las copiadas subieron a 12,3% <cite>(GitClear, 2025)</cite>.
                 </li>
                 <li>
                   <strong>La consecuencia:</strong> 88% de los desarrolladores
                   reporta al menos un impacto negativo de la <abbr title="Inteligencia Artificial">IA</abbr> en deuda
-                  técnica, y 53% lo atribuye a código que parece correcto pero
-                  no es confiable <cite>(Sonar, 2026)</cite>.
+                  técnica, y 53% señala en concreto código que parece correcto
+                  pero no es confiable <cite>(Sonar, 2026)</cite>.
                 </li>
                 <li>
                   <strong>La raíz común:</strong> cuando el criterio del
@@ -1473,7 +1515,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Cuatro tarjetas de riesgo consolidadas: seguridad, memoria escasa del agente, desconexion con el codigo y las reglas, y deuda tecnica como consecuencia, todas originadas por la ausencia de reglas explicitas"
+                aria-label="Cuatro tarjetas de riesgo consolidadas: seguridad, memoria escasa del agente, desconexión con el código y las reglas, y deuda técnica como consecuencia, todas originadas por la ausencia de reglas explícitas"
               >
                 <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">RIESGOS CUANDO LA IA ACTÚA SIN REGLAS</text>
                 <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">cuatro fallas, una misma causa</text>
@@ -1482,21 +1524,21 @@
                 <rect x="22" y="44" width="228" height="100" rx="10" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.4" />
                 <text x="136" y="64" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Seguridad</text>
                 <text x="136" y="92" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="21" font-weight="700">45%</text>
-                <text x="136" y="108" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">código con vulnerabilidades</text>
+                <text x="136" y="108" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">muestras fallan pruebas de seguridad</text>
                 <text x="136" y="132" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">Veracode, 2025</text>
 
                 <!-- Card 2: Memoria escasa -->
                 <rect x="270" y="44" width="228" height="100" rx="10" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.4" />
                 <text x="384" y="64" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Memoria escasa</text>
-                <text x="384" y="92" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="21" font-weight="700">14.8%</text>
+                <text x="384" y="92" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="21" font-weight="700">14,8%</text>
                 <text x="384" y="108" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">de context files cubre seguridad</text>
                 <text x="384" y="132" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">Chatlatanagulchai et al., 2025</text>
 
                 <!-- Card 3: Desconexion -->
                 <rect x="22" y="156" width="228" height="100" rx="10" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.4" />
                 <text x="136" y="176" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Código desconectado</text>
-                <text x="136" y="203" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="16" font-weight="700">24.1%&rarr;9.5%</text>
-                <text x="136" y="219" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">refactor perdido (2020&ndash;24)</text>
+                <text x="136" y="203" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="16" font-weight="700">24,1%&rarr;9,5%</text>
+                <text x="136" y="219" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">líneas movidas, proxy de refactor (2020&ndash;24)</text>
                 <text x="136" y="243" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">GitClear, 2025</text>
 
                 <!-- Card 4: Deuda tecnica -->
@@ -1517,10 +1559,10 @@
             </figure>
           </article>
 
-          <!-- M4: 5. La respuesta: ingenieria aplicada -->
+          <!-- M4: 5. La respuesta: ingeniería aplicada -->
 
           <article
-            class="slide"
+            class="slide is-dense"
             data-index="12"
             data-module="4"
             data-tone="purple"
@@ -1553,8 +1595,9 @@
                 </li>
                 <li>
                   <strong>El patrón se repite:</strong> cada riesgo de la
-                  diapositiva anterior desaparece cuando una de estas tres
-                  piezas está presente.
+                  diapositiva anterior se reduce cuando una de estas tres
+                  piezas está presente, aunque ninguna lo elimina por sí
+                  sola.
                 </li>
                 <li>
                   <strong>La propuesta concreta:</strong> archivos de
@@ -1627,8 +1670,9 @@
               <h2>De pedir y rezar a un proceso de ingeniería</h2>
               <ul class="slide-list">
                 <li>
-                  <strong>El cuello de botella se movió:</strong> dejó de
-                  estar en escribir código y pasó a especificar y verificar <cite>(Hou et al., 2024)</cite>.
+                  <strong>El cuello de botella se movió:</strong> de escribir
+                  código a especificar y verificar, donde hoy se pierde parte
+                  de la ganancia <cite>(Denisov-Blanch, 2025)</cite>.
                 </li>
                 <li>
                   <strong>La respuesta no es un prompt mejor:</strong> es un
@@ -1643,7 +1687,7 @@
                 <li>
                   <strong>No es nuevo:</strong> son los mismos principios de
                   ingeniería de software —requisitos, arquitectura,
-                  trazabilidad— aplicados al flujo con <abbr title="Inteligencia Artificial">IA</abbr> <cite>(Hou et al., 2024)</cite>.
+                  trazabilidad— aplicados al flujo con <abbr title="Inteligencia Artificial">IA</abbr>.
                 </li>
                 <li>
                   <strong>El resultado:</strong> un agente que decide con el
@@ -1658,7 +1702,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Comparacion entre pedir y rezar con un prompt suelto, y un proceso de ingenieria aplicada a la IA con cuatro pasos: contexto, especificar, aplicar y verificar"
+                aria-label="Comparación entre pedir y rezar con un prompt suelto, y un proceso de ingeniería aplicada a la IA con cuatro pasos: contexto, especificar, aplicar y verificar"
               >
                 <defs>
                   <marker
@@ -1761,7 +1805,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama del ecosistema completo: levantamiento de requerimientos y arquitectura alimentan a la memoria persistente, al contrato previo al codigo (SDD o TDD) y a los patrones codificados, que convergen en un sistema profesional"
+                aria-label="Diagrama del ecosistema completo: levantamiento de requerimientos y arquitectura alimentan a la memoria persistente, al contrato previo al código (SDD o TDD) y a los patrones codificados, que convergen en un sistema profesional"
               >
                 <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">EL ECOSISTEMA COMPLETO</text>
                 <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">cinco piezas, no cinco productos: cualquier herramienta que las implemente</text>
@@ -1862,7 +1906,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama del trabajo previo a la primera reunion: tres entradas —fortaleza propia con capacidades e historial de proyectos, senales del mercado con empresas aledanas y proyectos previos del sector, y la persona que decide con las noticias de su area— convergen en un mapeo manual que hoy se hace a mano y desemboca en la primera reunion con el cliente. Una franja inferior indica que todo el contexto vive en quien lo levanto y se rehace desde cero con cada cliente"
+                aria-label="Diagrama del trabajo previo a la primera reunión: tres entradas —fortaleza propia con capacidades e historial de proyectos, señales del mercado con empresas aledañas y proyectos previos del sector, y la persona que decide con las noticias de su área— convergen en un mapeo manual que hoy se hace a mano y desemboca en la primera reunión con el cliente. Una franja inferior indica que todo el contexto vive en quien lo levantó y se rehace desde cero con cada cliente"
               >
                 <defs>
                   <marker id="ar-a16" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -1958,7 +2002,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama del discovery: un intento de propuesta entra a las reuniones de aterrizaje que gestionan marketing y delivery, y de ahi sale el brief en versiones sucesivas; una flecha de retorno del brief a las reuniones esta rotulada lo que cree querer no es lo que necesita. Del brief sale el PRD de la propuesta, y una caja punteada indica que el arquitecto y el desarrollador acompanan validando viabilidad tecnica, no el alcance. Una franja final dice que el brief no es un acta sino la version actual de un acuerdo, con fecha, motivo y quien pidio cada cambio"
+                aria-label="Diagrama del discovery: un intento de propuesta entra a las reuniones de aterrizaje que gestionan marketing y delivery, y de ahí sale el brief en versiones sucesivas; una flecha de retorno del brief a las reuniones está rotulada lo que cree querer no es lo que necesita. Del brief sale el PRD de la propuesta, y una caja punteada indica que el arquitecto y el desarrollador acompañan validando viabilidad técnica, no el alcance. Una franja final dice que el brief no es un acta sino la versión actual de un acuerdo, con fecha, motivo y quién pidió cada cambio"
               >
                 <defs>
                   <marker id="ar-b17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -2063,7 +2107,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Comparacion en dos paneles. Panel antes: correos y hojas de calculo, el contexto vive en quien lo levanto, la propuesta siguiente arranca de cero, mapeo manual cliente por cliente. Panel ahora: HubSpot, Diio y similares; clientes, ideas y propuestas previas almacenadas; relaciones con clientes internos ya mapeadas; almacenamiento persistente. Una franja inferior marca la brecha: guardar no es recordar, nadie relee el historial al escribir la propuesta siguiente, y no falta informacion sino que entre al documento en el momento correcto"
+                aria-label="Comparación en dos paneles. Panel antes: correos y hojas de cálculo, el contexto vive en quien lo levantó, la propuesta siguiente arranca de cero, mapeo manual cliente por cliente. Panel ahora: HubSpot, Diio y similares; clientes, ideas y propuestas previas almacenadas; relaciones con clientes internos ya mapeadas; almacenamiento persistente. Una franja inferior marca la brecha: guardar no es recordar, nadie relee el historial al escribir la propuesta siguiente, y no falta información sino que entre al documento en el momento correcto"
               >
                 <defs>
                   <marker id="ar-c18" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -2137,7 +2181,7 @@
                 </li>
                 <li>
                   <strong>El brief estable es la puerta:</strong> cuando deja de
-                  moverse &mdash;y s&oacute;lo entonces&mdash; entra el
+                  moverse &mdash;y solo entonces&mdash; entra el
                   desarrollo por especificaciones, ya validado por los dos
                   equipos y por el cliente.
                 </li>
@@ -2155,7 +2199,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama de un ciclo de cuatro pasos alrededor de una memoria del negocio persistente y consultable que reune el CRM, las propuestas previas y las senales del mercado. Paso uno: extraer senales, CRM y propuestas previas del mercado. Paso dos: comparar contra el historial y contra lo que ya funciono. Paso tres: mejorar, una nueva version con el porque del cambio. Paso cuatro: validar, marketing y delivery y despues el cliente, marcado como human in the loop, y desde ahi el ciclo vuelve a empezar. Del paso cuatro sale una franja final: brief estable hacia desarrollo por especificaciones, validado por los dos equipos y por el cliente antes de escribir codigo. Una nota indica que el bucle de la propuesta esta en roadmap"
+                aria-label="Diagrama de un ciclo de cuatro pasos alrededor de una memoria del negocio persistente y consultable que reúne el CRM, las propuestas previas y las señales del mercado. Paso uno: extraer señales, CRM y propuestas previas del mercado. Paso dos: comparar contra el historial y contra lo que ya funcionó. Paso tres: mejorar, una nueva versión con el porqué del cambio. Paso cuatro: validar, marketing y delivery y después el cliente, marcado como human in the loop, y desde ahí el ciclo vuelve a empezar. Del paso cuatro sale una franja final: brief estable hacia desarrollo por especificaciones, validado por los dos equipos y por el cliente antes de escribir código. Una nota indica que el bucle de la propuesta está en roadmap"
               >
                 <defs>
                   <marker id="ar-d19" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -2236,8 +2280,8 @@
                   convertidas en reglas que el agente sigue, no en intuición.
                 </li>
                 <li>
-                  <strong>Trazabilidad de punta a punta:</strong> cada línea
-                  de código se rastrea hasta el requisito que la justifica
+                  <strong>Trazabilidad de punta a punta:</strong> el código
+                  se rastrea hasta el requisito que lo justifica
                   —el mismo principio del reparto por etapa que ya vimos.
                 </li>
                 <li>
@@ -2253,7 +2297,7 @@
                 xmlns="http://www.w3.org/2000/svg"
                 font-family="Space Grotesk,sans-serif"
                 role="img"
-                aria-label="Diagrama de seis fases —entender, decidir, descomponer, traducir, construir, cerrar— con trazabilidad de extremo a extremo; entender y descomponer resaltadas como la primera etapa, donde nacen el PRD y las epicas"
+                aria-label="Diagrama de seis fases —entender, decidir, descomponer, traducir, construir, cerrar— con trazabilidad de extremo a extremo; entender y descomponer resaltadas como la primera etapa, donde nacen el PRD y las épicas"
               >
                 <defs>
                   <marker
@@ -2393,7 +2437,9 @@
             <figure class="slide-figure">
               <img
                 src="assets/images/screenshot-esfuerzo-etapa.jpeg"
-                alt="Panel de esfuerzo por etapa: decisiones, cambios, descartes y supuestos para brief, PRD, arquitectura y UX, y descomposicion del PRD al codigo en 4 epicas, 26 historias, 26 specs y 382 tareas"
+                width="1048"
+                height="749"
+                alt="Panel de esfuerzo por etapa: decisiones, cambios, descartes y supuestos para brief, PRD, arquitectura y UX, y descomposición del PRD al código en 4 épicas, 26 historias, 26 specs y 382 tareas"
               />
             </figure>
           </article>
@@ -2437,7 +2483,9 @@
             <figure class="slide-figure">
               <img
                 src="assets/images/screenshot-kanban-prd-epics.jpeg"
-                alt="Tablero kanban que conecta requisitos del PRD, epicas, historias de usuario y specs generadas, mostrando trazabilidad de extremo a extremo"
+                width="1005"
+                height="717"
+                alt="Tablero kanban que conecta requisitos del PRD, épicas, historias de usuario y specs generadas, mostrando trazabilidad de extremo a extremo"
               />
             </figure>
           </article>
@@ -2481,7 +2529,9 @@
             <figure class="slide-figure">
               <img
                 src="assets/images/screenshot-prd-documento.jpeg"
-                alt="Documento PRD con proposito, vision y por que ahora, consumido por las fases de diseno, arquitectura y epicas del flujo"
+                width="1036"
+                height="787"
+                alt="Documento PRD con propósito, visión y por qué ahora, consumido por las fases de diseño, arquitectura y épicas del flujo"
               />
             </figure>
           </article>
@@ -2512,9 +2562,10 @@
                   consultable por etapa.
                 </li>
                 <li>
-                  <strong>Esto es lo que cierra el riesgo de memoria
+                  <strong>Esto es lo que reduce el riesgo de memoria
                   escasa:</strong> el agente no necesita que el equipo se lo
-                  vuelva a explicar.
+                  vuelva a explicar, siempre que el historial se mantenga al
+                  día.
                 </li>
                 <li>
                   <strong>El costo baja con el tiempo:</strong> cada sesión
@@ -2525,7 +2576,9 @@
             <figure class="slide-figure">
               <img
                 src="assets/images/screenshot-memoria-proyecto.jpeg"
-                alt="Memoria del proyecto: historial paso a paso de decisiones y cambios de arquitectura en orden cronologico, con referencia al archivo de origen"
+                width="1040"
+                height="682"
+                alt="Memoria del proyecto: historial paso a paso de decisiones y cambios de arquitectura en orden cronológico, con referencia al archivo de origen"
               />
             </figure>
           </article>
@@ -2563,8 +2616,9 @@
                   ahorro al acotarlo con él.
                 </li>
                 <li>
-                  <strong>Estimación:</strong> −40 % a −80 % en tokens por tarea,
-                  según el tamaño del proyecto y los supuestos citados; se
+                  <strong>Hipótesis:</strong> −40% a −80% en tokens por tarea,
+                  según el tamaño del proyecto; la caché solo abarata el
+                  prefijo repetido, no reduce tokens <cite>(Anthropic, s. f.-d)</cite>. Se
                   validará con un A/B real.
                 </li>
               </ul>
@@ -2588,8 +2642,8 @@
 
                 <!-- Eje Y (referencia) y base -->
                 <line x1="60" y1="300" x2="480" y2="300" stroke="#C8D0DA" stroke-width="1.2" />
-                <text x="52" y="60" text-anchor="end" fill="#8A93A0" font-family="Space Grotesk,sans-serif" font-size="8">1,2 M</text>
-                <text x="52" y="300" text-anchor="end" fill="#8A93A0" font-family="Space Grotesk,sans-serif" font-size="8">0</text>
+                <text x="52" y="60" text-anchor="end" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8">1,2 M</text>
+                <text x="52" y="300" text-anchor="end" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8">0</text>
 
                 <!-- Banda sin workflow (min-max) -->
                 <path d="M110 246.9 L275 173.4 L440 55 L440 136.7 L275 218.3 L110 269.4 Z" fill="#CB7C94" opacity="0.30" />
@@ -2610,10 +2664,10 @@
                 <text x="110" y="316" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="700">Pequeño</text>
                 <text x="275" y="316" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="700">Mediano</text>
                 <text x="440" y="316" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="700">Grande</text>
-                <text x="260" y="333" text-anchor="middle" fill="#8A93A0" font-family="Space Grotesk,sans-serif" font-size="9">tamaño del código →</text>
+                <text x="260" y="333" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">tamaño del código →</text>
 
                 <!-- Reducción estimada -->
-                <text x="260" y="352" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="800">−40 % a −80 % <tspan fill="#5B6472" font-weight="400">· caché de lectura ≈ 0,1× · se validará con A/B real</tspan></text>
+                <text x="260" y="352" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="800">−40% a −80% <tspan fill="#5B6472" font-weight="400">· caché de lectura ≈ 0,1× · se validará con A/B real</tspan></text>
               </svg>
             </figure>
           </article>
@@ -2664,7 +2718,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama en dos zonas. Arriba, el hub SPEC-WEAVER conectado a cuatro piezas del stack: repositorios (GitHub, GitLab, Azure DevOps, abierto), especificaciones (SpecWeaver, SDD, ODD, ya conecta), memoria (Engram, Graphify, Memento, ya conecta) y requerimientos (BMAD, Spec Kit, Kiro, abierto). Abajo, el ciclo DevOps en seis etapas encadenadas, cada una con sus herramientas y todas en roadmap: planificar (Jira, Azure Boards, Linear), especificar (Confluence, Notion), construir (GitHub, GitLab, Bitbucket), revisar (GitHub PR, GitLab MR), verificar (GH Actions, Jenkins, Sonar y Sentry) y cerrar o avisar (estado Jira, changelog, Slack); una flecha de retorno lleva el estado y un comentario de vuelta a Jira. En el centro del ciclo, SPEC-WEAVER se conecta con radios a las seis etapas y mantiene la ingenieria en cada una. Una franja indica que SPEC-WEAVER es agnostico y se conecta a cualquier herramienta via MCP o API, como HubSpot, Monday o Miro, y Slack, MS Teams y Discord notifican en todo el ciclo"
+                aria-label="Diagrama en dos zonas. Arriba, el hub SPEC-WEAVER conectado a cuatro piezas del stack: repositorios (GitHub, GitLab, Azure DevOps, abierto), especificaciones (SpecWeaver, SDD, ODD, ya conecta), memoria (Engram, Graphify, Memento, ya conecta) y requerimientos (BMAD, Spec Kit, Kiro, abierto). Abajo, el ciclo DevOps en seis etapas encadenadas, cada una con sus herramientas y todas en roadmap: planificar (Jira, Azure Boards, Linear), especificar (Confluence, Notion), construir (GitHub, GitLab, Bitbucket), revisar (GitHub PR, GitLab MR), verificar (GH Actions, Jenkins, Sonar y Sentry) y cerrar o avisar (estado Jira, changelog, Slack); una flecha de retorno lleva el estado y un comentario de vuelta a Jira. En el centro del ciclo, SPEC-WEAVER se conecta con radios a las seis etapas y mantiene la ingeniería en cada una. Una franja indica que SPEC-WEAVER es agnóstico y se conecta a cualquier herramienta vía MCP o API, como HubSpot, Monday o Miro, y Slack, MS Teams y Discord notifican en todo el ciclo"
               >
                 <defs>
                   <marker id="ah22" markerWidth="8" markerHeight="8" refX="5" refY="2.6" orient="auto"><path d="M0 0 L5.5 2.6 L0 5.2 z" fill="#7189B8" /></marker>
@@ -2785,7 +2839,7 @@
               </svg>
             </figure>
           </article>
-          <!-- M5: 6. UN-SpecWeaver — Tutorial: Sistema de Creditos y Becas -->
+          <!-- M5: 6. UN-SpecWeaver — Tutorial: Sistema de Créditos y Becas -->
 
           <article
             class="slide"
@@ -2936,7 +2990,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama: el comando init en el centro arriba, con cuatro flechas que se abren hacia cuatro cajas: Planeacion (BMAD mas SpecWeaver), Memoria (Engram), Grafo de codigo (graphify), y Comandos slash en el editor"
+                aria-label="Diagrama: el comando init en el centro arriba, con cuatro flechas que se abren hacia cuatro cajas: Planeación (BMAD más SpecWeaver), Memoria (Engram), Grafo de código (graphify), y Comandos slash en el editor"
               >
                 <defs>
                   <marker id="ah-init" markerWidth="8" markerHeight="8" refX="5" refY="2.6" orient="auto"><path d="M0 0 L5.5 2.6 L0 5.2 z" fill="#4E93B0" /></marker>
@@ -2993,7 +3047,6 @@
                   xmlns="http://www.w3.org/2000/svg"
                   role="img"
                   aria-label="Diagrama de flujo: init, marcado como una vez, alimenta con una flecha punteada al ciclo principal de tres pasos que se repite: status, luego close, luego dashboard, y de vuelta a status"
-                  style="width: 100%; height: auto;"
                 >
                   <defs>
                     <marker id="ah-cli-once" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 z" fill="#8394A3" /></marker>
@@ -3085,7 +3138,6 @@
                   xmlns="http://www.w3.org/2000/svg"
                   role="img"
                   aria-label="Cinco comandos slash alimentan la tubería lineal de cuatro fases: ticket se bifurca hacia change y bug; new, adopt, change y bug convergen en sprint; la tubería sigue por build, status y close, y close vuelve a entrar como próximo change"
-                  style="width: 100%; height: auto;"
                 >
                   <defs>
                     <marker id="ah-sw" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 z" fill="#7189B8" /></marker>
@@ -3154,7 +3206,7 @@
                   <rect x="505" y="175" width="145" height="100" rx="14" stroke="#7189B8" stroke-width="2.4" fill="#F7F5FA">
                     <title>Recalcula las olas de trabajo paralelo y reparte los changes entre desarrolladores según sus dependencias reales.</title>
                   </rect>
-                  <text x="577" y="202" text-anchor="middle" fill="#7189B8" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5">PLANIFICA</text>
+                  <text x="577" y="202" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5">PLANIFICA</text>
                   <text x="577" y="230" text-anchor="middle" fill="#3D527E" font-family="Space Grotesk,sans-serif" font-size="22" font-weight="800">sprint</text>
                   <text x="577" y="254" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="12.5" font-weight="500">olas y dependencias</text>
 
@@ -3163,7 +3215,7 @@
                   <rect x="675" y="175" width="145" height="100" rx="14" stroke="#7189B8" stroke-width="2.4" fill="#F7F5FA">
                     <title>Entrega un change de SpecWeaver al flujo SDD para implementarlo, verificando primero que sus dependencias estén satisfechas.</title>
                   </rect>
-                  <text x="747" y="202" text-anchor="middle" fill="#7189B8" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5">CONSTRUYE</text>
+                  <text x="747" y="202" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5">CONSTRUYE</text>
                   <text x="747" y="230" text-anchor="middle" fill="#3D527E" font-family="Space Grotesk,sans-serif" font-size="22" font-weight="800">build</text>
                   <text x="747" y="254" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="12.5" font-weight="500">implementa con SDD</text>
 
@@ -3172,7 +3224,7 @@
                   <rect x="845" y="175" width="145" height="100" rx="14" stroke="#7189B8" stroke-width="2.4" fill="#F7F5FA">
                     <title>Muestra en qué va el proyecto: fases, changes con avance, olas del sprint, requisitos con cobertura e inestabilidad, decisiones e historial.</title>
                   </rect>
-                  <text x="917" y="202" text-anchor="middle" fill="#7189B8" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5">VERIFICA</text>
+                  <text x="917" y="202" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5">VERIFICA</text>
                   <text x="917" y="230" text-anchor="middle" fill="#3D527E" font-family="Space Grotesk,sans-serif" font-size="22" font-weight="800">status</text>
                   <text x="917" y="254" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="12.5" font-weight="500">fases y cobertura</text>
 
@@ -3181,7 +3233,7 @@
                   <rect x="1015" y="175" width="145" height="100" rx="14" stroke="#7189B8" stroke-width="2.4" fill="#F7F5FA">
                     <title>Cierra las stories terminadas: valida su spec y la archiva, que es lo que convierte el contrato en la línea base del sistema. Sin esto no hay contra que medir el alcance.</title>
                   </rect>
-                  <text x="1087" y="202" text-anchor="middle" fill="#7189B8" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5">CIERRA</text>
+                  <text x="1087" y="202" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5">CIERRA</text>
                   <text x="1087" y="230" text-anchor="middle" fill="#3D527E" font-family="Space Grotesk,sans-serif" font-size="22" font-weight="800">close</text>
                   <text x="1087" y="254" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="12.5" font-weight="500">archiva y baseline</text>
 
@@ -3292,44 +3344,46 @@
                 <p class="doc-excerpt-heading">Requirement: Registro de solicitud de crédito con datos socioeconómicos</p>
                 <p>El sistema SHALL soportar registro de solicitud de crédito con datos socioeconómicos.</p>
               </div>
-              <div class="doc-excerpt">
-                <p class="doc-excerpt-heading">Scenario: Completa el formulario con ingresos del hogar, número de dependientes, estrato y ocupación</p>
-                <dl class="gwt-list">
-                  <dt class="gwt-key">GIVEN</dt>
-                  <dd>un estudiante autenticado sin solicitud activa</dd>
+              <div class="excerpt-grid">
+                <div class="doc-excerpt">
+                  <p class="doc-excerpt-heading">Scenario: Completa el formulario con ingresos del hogar, número de dependientes, estrato y ocupación</p>
+                  <dl class="gwt-list">
+                    <dt class="gwt-key">GIVEN</dt>
+                    <dd>un estudiante autenticado sin solicitud activa</dd>
 
-                  <dt class="gwt-key">WHEN</dt>
-                  <dd>completa el formulario con ingresos del hogar, número de dependientes, estrato y ocupación del acudiente y lo envía</dd>
+                    <dt class="gwt-key">WHEN</dt>
+                    <dd>completa el formulario con ingresos del hogar, número de dependientes, estrato y ocupación del acudiente y lo envía</dd>
 
-                  <dt class="gwt-key">THEN</dt>
-                  <dd>el sistema crea la solicitud con estado <code>borrador</code>, le asigna un identificador único y la asocia al estudiante</dd>
-                </dl>
-              </div>
-              <div class="doc-excerpt">
-                <p class="doc-excerpt-heading">Scenario: Intenta crear una segunda solicitud para el mismo periodo académico</p>
-                <dl class="gwt-list">
-                  <dt class="gwt-key">GIVEN</dt>
-                  <dd>un estudiante que ya tiene una solicitud activa en curso</dd>
+                    <dt class="gwt-key">THEN</dt>
+                    <dd>el sistema crea la solicitud con estado <code>borrador</code>, le asigna un identificador único y la asocia al estudiante</dd>
+                  </dl>
+                </div>
+                <div class="doc-excerpt">
+                  <p class="doc-excerpt-heading">Scenario: Intenta crear una segunda solicitud para el mismo periodo académico</p>
+                  <dl class="gwt-list">
+                    <dt class="gwt-key">GIVEN</dt>
+                    <dd>un estudiante que ya tiene una solicitud activa en curso</dd>
 
-                  <dt class="gwt-key">WHEN</dt>
-                  <dd>intenta crear una segunda solicitud para el mismo periodo académico</dd>
+                    <dt class="gwt-key">WHEN</dt>
+                    <dd>intenta crear una segunda solicitud para el mismo periodo académico</dd>
 
-                  <dt class="gwt-key">THEN</dt>
-                  <dd>el sistema rechaza la creación y muestra el estado de la solicitud existente</dd>
-                </dl>
-              </div>
-              <div class="doc-excerpt">
-                <p class="doc-excerpt-heading">Scenario: El estudiante intenta enviar la solicitud</p>
-                <dl class="gwt-list">
-                  <dt class="gwt-key">GIVEN</dt>
-                  <dd>un formulario con campos socioeconómicos obligatorios vacíos</dd>
+                    <dt class="gwt-key">THEN</dt>
+                    <dd>el sistema rechaza la creación y muestra el estado de la solicitud existente</dd>
+                  </dl>
+                </div>
+                <div class="doc-excerpt">
+                  <p class="doc-excerpt-heading">Scenario: El estudiante intenta enviar la solicitud</p>
+                  <dl class="gwt-list">
+                    <dt class="gwt-key">GIVEN</dt>
+                    <dd>un formulario con campos socioeconómicos obligatorios vacíos</dd>
 
-                  <dt class="gwt-key">WHEN</dt>
-                  <dd>el estudiante intenta enviar la solicitud</dd>
+                    <dt class="gwt-key">WHEN</dt>
+                    <dd>el estudiante intenta enviar la solicitud</dd>
 
-                  <dt class="gwt-key">THEN</dt>
-                  <dd>el sistema bloquea el envío y resalta los campos faltantes</dd>
-                </dl>
+                    <dt class="gwt-key">THEN</dt>
+                    <dd>el sistema bloquea el envío y resalta los campos faltantes</dd>
+                  </dl>
+                </div>
               </div>
             </div>
           </article>
@@ -3352,18 +3406,17 @@
                   <strong>Derivación 1:1 de pruebas:</strong> SpecWeaver toma cada escenario Given/When/Then del contrato (<code>spec.md</code>) y deriva directamente la suite de pruebas real en <code>registroSolicitudCredito.test.js</code>.
                 </li>
                 <li>
-                  <strong>Pruebas reales, no simuladas:</strong> <code>node --test</code> ejecutado contra el código real (<code>src/solicitud-credito/...</code>) verifica el 100% de criterios con 0 fallos.
+                  <strong>Pruebas reales, no simuladas:</strong> <code>node --test</code> ejecutado contra el código real (<code>src/solicitud-credito/...</code>) verifica el 100% de los criterios del contrato con 0 fallos.
                 </li>
               </ul>
 
-              <figure class="slide-diagram" style="margin: 14px 0 12px;">
+              <figure class="slide-diagram">
                 <svg
                   viewBox="0 0 1020 175"
                   fill="none"
                   xmlns="http://www.w3.org/2000/svg"
                   role="img"
                   aria-label="Diagrama del pipeline de pruebas en SpecWeaver: desde spec.md con 3 escenarios GWT, pasando por la derivación 1:1 del motor SpecWeaver, generando registroSolicitudCredito.test.js, ejecutado por node --test contra el código real en src, hasta la verificación formal con 6 de 6 pruebas aprobadas"
-                  style="width: 100%; height: auto; max-height: 185px; display: block;"
                 >
                   <defs>
                     <marker id="ah-test-arrow" markerWidth="8" markerHeight="8" refX="5" refY="2.6" orient="auto">
@@ -3385,7 +3438,7 @@
                   <!-- 2. Motor SpecWeaver -->
                   <rect x="234" y="30" width="190" height="135" rx="12" stroke="#B86F24" stroke-width="1.8" fill="#FBF6EC" />
                   <text x="248" y="55" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.6">2. MOTOR SPECWEAVER</text>
-                  <text x="248" y="82" fill="#B86F24" font-family="Space Grotesk,sans-serif" font-size="16" font-weight="800">Derivador 1:1</text>
+                  <text x="248" y="82" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="16" font-weight="800">Derivador 1:1</text>
                   <text x="248" y="112" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Traduce cada criterio a test</text>
                   <text x="248" y="132" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">Aserciones directas sin mocks</text>
 
@@ -3478,7 +3531,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama de dos caminos. Arriba, el equipo llega desde Windows, macOS o Linux y el flujo se bifurca. A la izquierda, devcontainer: imagen fija que corre en tu maquina, mismo entorno para todos, usa tu memoria y tu disco, y necesita Docker local. A la derecha, Sprite de fly.io: computadora remota, aislada por hardware, que persiste y revierte sola y solo necesita el CLI. Una franja inferior aclara que no son excluyentes, que el devcontainer estandariza y el Sprite saca al agente del portatil, y que en Windows los dos funcionan igual sin WSL"
+                aria-label="Diagrama de dos caminos. Arriba, el equipo llega desde Windows, macOS o Linux y el flujo se bifurca. A la izquierda, devcontainer: imagen fija que corre en tu máquina, mismo entorno para todos, usa tu memoria y tu disco, y necesita Docker local. A la derecha, Sprite de fly.io: computadora remota, aislada por hardware, que persiste y revierte sola y solo necesita el CLI. Una franja inferior aclara que no son excluyentes, que el devcontainer estandariza y el Sprite saca al agente del portátil, y que en Windows los dos funcionan igual sin WSL"
               >
                 <defs>
                   <marker id="ar-s27" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -3515,7 +3568,7 @@
                 <text x="376" y="180" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5" font-style="italic">computadora remota, de fly.io</text>
                 <text x="302" y="200" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">&bull; aislada por hardware</text>
                 <text x="302" y="216" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">&bull; persiste y revierte sola</text>
-                <text x="302" y="232" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">&bull; s&oacute;lo necesit&aacute;s el CLI</text>
+                <text x="302" y="232" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">&bull; solo necesitas el CLI</text>
 
                 <rect x="24" y="262" width="472" height="50" rx="10" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.2" />
                 <text x="260" y="284" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="700">No son excluyentes: uno estandariza, el otro saca al agente de tu port&aacute;til</text>
@@ -3527,7 +3580,7 @@
           </article>
 
           <article
-            class="slide"
+            class="slide is-dense"
             data-index="34"
             data-module="5"
             data-tone="purple"
@@ -3538,21 +3591,21 @@
               <ul class="slide-list">
                 <li>
                   <strong>micro<abbr title="Virtual Machine (m&aacute;quina virtual)">Virtual Machine (VM)</abbr> Firecracker:</strong>
-                  kernel propio, procesador y memoria dedicados, su propio
+                  kernel propio, procesador y memoria propios, su propio
                   espacio de red y sistema de archivos ext4. El aislamiento por
-                  hardware es el piso, no un extra que se paga aparte.
+                  hardware es el piso, no un extra que se paga aparte <cite>(Fly.io, s. f.-a)</cite>.
                 </li>
                 <li>
                   <strong>Persistencia de verdad:</strong> un disco real de
-                  100&nbsp;GB que sobrevive al sue&ntilde;o &mdash;instal&aacute;s
+                  100&nbsp;GB que sobrevive al sue&ntilde;o &mdash;instalas
                   una vez y est&aacute; ah&iacute; en cada corrida. Se factura lo
-                  que us&aacute;s, no el tama&ntilde;o que reservaste.
+                  que usas, no el tama&ntilde;o que reservaste <cite>(Fly.io, s. f.-e)</cite>.
                 </li>
                 <li>
                   <strong>Checkpoints en ~1 segundo:</strong> instant&aacute;nea
                   de todo el sistema de archivos, copy-on-write y en vivo &mdash;no
                   interrumpe lo que est&eacute; corriendo. Restaurar rebobina el
-                  disco a ese punto exacto.
+                  disco a ese punto exacto <cite>(Fly.io, s. f.-b, s. f.-e)</cite>.
                 </li>
                 <li>
                   <strong>Direcci&oacute;n propia:</strong> cada Sprite tiene su
@@ -3563,7 +3616,7 @@
                 <li>
                   <strong>Se duerme solo:</strong> a los segundos de inactividad
                   pasa a reposo y deja de facturar c&oacute;mputo. Un Sprite que
-                  existe y no hace nada cuesta s&oacute;lo su disco.
+                  existe y no hace nada cuesta solo su disco.
                 </li>
               </ul>
             </div>
@@ -3573,7 +3626,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Anatomia de un Sprite. A la izquierda, una microVM Firecracker que contiene cuatro piezas: kernel propio, procesador y memoria dedicados, espacio de red propio y sistema de archivos ext4. A la derecha, tres capacidades: direccion HTTPS propia con TLS que se despierta con una peticion, checkpoint en un segundo copy-on-write y en vivo, y disco de 100 gigabytes que sobrevive al sueno y se cobra por uso. Abajo, los tres estados: running que se factura, y warm y cold que no se facturan, con la nota de que pasa a reposo a los segundos de inactividad"
+                aria-label="Anatomía de un Sprite. A la izquierda, una microVM Firecracker que contiene cuatro piezas: kernel propio, procesador y memoria propios, espacio de red propio y sistema de archivos ext4. A la derecha, tres capacidades: dirección HTTPS propia con TLS que se despierta con una petición, checkpoint en un segundo copy-on-write y en vivo, y disco de 100 gigabytes que sobrevive al sueño y se cobra por uso. Abajo, los tres estados: running que se factura, y warm y cold que no se facturan, con la nota de que pasa a reposo a los segundos de inactividad"
               >
                 <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">ANATOM&Iacute;A DE UN SPRITE</text>
                 <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">una computadora Linux, no un contenedor</text>
@@ -3590,7 +3643,7 @@
                 <rect x="178" y="92" width="130" height="58" rx="9" fill="#FFFFFF" stroke="#B8C2D0" stroke-width="1.2" />
                 <text x="243" y="112" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9" font-weight="700">procesador y</text>
                 <text x="243" y="125" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9" font-weight="700">memoria propios</text>
-                <text x="243" y="140" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">dedicados</text>
+                <text x="243" y="140" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">asignados a la VM</text>
 
                 <rect x="36" y="158" width="130" height="54" rx="9" fill="#FFFFFF" stroke="#B8C2D0" stroke-width="1.2" />
                 <text x="101" y="180" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9" font-weight="700">red propia</text>
@@ -3627,7 +3680,7 @@
           </article>
 
           <article
-            class="slide"
+            class="slide is-dense"
             data-index="35"
             data-module="5"
             data-tone="red"
@@ -3639,34 +3692,31 @@
                 <li>
                   <strong>Aislamiento por hardware:</strong> cada Sprite es una
                   micro<abbr title="Virtual Machine (m&aacute;quina virtual)">VM</abbr>
-                  con kernel propio. Un agente que se descarrile no sale del
-                  sobre &mdash;no comparte n&uacute;cleo con nadie.
+                  con kernel propio; un agente que se descarrile no alcanza el
+                  host <cite>(Fly.io, s. f.-a)</cite>.
                 </li>
                 <li>
                   <strong>La red se controla desde afuera:</strong> la salida
-                  arranca abierta y se acota con una pol&iacute;tica de dominios
-                  permitidos. El c&oacute;digo de adentro <strong>puede leer la
-                  pol&iacute;tica pero no ampliarla</strong>.
+                  arranca abierta y se acota con una lista de dominios que el
+                  agente <strong>puede leer pero no ampliar</strong> <cite>(Fly.io, s. f.-d)</cite>.
                 </li>
                 <li>
                   <strong>Las credenciales no entran:</strong> con
-                  <em>Connectors</em> el agente llama a GitHub, Slack, OpenRouter
-                  o cualquier <abbr title="Application Programming Interface (interfaz de programaci&oacute;n de aplicaciones)">API</abbr>
-                  por conexi&oacute;n, no por llave. El secreto vive en el plano
-                  de control y la pasarela lo adjunta en la salida.
+                  <em>Connectors</em> el agente llama a GitHub, Slack o cualquier
+                  <abbr title="Application Programming Interface (interfaz de programaci&oacute;n de aplicaciones)">API</abbr>
+                  sin la llave, y cada conector deniega por defecto <cite>(Fly.io, s. f.-c, s. f.-e)</cite>.
                 </li>
                 <li>
-                  <strong>Deniega por defecto:</strong> se habilita por etiqueta o
-                  prefijo de nombre, se acotan las rutas permitidas, y cada
-                  petici&oacute;n pasa un guardia contra
-                  <abbr title="Server-Side Request Forgery (falsificaci&oacute;n de peticiones del lado del servidor)">Server-Side Request Forgery (SSRF)</abbr>
-                  que bloquea direcciones privadas y auto-referencias.
+                  <strong>Lo que el aislamiento no frena:</strong> la inyecci&oacute;n
+                  de prompt, primer riesgo de
+                  <abbr title="Open Worldwide Application Security Project (proyecto abierto y mundial de seguridad de aplicaciones)">OWASP</abbr>.
+                  Un README o un issue hostil lleva al agente a usar las salidas
+                  permitidas o a dejar algo que otra herramienta ejecuta fuera del
+                  sandbox, como en Cursor, Codex, Gemini CLI y Antigravity <cite class="cite-multi"><span>(Cohen et al., 2026;</span> <span>OWASP Gen AI Security Project, 2026)</span></cite>.
                 </li>
                 <li>
-                  <strong>El checkpoint tambi&eacute;n es seguridad:</strong> si
-                  algo sale mal no audit&aacute;s qu&eacute; toc&oacute;
-                  &mdash;rebobin&aacute;s el disco entero y volv&eacute;s a
-                  empezar.
+                  <strong>El checkpoint deshace el disco, no lo que ya sali&oacute;:</strong>
+                  un push o un mensaje no vuelven, y el diff se revisa igual <cite>(Fly.io, s. f.-b)</cite>.
                 </li>
               </ul>
             </div>
@@ -3676,7 +3726,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama de seguridad en capas. Tres cajas anidadas: la exterior es la microVM Firecracker con kernel propio y aislamiento por hardware; dentro esta la politica de salida que solo permite dominios de una lista y se define desde fuera; y en el centro el agente, que puede leer la politica pero no ampliarla. A la derecha, los Connectors guardan la credencial fuera del Sprite y la pasarela la adjunta al salir hacia GitHub, Slack, OpenRouter o cualquier API HTTP. Una franja inferior resume que deniega por defecto, se habilita por etiqueta y por ruta, cada salida pasa un guardia contra SSRF, y que si algo sale mal el checkpoint revierte el disco entero"
+                aria-label="Diagrama de seguridad en capas. Tres cajas anidadas: la exterior es la microVM Firecracker con kernel propio y aislamiento por hardware; dentro está la política de salida que solo permite dominios de una lista y se define desde fuera; y en el centro el agente, que puede leer la política pero no ampliarla. A la derecha, los Connectors guardan la credencial fuera del Sprite, deniegan por defecto, y la pasarela la adjunta al salir hacia GitHub, Slack, OpenRouter o cualquier API HTTP. Una franja inferior advierte lo que estas capas no frenan: la inyección de prompt, primer riesgo de OWASP, con la que un README o un issue hostil usa las salidas permitidas o deja algo que otra herramienta ejecuta; y el checkpoint revierte el disco, pero no lo que ya salió"
               >
                 <defs>
                   <marker id="ar-s29" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -3693,7 +3743,7 @@
 
                 <rect x="38" y="90" width="264" height="132" rx="10" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.5" />
                 <text x="52" y="110" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">&#9313; Pol&iacute;tica de salida</text>
-                <text x="52" y="123" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">s&oacute;lo dominios permitidos &middot; se define desde fuera</text>
+                <text x="52" y="123" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">solo dominios permitidos &middot; se define desde fuera</text>
 
                 <rect x="56" y="134" width="228" height="72" rx="10" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.3" stroke-dasharray="5 3" />
                 <text x="170" y="158" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="700">&#9314; El agente</text>
@@ -3704,8 +3754,8 @@
 
                 <rect x="344" y="90" width="156" height="66" rx="10" fill="#F4F7FA" stroke="#D45FAE" stroke-width="1.5" />
                 <text x="422" y="112" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="700">Connectors</text>
-                <text x="422" y="128" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">la credencial vive fuera</text>
-                <text x="422" y="141" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">del Sprite</text>
+                <text x="422" y="128" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">credencial fuera del Sprite</text>
+                <text x="422" y="141" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">deniega por defecto</text>
 
                 <path d="M422 156 L422 168" stroke="#6C7A8C" stroke-width="1.2" marker-end="url(#ar-s29)" />
 
@@ -3715,16 +3765,16 @@
                 <text x="422" y="225" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">API <tspan font-weight="700">HTTP</tspan></text>
 
                 <rect x="20" y="256" width="480" height="58" rx="10" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.2" />
-                <text x="260" y="278" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">Deniega por defecto: por etiqueta, por prefijo y por ruta</text>
-                <text x="260" y="296" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">cada salida pasa un guardia contra <tspan font-weight="700">SSRF</tspan>: privadas, link-local y auto-referencia</text>
+                <text x="260" y="278" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="700">Lo que no frenan: la inyecci&oacute;n de prompt (OWASP, riesgo n.&ordm; 1)</text>
+                <text x="260" y="296" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">un README o issue hostil usa las salidas permitidas o deja algo que otro ejecuta</text>
 
-                <text x="260" y="338" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5" font-style="italic">y si algo sale mal, el checkpoint revierte el disco entero</text>
+                <text x="260" y="338" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5" font-style="italic">y el checkpoint revierte el disco, no lo que ya sali&oacute;</text>
               </svg>
             </figure>
           </article>
 
           <article
-            class="slide"
+            class="slide is-dense"
             data-index="36"
             data-module="5"
             data-tone="green"
@@ -3735,22 +3785,22 @@
               <ul class="slide-list">
                 <li>
                   <strong>Se paga por hora de actividad, no por reserva:</strong>
-                  procesador a US$0,07 por hora de n&uacute;cleo, memoria a
-                  US$0,04375 por GB-hora y disco caliente a ~US$0,50 por GB al
-                  mes. Nada se cobra por Sprite.
+                  procesador a US$0,0385 por hora de uso, memoria a
+                  US$0,021875 por GB-hora y disco caliente a ~US$0,50 por GB al
+                  mes, tarifas vigentes desde el 1 de octubre de 2026. Nada se
+                  cobra por Sprite.
                 </li>
                 <li>
                   <strong>La referencia de Fly:</strong> una sesi&oacute;n de 4
                   horas con un agente de c&oacute;digo &mdash;picos de 8
                   n&uacute;cleos y 8 GB, promedio de 30%&mdash; cuesta
-                  <strong>US$0,44</strong>.
+                  <strong>US$0,23</strong> <cite>(Fly.io, s. f.-e)</cite>.
                 </li>
                 <li>
                   <strong>Dos personas, 8 horas semanales:</strong> unas 69 horas
-                  de sesi&oacute;n al mes, <strong>menos de US$10 mensuales</strong>
-                  &mdash;y US$0 cuando nadie trabaja. Fly anunci&oacute;
-                  adem&aacute;s 45% menos en procesador y 50% menos en memoria
-                  desde el 1 de octubre de 2026.
+                  de sesi&oacute;n al mes, <strong>unos US$4 mensuales</strong> m&aacute;s
+                  el disco persistente &mdash;y casi US$0 cuando nadie trabaja,
+                  siempre que el Sprite se duerma.
                 </li>
                 <li>
                   <strong>D&oacute;nde encaja:</strong> el Sprite es la
@@ -3760,10 +3810,11 @@
                   las corri&oacute;.
                 </li>
                 <li>
-                  <strong>Y cierra el riesgo del m&eacute;todo:</strong> el
-                  checkpoint es el deshacer de un cambio que sali&oacute; mal, y
-                  la pol&iacute;tica de salida deja al agente leer el repositorio
-                  y el modelo, y nada m&aacute;s.
+                  <strong>Y acota el riesgo del m&eacute;todo:</strong> el
+                  checkpoint deshace en disco un cambio que sali&oacute; mal, y
+                  una pol&iacute;tica escrita a mano limita la salida al
+                  repositorio y al modelo; el preset <code>defaults</code> abre
+                  adem&aacute;s npm, PyPI y Docker Hub <cite>(Fly.io, s. f.-d)</cite>.
                 </li>
               </ul>
             </div>
@@ -3773,7 +3824,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Tabla de costos y encaje. Tarifas: procesador 0,07 dolares por hora de nucleo, memoria 0,04375 dolares por gigabyte-hora, disco caliente alrededor de 0,50 dolares por gigabyte al mes, y nada por Sprite. Ejemplo de Fly: una sesion de cuatro horas con un agente de codigo cuesta 0,44 dolares. Para dos personas con ocho horas semanales, unas 69 horas de sesion al mes, el total es menos de 10 dolares mensuales y cero cuando nadie trabaja. Abajo, donde encaja: el Sprite es la maquina donde vive la carpeta punto un-specweaver, con la memoria del proyecto, el mapa del codigo y las specs en disco persistente"
+                aria-label="Tabla de costos y encaje. Tarifas vigentes desde el 1 de octubre de 2026: procesador 0,0385 dólares por hora de uso, memoria 0,021875 dólares por gigabyte-hora, disco caliente alrededor de 0,50 dólares por gigabyte al mes, y nada por Sprite. Ejemplo de Fly: una sesión de cuatro horas con un agente de código cuesta 0,23 dólares. Para dos personas con ocho horas semanales, unas 69 horas de sesión al mes, el total ronda 4 dólares mensuales más el disco persistente, y casi cero cuando nadie trabaja. Abajo, dónde encaja: el Sprite es la máquina donde vive la carpeta punto un-specweaver, con la memoria del proyecto, el mapa del código y las specs en disco persistente"
               >
                 <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">COSTO REAL Y ENCAJE</text>
                 <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">se paga la hora trabajada, no la m&aacute;quina reservada</text>
@@ -3781,24 +3832,24 @@
                 <rect x="20" y="44" width="232" height="110" rx="10" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.2" />
                 <text x="36" y="64" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.5">TARIFAS</text>
                 <text x="36" y="84" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">Procesador</text>
-                <text x="236" y="84" text-anchor="end" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="8.5" font-weight="700">US$0,07 / n&uacute;cleo-hora</text>
+                <text x="236" y="84" text-anchor="end" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="8.5" font-weight="700">US$0,0385 / hora de uso</text>
                 <text x="36" y="102" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">Memoria</text>
-                <text x="236" y="102" text-anchor="end" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="8.5" font-weight="700">US$0,04375 / GB-hora</text>
+                <text x="236" y="102" text-anchor="end" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="8.5" font-weight="700">US$0,021875 / GB-hora</text>
                 <text x="36" y="120" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">Disco caliente</text>
                 <text x="236" y="120" text-anchor="end" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="8.5" font-weight="700">&asymp; US$0,50 / GB-mes</text>
-                <text x="136" y="142" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5" font-style="italic">nada por Sprite: uno inactivo cuesta s&oacute;lo su disco</text>
+                <text x="136" y="142" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5" font-style="italic">nada por Sprite: uno inactivo cuesta solo su disco</text>
 
                 <rect x="268" y="44" width="232" height="110" rx="10" fill="#F4F7FA" stroke="#4E8F82" stroke-width="1.5" />
                 <svg x="466" y="52" width="26" height="26" viewBox="0 0 167 151" aria-hidden="true"><path d="M116.78 20.613h19.23c17.104 0 30.99 13.886 30.99 30.99v67.618c0 17.104-13.886 30.99-30.99 30.99h-1.516c-8.803-1.377-12.621-4.017-15.57-6.248L94.475 123.86a3.453 3.453 0 00-4.329 0l-7.943 6.532-22.37-18.394a3.443 3.443 0 00-4.326 0l-31.078 27.339c-6.255 5.087-10.392 4.148-13.075 3.853C4.424 137.503 0 128.874 0 119.221V51.603c0-17.104 13.886-30.99 30.993-30.99H50.18l-.035.077-.647 1.886-.201.647-.871 3.862-.12.678-.382 3.868-.051 1.062-.008.372.036 1.774.088 1.039.215 1.628.275 1.464.326 1.349.423 1.46 1.098 3.092.362.927 1.912 4.04.675 1.241 2.211 3.795.846 1.369 3.086 4.544.446.602 4.015 5.226 1.297 1.608 4.585 5.36.942 1.031 3.779 4.066 1.497 1.55 2.474 2.457-.497.415-.309.279a30.309 30.309 0 00-2.384 2.49c-.359.423-.701.86-1.025 1.31-.495.687-.938 1.41-1.324 2.164-.198.391-.375.792-.531 1.202a11.098 11.098 0 00-.718 3.267l-.014.966c.035 1.362.312 2.707.819 3.972a11.06 11.06 0 002.209 3.464 11.274 11.274 0 002.329 1.896c.731.447 1.51.816 2.319 1.096 1.76.597 3.627.809 5.476.623h.01a12.347 12.347 0 004.516-1.341 11.647 11.647 0 001.724-1.116 11.067 11.067 0 003.479-4.626c.569-1.422.848-2.941.823-4.471l-.044-.799a11.305 11.305 0 00-.749-3.078c-.17-.429-.364-.848-.58-1.257-.4-.752-.856-1.473-1.362-2.158-.232-.313-.472-.62-.72-.921a29.81 29.81 0 00-2.661-2.787l-.669-.569 1.133-1.119 4.869-5.085 1.684-1.849 2.618-2.945 1.703-1.992 2.428-2.957 1.644-2.067 2.414-3.228 1.219-1.67 1.729-2.585 1.44-2.203 2.713-4.725 1.552-3.1.045-.095 1.188-2.876c.015-.037.029-.075.04-.114l1.28-3.991.134-.582.555-3.177.108-.86.033-.527.038-1.989-.01-.371-.102-1.781-.126-1.383-.63-3.989a1.521 1.521 0 00-.037-.159l-.809-2.949-.279-.82-.364-.907zm9.141 84.321c-4.007.056-7.287 3.336-7.343 7.342.059 4.006 3.337 7.284 7.343 7.341 4.005-.058 7.284-3.335 7.345-7.341-.058-4.006-3.338-7.286-7.345-7.342z" fill="url(#flyMark3)"/><path d="M72.499 147.571l-1.296 1.09a6.802 6.802 0 01-4.253 1.55H30.993a30.867 30.867 0 01-19.639-7.021c2.683.295 6.82 1.234 13.075-3.853l31.078-27.339a3.443 3.443 0 014.326 0l22.37 18.394 7.943-6.532a3.453 3.453 0 014.329 0l24.449 20.103c2.949 2.231 6.767 4.871 15.57 6.248H118.23a6.919 6.919 0 01-3.993-1.33l-.285-.22-1.207-1.003a2.377 2.377 0 00-.32-.323 21845.256 21845.256 0 00-18.689-15.497 2.035 2.035 0 00-2.606.006s.044.052-18.386 15.491c-.09.075-.172.154-.245.236zm53.422-42.637c-4.007.056-7.287 3.336-7.343 7.342.059 4.006 3.337 7.284 7.343 7.341 4.005-.058 7.284-3.335 7.345-7.341-.058-4.006-3.338-7.286-7.345-7.342zM78.453 82.687l-2.474-2.457-1.497-1.55-3.779-4.066-.942-1.031-4.585-5.36-1.297-1.609-4.015-5.225-.446-.602-3.086-4.544-.846-1.369-2.211-3.795-.675-1.241-1.912-4.04-.362-.927-1.098-3.092-.423-1.46-.326-1.349-.275-1.465-.215-1.627-.088-1.039-.036-1.774.008-.372.051-1.062.382-3.869.12-.677.871-3.862.201-.647.647-1.886.207-.488 1.03-2.262.714-1.346.994-1.64.991-1.46.706-.928.813-.98.895-.985.767-.771 1.867-1.643 1.365-1.117c.033-.028.067-.053.102-.077l1.615-1.092 1.283-.818L65.931 3.8c.037-.023.079-.041.118-.059l3.456-1.434.319-.12 3.072-.899 1.297-.291 1.754-.352L77.11.468l1.784-.222L80.11.138 82.525.01l.946-.01 1.791.037.466.026 2.596.216 3.433.484.397.083 3.393.844.996.297 1.107.383 1.348.51 1.066.452 1.566.738.987.507 1.774 1.041.661.407 2.418 1.765.694.602 1.686 1.536.083.083 1.43 1.534.492.555 1.678 2.23.342.533 1.332 2.249.401.771.751 1.678.785 1.959.279.82.809 2.949c.015.052.027.105.037.159l.63 3.988.126 1.384.102 1.781.01.371-.038 1.989-.033.527-.108.86-.555 3.177-.134.582-1.28 3.991a1.186 1.186 0 01-.04.114l-1.188 2.876-.045.095-1.552 3.1-2.713 4.725-1.44 2.203-1.729 2.585-1.219 1.67-2.414 3.228-1.644 2.067-2.428 2.957-1.703 1.992-2.618 2.945-1.684 1.849-4.869 5.085-1.133 1.119.669.569c.946.871 1.835 1.8 2.661 2.787.248.301.488.608.72.921.506.685.962 1.406 1.362 2.158.216.407.409.828.58 1.257.389.985.651 2.026.749 3.078l.044.799c.025 1.53-.255 3.05-.823 4.471a11.057 11.057 0 01-3.479 4.625c-.541.424-1.118.796-1.724 1.117a12.347 12.347 0 01-4.516 1.341h-.01a12.996 12.996 0 01-5.476-.623 11.933 11.933 0 01-2.319-1.096 11.268 11.268 0 01-2.329-1.896 11.06 11.06 0 01-2.209-3.464 11.468 11.468 0 01-.819-3.972l.014-.966c.073-1.119.315-2.221.718-3.267.157-.411.334-.812.531-1.202.386-.755.83-1.477 1.324-2.164.323-.45.667-.887 1.025-1.31a30.309 30.309 0 012.384-2.49l.309-.279.497-.415z" fill="#24175b"/><path d="M71.203 148.661l19.927-16.817a2.035 2.035 0 012.606-.006l20.216 16.823a6.906 6.906 0 004.351 1.55H66.877a6.805 6.805 0 004.326-1.55zm12.404-60.034l.195.057c.063.03.116.075.173.114l.163.144c.402.37.793.759 1.169 1.157.265.283.523.574.771.875.315.38.61.779.879 1.194.116.183.224.368.325.561.088.167.167.34.236.515.122.305.214.627.242.954l-.006.614a3.507 3.507 0 01-1.662 2.732 4.747 4.747 0 01-2.021.665l-.759.022-.641-.056a4.964 4.964 0 01-.881-.214 4.17 4.17 0 01-.834-.391l-.5-.366a3.431 3.431 0 01-1.139-1.952 5.016 5.016 0 01-.059-.387l-.018-.586c.01-.158.034-.315.069-.472.087-.341.213-.673.372-.988.205-.396.439-.776.7-1.137.433-.586.903-1.143 1.405-1.67.324-.342.655-.673 1.001-.993l.246-.221c.171-.114.173-.114.368-.171h.206zM82.348 6.956l.079-.006v68.484l-.171-.315a191.264 191.264 0 01-6.291-12.75 136.318 136.318 0 01-4.269-10.688 84.358 84.358 0 01-2.574-8.802c-.541-2.365-.956-4.765-1.126-7.19a35.028 35.028 0 01-.059-3.108c.016-.903.053-1.804.109-2.705.09-1.418.234-2.832.442-4.235.165-1.104.368-2.205.62-3.293.2-.865.431-1.723.696-2.567.382-1.22.84-2.412 1.373-3.576.195-.419.405-.836.624-1.245 1.322-2.449 3.116-4.704 5.466-6.214a11.422 11.422 0 015.081-1.79zm8.88.173l4.607 1.314a28.193 28.193 0 016.076 3.096 24.387 24.387 0 016.533 6.517 24.618 24.618 0 012.531 4.878 28.586 28.586 0 011.761 7.898c.061.708.096 1.418.11 2.127.016.659.012 1.321-.041 1.98a22.306 22.306 0 01-.828 4.352 34.281 34.281 0 01-1.194 3.426 49.43 49.43 0 01-1.895 4.094c-1.536 2.966-3.304 5.803-5.195 8.547a133.118 133.118 0 01-7.491 9.776 185.466 185.466 0 01-8.987 9.96c2.114-3.963 4.087-8 5.915-12.102a149.96 149.96 0 002.876-6.93 108.799 108.799 0 002.679-7.792 76.327 76.327 0 001.54-5.976c.368-1.727.657-3.472.836-5.228.15-1.464.205-2.937.169-4.406a62.154 62.154 0 00-.1-2.695c-.216-3.612-.765-7.212-1.818-10.676a31.255 31.255 0 00-1.453-3.849c-1.348-2.937-3.23-5.683-5.776-7.686l-.855-.625z" fill="#fff"/><defs><radialGradient id="flyMark3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(88.67 84.848) scale(120.977)"><stop offset="0" stop-color="#ba7bf0"/><stop offset=".45" stop-color="#996bec"/><stop offset="1" stop-color="#5046e4"/></radialGradient></defs></svg>
                 <text x="284" y="64" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.5">EJEMPLO DE FLY</text>
                 <text x="284" y="82" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">sesi&oacute;n de 4 h con un agente</text>
                 <text x="284" y="95" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">picos de 8 n&uacute;cleos y 8 GB</text>
-                <text x="384" y="132" text-anchor="middle" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="26" font-weight="700">US$0,44</text>
+                <text x="384" y="132" text-anchor="middle" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="26" font-weight="700">US$0,23</text>
                 <text x="384" y="146" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5" font-style="italic">la sesi&oacute;n completa</text>
 
                 <rect x="20" y="166" width="480" height="58" rx="10" fill="#F4F7FA" stroke="#A8781A" stroke-width="1.5" />
                 <text x="260" y="186" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">Dos personas &middot; 8 horas semanales &middot; ~69 horas de sesi&oacute;n al mes</text>
-                <text x="260" y="211" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="15" font-weight="700">menos de US$10 / mes &mdash; y US$0 si nadie trabaja</text>
+                <text x="260" y="211" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="15" font-weight="700">~US$4 / mes + disco &mdash; casi US$0 si nadie trabaja</text>
 
                 <rect x="20" y="236" width="480" height="82" rx="10" fill="#F4F7FA" stroke="#6B4FD8" stroke-width="1.5" />
                 <text x="260" y="257" text-anchor="middle" fill="#4A35B8" font-family="Space Grotesk,sans-serif" font-size="8.5" font-weight="700" letter-spacing="2">D&Oacute;NDE ENCAJA</text>
@@ -3806,7 +3857,7 @@
                 <text x="260" y="294" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">memoria del proyecto, mapa del c&oacute;digo y specs en disco persistente</text>
                 <text x="260" y="309" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">&mdash;no en el port&aacute;til de quien las corri&oacute;</text>
 
-                <text x="260" y="342" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" font-style="italic">tarifas publicadas por fly.io; anunciaron &minus;45% procesador y &minus;50% memoria desde el 1-oct-2026</text>
+                <text x="260" y="342" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" font-style="italic">tarifas publicadas por fly.io, vigentes desde el 1-oct-2026 (&minus;45% procesador, &minus;50% memoria)</text>
               </svg>
             </figure>
           </article>
@@ -3833,6 +3884,8 @@
             <figure class="slide-figure">
               <img
                 src="assets/images/screenshot-dashboard-progreso.png"
+                width="1600"
+                height="900"
                 alt="Dashboard web de un-specweaver recién abierto en el navegador tras npx un-specweaver dashboard, mostrando la pestaña Progreso del proyecto Sistema de Créditos y Becas"
               />
             </figure>
@@ -3859,7 +3912,9 @@
             <figure class="slide-figure">
               <img
                 src="assets/images/screenshot-dashboard-dependencias.png"
-                alt="Grafo de dependencias entre las 11 historias del proyecto, organizado por olas de trabajo paralelo, en la pestana Dependencias del dashboard"
+                width="1600"
+                height="900"
+                alt="Grafo de dependencias entre las 11 historias del proyecto, organizado por olas de trabajo paralelo, en la pestaña Dependencias del dashboard"
               />
             </figure>
           </article>
@@ -3883,13 +3938,19 @@
               <div class="video-embed">
                 <video
                   controls
-                  preload="metadata"
+                  preload="none"
+                  poster="assets/images/poster-un-specweaver-creditos-becas.jpg"
                   playsinline
+                  aria-label="Video completo del caso Sistema de Créditos y Becas con UN-SpecWeaver"
                 >
                   <source src="assets/videos/un-specweaver-creditos-becas.mp4" type="video/mp4" />
                   Tu navegador no soporta el elemento de video.
                 </video>
               </div>
+              <p class="print-only video-note">
+                El video se reproduce en la versión web del deck:
+                <a href="https://liaunal.github.io/AgentPt/#40">liaunal.github.io/AgentPt/#40</a>
+              </p>
             </div>
           </article>
 
@@ -3901,22 +3962,67 @@
           >
             <div class="slide-content">
               <p class="slide-kicker">41 &middot; Fuentes</p>
-              <h2>Fuentes</h2>
+              <h2>Fuentes (1/3)</h2>
               <ul class="slide-list slide-references">
                 <li>
-                  Anthropic. (2025). <em>Prompt caching</em>. Claude
-                  Developer Platform. Base de la caché de lectura (&asymp;0,1&times;)
-                  que sostiene la estimación de tokens.
-                  <a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching"
-                    >https://docs.anthropic.com/&hellip;</a
+                  Agentic AI Foundation. (s. f.). <em>goose</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/aaif-goose/goose"
+                    >https://github.com/aaif-goose/goose</a
+                  >
+                </li>
+                <li>
+                  Anomaly. (s. f.-a). <em>opencode</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/anomalyco/opencode"
+                    >https://github.com/anomalyco/opencode</a
+                  >
+                </li>
+                <li>
+                  Anomaly. (s. f.-b). <em>OpenCode: The open source coding agent for any model</em>. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://opencode.ai/"
+                    >https://opencode.ai/</a
+                  >
+                </li>
+                <li>
+                  Anthropic. (s. f.-a). <em>claude-code</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/anthropics/claude-code"
+                    >https://github.com/anthropics/claude-code</a
+                  >
+                </li>
+                <li>
+                  Anthropic. (s. f.-b). <em>Other <abbr title="Large Language Model (modelo de lenguaje grande)">LLM</abbr> gateways</em>. Claude Code Docs. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://code.claude.com/docs/en/llm-gateway"
+                    >https://code.claude.com/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Anthropic. (s. f.-c). <em>Pricing</em>. Claude Platform Docs. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://platform.claude.com/docs/en/about-claude/pricing"
+                    >https://platform.claude.com/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Anthropic. (s. f.-d). <em>Prompt caching</em>. Claude Platform Docs.
+                  Precio de lectura de caché (&asymp;0,1&times; en general; 0,05&times;
+                  en Claude Opus 5.5): reduce el costo del prefijo repetido, no la
+                  cantidad de tokens. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+                    >https://platform.claude.com/&hellip;</a
                   >
                 </li>
                 <li>
                   Becker, J., Rush, N., Barnes, E., &amp; Rein, D. (2025).
                   <em>Measuring the impact of early-2025 <abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr> on experienced
-                  open-source developer productivity</em>. <abbr title="Model Evaluation and Threat Research (evaluación e investigación de modelos)">METR</abbr>.
-                  <a href="https://arxiv.org/abs/2507.09089"
-                    >https://arxiv.org/abs/2507.09089</a
+                  open-source developer productivity</em> (arXiv:2507.09089). arXiv.
+                  <a href="https://doi.org/10.48550/arXiv.2507.09089"
+                    >https://doi.org/10.48550/arXiv.2507.09089</a
+                  >
+                </li>
+                <li>
+                  Becker, J., Rush, N., Cunningham, T., Rein, D., &amp; Mahamud, K.
+                  (2026, 24 de febrero). <em>We are changing our developer
+                  productivity experiment design</em>. <abbr title="Model Evaluation and Threat Research (evaluación e investigación de modelos)">METR</abbr>.
+                  <a href="https://metr.org/blog/2026-02-24-uplift-update/"
+                    >https://metr.org/blog/2026-02-24-uplift-update/</a
                   >
                 </li>
                 <li>
@@ -3924,58 +4030,165 @@
                   Thonglek, K., Leelaprute, P., Rungsawang, A., Manaskasemsak,
                   B., Adams, B., Hassan, A. E., &amp; Iida, H. (2025).
                   <em>Agent READMEs: An empirical study of context files for
-                  agentic coding</em>. arXiv:2511.12884.
-                  <a href="https://arxiv.org/abs/2511.12884"
-                    >https://arxiv.org/abs/2511.12884</a
+                  agentic coding</em> (arXiv:2511.12884). arXiv.
+                  <a href="https://doi.org/10.48550/arXiv.2511.12884"
+                    >https://doi.org/10.48550/arXiv.2511.12884</a
                   >
                 </li>
                 <li>
-                  Denisov-Blanch, Y. <em>Stanford Software Engineering
-                  Productivity Research</em>. Stanford University.
-                  <a href="https://softwareengineeringproductivity.stanford.edu/"
-                    >https://softwareengineeringproductivity.stanford.edu/</a
+                  Cline. (s. f.). <em>cline</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/cline/cline"
+                    >https://github.com/cline/cline</a
                   >
                 </li>
                 <li>
-                  Fly.io. (2026). <em>Sprites: Linux computers for agents</em>.
-                  Tarifas por hora de uso (procesador, memoria y almacenamiento),
-                  los tres estados de facturación y el ejemplo de sesión de 4 horas.
+                  Cohen, E., Lisichkin, D., &amp; Fogel, A. (2026, 20 de julio).
+                  <em>The week of sandbox escapes</em>. Pillar Security. Cursor,
+                  Codex, Gemini CLI y Antigravity: el agente escribe algo que un
+                  componente de confianza ejecuta fuera del sandbox.
+                  <a href="https://www.pillar.security/blog/the-week-of-sandbox-escapes"
+                    >https://www.pillar.security/&hellip;</a
+                  >
+                </li>
+                <li>
+                  DeBellis, D., Storer, K., Harvey, N., Beane, M., Edwards, R.,
+                  Fraser, E., Good, B., Kalliamvakou, E., Kim, G., Maxwell, E.,
+                  D&rsquo;Angelo, S., Inman, S., Murillo, A., &amp; Villalba, D.
+                  (2025). <em>State of <abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr>-assisted software development
+                  2025</em>. Google Cloud / <abbr title="DevOps Research and Assessment (investigación y evaluación de DevOps (Google Cloud))">DevOps Research and Assessment (DORA)</abbr>.
+                  <a href="https://dora.dev/research/2025/dora-report/"
+                    >https://dora.dev/research/2025/dora-report/</a
+                  >
+                </li>
+                <li>
+                  DeepSeek. (s. f.-a). <em>DeepSeek-V4.1-Flash</em> [Modelo]. Hugging Face. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+                    >https://huggingface.co/deepseek-ai/&hellip;</a
+                  >
+                </li>
+                <li>
+                  DeepSeek. (s. f.-b). <em>Models &amp; pricing</em>. DeepSeek API Docs.
+                  Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://api-docs.deepseek.com/quick_start/pricing"
+                    >https://api-docs.deepseek.com/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Denisov-Blanch, Y. (2025). <em>Does <abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr> actually boost developer
+                  productivity? (Stanford / 100k devs study)</em> [Presentación de
+                  conferencia]. AI Engineer World&rsquo;s Fair 2025. Sin artículo
+                  revisado por pares.
+                  <a href="https://ai.engineer/talks/tbDDYKRFjhk-ai-developer-productivity"
+                    >https://ai.engineer/talks/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Earendil. (s. f.). <em>pi</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/earendil-works/pi"
+                    >https://github.com/earendil-works/pi</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="41"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">42 &middot; Fuentes</p>
+              <h2>Fuentes (2/3)</h2>
+              <ul class="slide-list slide-references">
+                <li>
+                  Fly.io. (s. f.-a). <em>Agents need their own computer</em>.
+                  Cada Sprite es una micro<abbr title="Virtual Machine (máquina virtual)">VM</abbr>
+                  Firecracker con kernel propio y sistema de archivos ext4.
+                  Recuperado el 2 de diciembre de 2026, de
+                  <a href="https://fly.io/agents-need-a-computer/"
+                    >https://fly.io/agents-need-a-computer/</a
+                  >
+                </li>
+                <li>
+                  Fly.io. (s. f.-b). <em>Checkpoints</em>. Capturan el sistema de
+                  archivos, no los procesos, la memoria ni las conexiones abiertas.
+                  Recuperado el 2 de diciembre de 2026, de
+                  <a href="https://docs.fly.io/sprites/concepts/checkpoints"
+                    >https://docs.fly.io/sprites/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Fly.io. (s. f.-c). <em>Connectors</em>. Recuperado el 2 de
+                  diciembre de 2026, de
+                  <a href="https://docs.fly.io/sprites/concepts/connectors"
+                    >https://docs.fly.io/sprites/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Fly.io. (s. f.-d). <em>Sprite networking</em>. Salida libre por
+                  defecto; el preset <code>defaults</code> abre GitHub, npm, PyPI,
+                  Docker Hub y las principales <abbr title="Application Programming Interfaces (interfaces de programación de aplicaciones)">APIs</abbr>
+                  de <abbr title="Inteligencia Artificial">IA</abbr>.
+                  Recuperado el 2 de diciembre de 2026, de
+                  <a href="https://docs.fly.io/sprites/concepts/networking"
+                    >https://docs.fly.io/sprites/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Fly.io. (s. f.-e). <em>Sprites: Linux computers for agents</em>.
+                  Tarifas por hora de uso vigentes desde el 1 de octubre de 2026
+                  (procesador, memoria y almacenamiento), los tres estados de
+                  facturación y el ejemplo de sesión de 4 horas. Recuperado el 1 de diciembre de 2026, de
                   <a href="https://fly.io/sprites"
                     >https://fly.io/sprites</a
                   >
                 </li>
                 <li>
-                  Fly.io. (2026). <em>Sprites documentation</em>. Arquitectura de
-                  micro<abbr title="Virtual Machine (máquina virtual)">VM</abbr>
-                  Firecracker, checkpoints, política de salida de red y Connectors
-                  &mdash;base de las afirmaciones de aislamiento y manejo de credenciales.
-                  <a href="https://docs.fly.io/sprites/"
-                    >https://docs.fly.io/sprites/</a
-                  >
-                </li>
-                <li>
-                  GitClear. (2025). <em>AI Copilot code quality: 2025
-                  data</em>.
+                  GitClear. (2025). <em>AI Copilot code quality: 2025 data suggests
+                  4x growth in code clones</em>. Porcentajes sobre líneas
+                  cambiadas (211 millones, 2020&ndash;2024).
                   <a href="https://www.gitclear.com/ai_assistant_code_quality_2025_research"
                     >https://www.gitclear.com/&hellip;</a
                   >
                 </li>
                 <li>
-                  Guo, D., Yang, D., Zhang, H., Song, J., Wang, P., Zhu, Q.,
-                  Xu, R., Zhang, R., Ma, S., Bi, X., Zhang, X., &amp; Zhang,
-                  Z. (2025). DeepSeek-R1 incentivizes reasoning in <abbr title="Large Language Models (modelos de lenguaje grandes)">LLMs</abbr>
-                  through reinforcement learning. <em>Nature</em>,
-                  <em>645</em>(8081), 633&ndash;638.
-                  <a href="https://doi.org/10.1038/s41586-025-09422-z"
-                    >https://doi.org/10.1038/s41586-025-09422-z</a
+                  GitHub. (s. f.). <em>copilot-cli</em> [Software]. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/github/copilot-cli"
+                    >https://github.com/github/copilot-cli</a
                   >
                 </li>
                 <li>
-                  Harvey, N., &amp; DeBellis, D. (2025). <em><abbr title="DevOps Research and Assessment (investigación y evaluación de DevOps (Google Cloud))">DevOps Research and Assessment (DORA)</abbr>: State of
-                  AI-assisted software development 2025</em>. Google Cloud /
-                  <abbr title="DevOps Research and Assessment (investigación y evaluación de DevOps (Google Cloud))">DORA</abbr>.
-                  <a href="https://dora.dev/dora-report-2025/"
-                    >https://dora.dev/dora-report-2025/</a
+                  Gloaguen, T., Mündler-Sasahara, N., Müller, M. N., Raychev,
+                  V., &amp; Vechev, M. (2026). <em>Evaluating AGENTS.md: Are
+                  repository-level context files helpful for coding
+                  agents?</em> (arXiv:2602.11988). arXiv.
+                  <a href="https://doi.org/10.48550/arXiv.2602.11988"
+                    >https://doi.org/10.48550/arXiv.2602.11988</a
+                  >
+                </li>
+                <li>
+                  Google. (s. f.-a). <em>gemini-cli</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/google-gemini/gemini-cli"
+                    >https://github.com/google-gemini/gemini-cli</a
+                  >
+                </li>
+                <li>
+                  Google. (s. f.-b). <em>Google Antigravity: Terms of service</em>. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://antigravity.google/terms"
+                    >https://antigravity.google/terms</a
+                  >
+                </li>
+                <li>
+                  Guo, D., Yang, D., Zhang, H., Song, J., Wang, P., Zhu, Q.,
+                  Xu, R., Zhang, R., Ma, S., Bi, X., Zhang, X., Yu, X., Wu, Y.,
+                  Wu, Z. F., Gou, Z., Shao, Z., Li, Z., Gao, Z., Liu, A.,
+                  . . . Zhang, Z. (2025). DeepSeek-R1 incentivizes reasoning in
+                  <abbr title="Large Language Models (modelos de lenguaje grandes)">LLMs</abbr> through reinforcement learning. <em>Nature</em>,
+                  <em>645</em>(8081), 633&ndash;638.
+                  <a href="https://doi.org/10.1038/s41586-025-09422-z"
+                    >https://doi.org/10.1038/s41586-025-09422-z</a
                   >
                 </li>
                 <li>
@@ -3992,56 +4205,184 @@
                   Huang, H., Jaisri, P., Shimizu, S., Chen, L., Nakashima, S.,
                   &amp; Rodríguez-Pérez, G. (2026). <em>More code, less
                   reuse: Investigating code quality and reviewer sentiment
-                  towards AI-generated pull requests</em>. arXiv:2601.21276.
-                  <a href="https://arxiv.org/abs/2601.21276"
-                    >https://arxiv.org/abs/2601.21276</a
+                  towards AI-generated pull requests</em> (arXiv:2601.21276). arXiv.
+                  <a href="https://doi.org/10.48550/arXiv.2601.21276"
+                    >https://doi.org/10.48550/arXiv.2601.21276</a
                   >
                 </li>
                 <li>
-                  Jiménez, C. E., Yang, J., Wettig, A., Yao, S., Pei, K.,
-                  Press, O., &amp; Narasimhan, K. (2024). <em><abbr title="Software Engineering Benchmark (punto de referencia de ingeniería de software)">SWE-bench</abbr>: Can
-                  language models resolve real-world GitHub issues?</em>
-                  <a href="https://www.swebench.com/"
-                    >https://www.swebench.com/</a
-                  >
-                </li>
-                <li>
-                  Kalliamvakou, E. (2024). <em>Research: Quantifying GitHub
-                  Copilot&rsquo;s impact on developer productivity and
-                  happiness</em>. GitHub Blog.
-                  <a href="https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/"
-                    >https://github.blog/news-insights/research/&hellip;</a
+                  Jimenez, C. E., Yang, J., Wettig, A., Yao, S., Pei, K.,
+                  Press, O., &amp; Narasimhan, K. (2024). <abbr title="Software Engineering Benchmark (punto de referencia de ingeniería de software)">SWE-bench</abbr>: Can
+                  language models resolve real-world GitHub issues? En
+                  <em>The Twelfth International Conference on Learning
+                  Representations (ICLR 2024)</em>.
+                  <a href="https://openreview.net/forum?id=VTF8yNQM66"
+                    >https://openreview.net/forum?id=VTF8yNQM66</a
                   >
                 </li>
                 <li>
                   Karaci Deniz, B., Gnanasambandam, C., Harrysson, M., Hussin,
-                  A., &amp; Srivastava, S. (2023). <em>Unleashing developer
+                  A., &amp; Srivastava, S. (2023, 27 de junio). <em>Unleashing developer
                   productivity with generative <abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr></em>. McKinsey Digital.
                   <a href="https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/unleashing-developer-productivity-with-generative-ai"
                     >https://www.mckinsey.com/&hellip;</a
                   >
                 </li>
                 <li>
-                  Paradis, E., Grey, K., Madison, Q., Nam, D., Macvean, A.,
-                  Meimand, V., Zhang, N., Ferrari-Church, B., &amp; Chandra, S.
-                  (2024). <em>How much does <abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr> impact development speed? An
-                  enterprise-based randomized controlled trial</em>.
-                  arXiv:2410.12944.
-                  <a href="https://doi.org/10.48550/arXiv.2410.12944"
-                    >https://doi.org/10.48550/arXiv.2410.12944</a
+                  Loker, D. (2025, 17 de diciembre). <em>Our new report: <abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr> code
+                  creates 1.7x more problems</em>. CodeRabbit. Resume el informe
+                  <em>State of AI vs Human Code Generation</em>: 470 pull requests de
+                  GitHub (320 coescritos con <abbr title="Inteligencia Artificial">IA</abbr>, 150 solo humanos).
+                  <a href="https://www.coderabbit.ai/blog/state-of-ai-vs-human-code-generation-report"
+                    >https://www.coderabbit.ai/&hellip;</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="42"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">43 &middot; Fuentes</p>
+              <h2>Fuentes (3/3)</h2>
+              <ul class="slide-list slide-references">
+                <li>
+                  Moonshot AI. (s. f.-a). <em>Kimi-K3</em> [Modelo]. Hugging Face. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://huggingface.co/moonshotai/Kimi-K3"
+                    >https://huggingface.co/moonshotai/Kimi-K3</a
                   >
                 </li>
                 <li>
-                  Sonar. (2026). <em>State of code developer survey
-                  report</em>.
+                  Moonshot AI. (s. f.-b). <em>Model inference pricing</em>. Kimi API Platform. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://platform.kimi.ai/docs/pricing/chat"
+                    >https://platform.kimi.ai/&hellip;</a
+                  >
+                </li>
+                <li>
+                  OpenAI. (s. f.-a). <em>Advanced configuration</em>. ChatGPT Learn. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://learn.chatgpt.com/docs/config-file/config-advanced"
+                    >https://learn.chatgpt.com/&hellip;</a
+                  >
+                </li>
+                <li>
+                  OpenAI. (s. f.-b). <em>codex</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/openai/codex"
+                    >https://github.com/openai/codex</a
+                  >
+                </li>
+                <li>
+                  OpenAI. (s. f.-c). <em>GPT-6 Luna</em>. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://developers.openai.com/api/docs/models/gpt-6-luna"
+                    >https://developers.openai.com/&hellip;</a
+                  >
+                </li>
+                <li>
+                  OpenAI. (s. f.-d). <em>GPT-6.2 Sol</em>. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+                    >https://developers.openai.com/&hellip;</a
+                  >
+                </li>
+                <li>
+                  OpenAI. (2026, 23 de febrero). <em>Why <abbr title="Software Engineering Benchmark (punto de referencia de ingeniería de software)">SWE-bench</abbr> Verified no longer
+                  measures frontier coding capabilities</em>.
+                  <a href="https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+                    >https://openai.com/index/&hellip;</a
+                  >
+                </li>
+                <li>
+                  OWASP Gen AI Security Project. (2026). <em>2026 Top 10 critical
+                  security risks for <abbr title="Large Language Model (modelo de lenguaje grande)">LLM</abbr> applications</em>. La inyección de
+                  prompt (LLM01:2026) encabeza la lista.
+                  <a href="https://genai.owasp.org/top-10-for-llm-applications-2026/"
+                    >https://genai.owasp.org/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Paradis, E., Grey, K., Madison, Q., Nam, D., Macvean, A.,
+                  Meimand, V., Zhang, N., Ferrari-Church, B., &amp; Chandra, S.
+                  (2025). How much does <abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr> impact development speed? An
+                  enterprise-based randomized controlled trial. En <em>2025
+                  IEEE/ACM 47th International Conference on Software
+                  Engineering: Software Engineering in Practice
+                  (ICSE-SEIP)</em> (pp. 618&ndash;629). IEEE.
+                  <a href="https://doi.org/10.1109/ICSE-SEIP66354.2025.00060"
+                    >https://doi.org/10.1109/ICSE-SEIP66354.2025.00060</a
+                  >
+                </li>
+                <li>
+                  Peng, S., Kalliamvakou, E., Cihon, P., &amp; Demirer, M. (2023).
+                  <em>The impact of <abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr> on developer productivity: Evidence
+                  from GitHub Copilot</em> (arXiv:2302.06590). arXiv. Divulgado
+                  en el GitHub Blog el 7 de septiembre de 2022.
+                  <a href="https://doi.org/10.48550/arXiv.2302.06590"
+                    >https://doi.org/10.48550/arXiv.2302.06590</a
+                  >
+                </li>
+                <li>
+                  Qwen Team. (s. f.). <em>qwen-code</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://github.com/QwenLM/qwen-code"
+                    >https://github.com/QwenLM/qwen-code</a
+                  >
+                </li>
+                <li>
+                  Sonar. (2026). <em>State of Code developer survey
+                  report</em> (n &asymp; 1.149).
                   <a href="https://www.sonarsource.com/state-of-code-developer-survey-report.pdf"
                     >https://www.sonarsource.com/&hellip;</a
                   >
                 </li>
                 <li>
-                  Veracode. (2025). <em>2025 GenAI code security report</em>.
+                  Tabassi, E. (2023). <em>Artificial intelligence risk management
+                  framework (<abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr> RMF 1.0)</em> (<abbr title="National Institute of Standards and Technology (Instituto Nacional de Estándares y Tecnología (EE. UU.))">NIST</abbr> AI 100-1). National Institute
+                  of Standards and Technology. Marco voluntario.
+                  <a href="https://doi.org/10.6028/NIST.AI.100-1"
+                    >https://doi.org/10.6028/NIST.AI.100-1</a
+                  >
+                </li>
+                <li>
+                  Unión Europea. (2024). Reglamento (UE) 2024/1689 del Parlamento
+                  Europeo y del Consejo, de 13 de junio de 2024, por el que se
+                  establecen normas armonizadas en materia de inteligencia
+                  artificial [&hellip;] (Reglamento de Inteligencia Artificial).
+                  <em>Diario Oficial de la Unión Europea</em>, L 2024/1689, 12 de
+                  julio de 2024. Art. 14: supervisión humana de sistemas de alto
+                  riesgo.
+                  <a href="http://data.europa.eu/eli/reg/2024/1689/oj"
+                    >http://data.europa.eu/eli/reg/2024/1689/oj</a
+                  >
+                </li>
+                <li>
+                  Veracode. (2025). <em>2025 GenAI code security report</em>. 80
+                  tareas de programación, más de 100 modelos.
                   <a href="https://www.veracode.com/resources/analyst-reports/2025-genai-code-security-report/"
                     >https://www.veracode.com/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J.,
+                  Chen, Z., Tang, J., Chen, X., Lin, Y., Zhao, W. X., Wei, Z.,
+                  &amp; Wen, J. (2024). A survey on large language model
+                  based autonomous agents. <em>Frontiers of Computer
+                  Science</em>, <em>18</em>(6), Artículo 186345.
+                  <a href="https://doi.org/10.1007/s11704-024-40231-1"
+                    >https://doi.org/10.1007/s11704-024-40231-1</a
+                  >
+                </li>
+                <li>
+                  Z.ai. (s. f.-a). <em>GLM-5.3</em> [Modelo]. Hugging Face. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://huggingface.co/zai-org/GLM-5.3"
+                    >https://huggingface.co/zai-org/GLM-5.3</a
+                  >
+                </li>
+                <li>
+                  Z.ai. (s. f.-b). <em>Pricing</em>. Z.ai Developer Document. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://docs.z.ai/guides/overview/pricing"
+                    >https://docs.z.ai/&hellip;</a
                   >
                 </li>
               </ul>
@@ -4054,31 +4395,36 @@
       <footer class="deck-controls">
         <p class="running-title">
           Agentes de <abbr title="Inteligencia Artificial">IA</abbr> en el ciclo de vida del desarrollo. Propuesta.
-          <abbr title="Departamento de Ingeniería Electrónica y de Computadores (UNAL Manizales) — expansión no publicada en el repositorio (inferida)">DIEEC</abbr>-<abbr title="Universidad Nacional de Colombia (universidad pública colombiana)">UNAL</abbr>-Manizales.
+          <abbr title="Departamento de Ingeniería Eléctrica, Electrónica y Computación (UNAL, sede Manizales)">DIEEC</abbr>-<abbr title="Universidad Nacional de Colombia (universidad pública colombiana)">UNAL</abbr>-Manizales.
         </p>
         <img
           class="controls-logo controls-logo-unal"
           src="assets/images/escudo_unal.png"
+          width="330"
+          height="424"
           alt="Universidad Nacional de Colombia"
         />
         <img
           class="controls-logo"
           src="assets/images/logo_labIA.png"
+          width="512"
+          height="512"
           alt="Laboratorio de Inteligencia Artificial UNAL"
         />
-        <button type="button" id="prev" class="ghost" aria-label="Slide anterior" title="Anterior">
+        <button type="button" id="prev" class="ghost" aria-label="Diapositiva anterior" title="Diapositiva anterior">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path d="M15 5 L8 12 L15 19" />
           </svg>
         </button>
-        <span id="counter">01 / 22</span>
-        <button type="button" id="next" class="solid" aria-label="Slide siguiente" title="Siguiente">
+        <span id="counter">01 / 43</span>
+        <button type="button" id="next" class="solid" aria-label="Diapositiva siguiente" title="Diapositiva siguiente">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path d="M9 5 L16 12 L9 19" />
           </svg>
         </button>
       </footer>
     </div>
-    <script src="assets/js/app.js"></script>
+    <p id="slide-status" class="visually-hidden" role="status"></p>
+    <script src="assets/js/app.js?v=20261203_0245"></script>
   </body>
 </html>

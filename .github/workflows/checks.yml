@@ -1,0 +1,44 @@
+name: Check the deck
+
+# Va aparte del despliegue a propósito: si una comprobación falla, el commit
+# queda marcado en rojo, pero el deck se publica igual.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Historial completo, para poder comparar con la rama o el commit base
+          fetch-depth: 0
+          persist-credentials: false
+      # Python, Node.js y Chrome ya vienen en la imagen: --strict hace que
+      # falle, en vez de saltarse una comprobación, el día que falte alguno.
+      - name: Run the checks
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # Si el CSS o el JS cambiaron, index.html debe enlazarlos con otro ?v=.
+          # Un pull request se compara con su rama de destino; un push, con el
+          # commit que había antes.
+          args=(--strict)
+          if [ -n "$BASE_REF" ]; then
+            args+=(--base "origin/$BASE_REF")
+          elif [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            args+=(--base "$BEFORE")
+          fi
+          python3 scripts/check_deck.py "${args[@]}"

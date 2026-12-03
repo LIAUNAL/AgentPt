@@ -1,3 +1,130 @@
+/* ---------- Tipografías, servidas desde el propio sitio ----------
+   Space Grotesk y Source Serif 4, bajo SIL Open Font License 1.1 (los
+   textos están en assets/fonts/). Son fuentes variables: un archivo por
+   familia y subconjunto cubre todos los pesos. Se declaran los pesos que
+   el deck pide y los rangos Unicode de Google Fonts, de donde vienen los
+   archivos; el navegador solo descarga latin-ext si aparece un carácter
+   de ese rango. */
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-latin-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-latin-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   --bg: #f4f7f3;
   --bg-dark: #f4f7f3;
@@ -69,19 +196,34 @@ body {
   z-index: 1;
   height: 100dvh;
   max-height: 100dvh;
-  padding: clamp(8px, 1vw, 14px);
-  padding-left: max(clamp(8px, 1vw, 14px), env(safe-area-inset-left));
-  padding-right: max(clamp(8px, 1vw, 14px), env(safe-area-inset-right));
-  padding-bottom: max(clamp(8px, 1vw, 14px), env(safe-area-inset-bottom));
+  /* Margen del deck: nunca menor que la zona segura de una pantalla con muesca */
+  --pad: clamp(8px, 1vw, 14px);
+  padding-top: max(var(--pad), env(safe-area-inset-top));
+  padding-right: max(var(--pad), env(safe-area-inset-right));
+  padding-bottom: max(var(--pad), env(safe-area-inset-bottom));
+  padding-left: max(var(--pad), env(safe-area-inset-left));
   display: grid;
   grid-template-rows: auto 1fr auto;
   grid-template-columns: minmax(0, 1fr);
   overflow: hidden;
-  gap: 8px;
+  gap: 0.5rem;
+}
+
+/* Texto que solo anuncian los lectores de pantalla */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .eyebrow {
-  margin: 0 0 6px;
+  margin: 0 0 0.375rem;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   color: var(--subtext);
@@ -93,7 +235,7 @@ body {
   width: auto;
   flex: 0 0 auto;
   object-fit: contain;
-  margin-right: 4px;
+  margin-right: 0.25rem;
 }
 
 .controls-logo-unal {
@@ -105,7 +247,7 @@ body {
   font-size: 0.68rem;
   color: var(--accent);
   font-variant-numeric: tabular-nums;
-  min-width: 44px;
+  min-width: 2.75rem;
   text-align: center;
 }
 
@@ -114,7 +256,7 @@ body {
   min-width: 0;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 8px;
+  gap: 0.5rem;
   overflow: hidden;
 }
 
@@ -123,13 +265,13 @@ body {
   min-width: 0;
   max-height: 10dvh;
   border: 1px solid var(--line-strong);
-  border-radius: 14px;
+  border-radius: 0.875rem;
   background: var(--gray0);
-  padding: 6px 8px;
+  padding: 0.375rem 0.5rem;
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 6px;
+  gap: 0.375rem;
   min-height: 0;
   overflow-x: auto;
   overflow-y: hidden;
@@ -143,9 +285,9 @@ body {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 6px;
+  gap: 0.375rem;
   flex: 0 0 auto;
-  padding: 3px 6px 3px 3px;
+  padding: 0.1875rem 0.375rem 0.1875rem 0.1875rem;
   border-radius: 999px;
   border: 1px solid transparent;
 }
@@ -165,7 +307,7 @@ body {
   background: transparent;
   color: var(--subtext);
   text-align: left;
-  padding: 4px 6px;
+  padding: 0.25rem 0.375rem;
   font-family: inherit;
   font-size: 0.82rem;
   font-weight: 500;
@@ -192,20 +334,28 @@ body {
 
 .rail-dots {
   display: flex;
-  gap: 4px;
+  gap: 0.25rem;
   padding: 0;
   flex-wrap: nowrap;
 }
 
 .rail-pip {
-  width: 7px;
-  height: 7px;
+  position: relative;
+  width: 0.4375rem;
+  height: 0.4375rem;
   border-radius: 999px;
   border: 1px solid var(--line-strong);
   background: transparent;
   padding: 0;
   cursor: pointer;
   transition: 180ms ease;
+}
+
+/* El punto mide 7 px; la zona pulsable, 11 x 23 px, sin pisar a sus vecinos */
+.rail-pip::after {
+  content: "";
+  position: absolute;
+  inset: -0.5rem -0.125rem;
 }
 
 .rail-pip:hover {
@@ -222,7 +372,7 @@ body {
   min-height: 0;
   min-width: 0;
   border: 1px solid var(--line-strong);
-  border-radius: 18px;
+  border-radius: 1.125rem;
   background: var(--gray0);
   overflow: hidden;
   box-shadow:
@@ -247,7 +397,7 @@ body {
   min-width: 0;
   padding: clamp(10px, 1.6vw, 18px);
   display: grid;
-  grid-template-columns: minmax(280px, 36%) minmax(0, 1fr);
+  grid-template-columns: minmax(17.5rem, 36%) minmax(0, 1fr);
   gap: clamp(10px, 1.4vw, 16px);
   align-items: stretch;
   opacity: 0;
@@ -352,7 +502,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: clamp(10px, 1.8vh, 22px);
-  max-width: min(900px, 92%);
+  max-width: min(56.25rem, 92%);
   min-height: 0;
 }
 
@@ -401,7 +551,7 @@ body {
   flex-direction: column;
   align-items: center;
   gap: clamp(4px, 0.8vh, 10px);
-  width: min(880px, 100%);
+  width: min(55rem, 100%);
   font-size: clamp(0.8rem, 1.5vh, 0.98rem);
 }
 
@@ -428,10 +578,10 @@ body {
 .cover-member {
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 0.125rem;
   padding: clamp(6px, 1vh, 10px) clamp(10px, 1.4vw, 16px);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 0.75rem;
   background: var(--gray0);
 }
 
@@ -456,7 +606,7 @@ body {
 
 .slide-content {
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 1rem;
   padding: clamp(16px, 2vw, 24px);
   background: var(--gray1);
   box-shadow:
@@ -470,7 +620,7 @@ body {
 }
 
 .slide-kicker {
-  margin: 0 0 10px;
+  margin: 0 0 0.625rem;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   color: var(--accent);
@@ -479,7 +629,7 @@ body {
 }
 
 h2 {
-  margin: 0 0 12px;
+  margin: 0 0 0.75rem;
   font-family: "Source Serif 4", serif;
   font-size: clamp(1.5rem, 2.1vw, 2.15rem);
   line-height: 1.2;
@@ -526,8 +676,8 @@ abbr[title] {
 .slide-figure {
   margin: 0;
   border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 10px;
+  border-radius: 1rem;
+  padding: 0.625rem;
   background: var(--gray0);
   box-shadow:
     0 22px 42px rgba(30, 41, 59, 0.12),
@@ -543,14 +693,14 @@ abbr[title] {
   height: 100%;
   max-height: 100%;
   object-fit: contain;
-  border-radius: 12px;
+  border-radius: 0.75rem;
   background: var(--figure-bg);
   display: block;
 }
 
 /* Prueba visual del producto: mas espacio para la figura (~65-70% de la fila) */
 .slide.is-figure-wide {
-  grid-template-columns: minmax(200px, 30%) minmax(0, 1fr);
+  grid-template-columns: minmax(12.5rem, 30%) minmax(0, 1fr);
 }
 
 .deck-controls {
@@ -558,7 +708,7 @@ abbr[title] {
   min-width: 0;
   justify-content: flex-end;
   align-items: center;
-  gap: 6px;
+  gap: 0.375rem;
 }
 
 .running-title {
@@ -573,9 +723,9 @@ abbr[title] {
 }
 
 .deck-controls button {
-  border-radius: 7px;
+  border-radius: 0.4375rem;
   border: 1px solid var(--line-strong);
-  padding: 5px 9px;
+  padding: 0.3125rem 0.5625rem;
   font-family: inherit;
   line-height: 0;
   color: var(--fg);
@@ -586,8 +736,8 @@ abbr[title] {
 }
 
 .deck-controls button svg {
-  width: 17px;
-  height: 17px;
+  width: 1.0625rem;
+  height: 1.0625rem;
   display: block;
   fill: none;
   stroke: currentColor;
@@ -632,16 +782,21 @@ abbr[title] {
 .deck-app.mode-replace { --mode-bg: var(--orange); --mode-fg: var(--ink); }
 .deck-app.mode-inactive { --mode-bg: var(--line-strong); --mode-fg: var(--ink); }
 
+/* Modo foco (tecla f): sin barra de módulos, su alto pasa a la diapositiva */
 body.focus-mode .rail {
   display: none;
 }
 
+body.focus-mode .deck-app {
+  grid-template-rows: 1fr auto;
+}
+
 /* ---------- Portátiles y tablets en horizontal ---------- */
-@media (max-width: 1040px) {
+@media screen and (max-width: 1040px) {
   .deck-app {
     height: 100dvh;
     max-height: 100dvh;
-    padding: 10px;
+    --pad: 10px;
     gap: 8px;
   }
 
@@ -684,7 +839,7 @@ body.focus-mode .rail {
 }
 
 /* ---------- Pantalla alta o angosta: una sola columna ---------- */
-@media (max-aspect-ratio: 1 / 1) and (max-width: 1000px), (max-width: 560px) {
+@media screen and (max-aspect-ratio: 1 / 1) and (max-width: 1000px), screen and (max-width: 560px) {
   .slide,
   .slide.is-figure-wide {
     grid-template-columns: minmax(0, 1fr);
@@ -721,7 +876,7 @@ body.focus-mode .rail {
 }
 
 /* ---------- Sin espacio para el running title ---------- */
-@media (max-width: 760px) {
+@media screen and (max-width: 760px) {
   .running-title {
     display: none;
   }
@@ -732,9 +887,9 @@ body.focus-mode .rail {
 }
 
 /* ---------- Móvil ---------- */
-@media (max-width: 560px) {
+@media screen and (max-width: 560px) {
   .deck-app {
-    padding: 8px;
+    --pad: 8px;
     gap: 6px;
   }
 
@@ -815,15 +970,15 @@ body.focus-mode .rail {
 }
 
 /* ---------- Móvil en horizontal: muy poca altura ---------- */
-@media (max-height: 560px) and (orientation: landscape) {
+@media screen and (max-height: 560px) and (orientation: landscape) {
   .running-title {
     display: none;
   }
 }
 
-@media (max-height: 520px) and (orientation: landscape) {
+@media screen and (max-height: 520px) and (orientation: landscape) {
   .deck-app {
-    padding: 6px;
+    --pad: 6px;
     gap: 6px;
   }
 
@@ -883,30 +1038,6 @@ body.focus-mode .rail {
   }
 }
 
-/* ---------- Pantallas muy grandes ---------- */
-@media (min-width: 1900px) {
-  .slide {
-    padding: clamp(18px, 1.4vw, 30px);
-  }
-
-  h2 {
-    font-size: clamp(2.15rem, 1.6vw, 2.8rem);
-  }
-
-  .slide-kicker {
-    font-size: 0.92rem;
-  }
-
-  p,
-  .slide-list {
-    font-size: 1.22rem;
-  }
-
-  .slide-list {
-    line-height: 1.6;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .slide.is-entering,
   .slide.is-leaving {
@@ -921,7 +1052,15 @@ cite {
   font-size: 0.82em;
   color: var(--subtext);
   white-space: nowrap;
-  opacity: 0.85;
+}
+
+/* Citas con varias fuentes: se parten entre fuentes, nunca dentro de una */
+cite.cite-multi {
+  white-space: normal;
+}
+
+cite.cite-multi > span {
+  white-space: nowrap;
 }
 
 .slide-references {
@@ -959,18 +1098,30 @@ cite {
   background: var(--gray2);
   color: var(--fg);
   padding: 0.1em 0.4em;
-  border-radius: 4px;
+  border-radius: 0.25rem;
+}
+
+/* Diagrama intercalado en el texto de un slide ancho (p. ej. tubería de pruebas) */
+.slide-diagram {
+  margin: 0.875rem 0 0.75rem;
+}
+
+.slide-diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 11.5625rem;
 }
 
 /* Contenedor del diagrama de flujo primario (comandos CLI / "/") */
 .cmd-flow {
-  margin: 10px auto 6px;
+  margin: 0.625rem auto 0.375rem;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 1rem;
   background: var(--figure-bg);
   padding: clamp(12px, 1.8vh, 20px) clamp(14px, 1.8vw, 24px);
   width: 100%;
-  max-width: 1440px;
+  max-width: 90rem;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -982,22 +1133,22 @@ cite {
 .cmd-flow svg {
   display: block;
   width: 100%;
-  max-width: 1400px;
+  max-width: 87.5rem;
   height: auto;
   max-height: clamp(400px, 58vh, 560px);
   margin: 0 auto;
 }
 
 .slide[data-tone="yellow"] .cmd-flow svg {
-  max-width: 1180px;
+  max-width: 73.75rem;
 }
 
 .slide[data-tone="purple"] .cmd-flow svg {
-  max-width: 1400px;
+  max-width: 87.5rem;
 }
 
 .cmd-pills-caption {
-  margin: 10px 0 2px;
+  margin: 0.625rem 0 0.125rem;
   font-size: 0.95rem;
   color: var(--subtext);
   font-style: italic;
@@ -1006,8 +1157,8 @@ cite {
 .cmd-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin: 6px 0 0;
+  gap: 0.625rem;
+  margin: 0.375rem 0 0;
   padding: 0;
   list-style: none;
 }
@@ -1023,29 +1174,30 @@ cite {
   background: var(--gray2);
   border: 1px solid var(--line);
   border-radius: 999px;
-  padding: 5px 15px;
+  padding: 0.3125rem 0.9375rem;
 }
 
 /* Excerpts reales de artefactos (prd.md / epics.md / spec.md), renderizados */
 .doc-excerpt {
   background: var(--gray2);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 0.75rem;
   padding: clamp(16px, 1.6vw, 24px) clamp(18px, 1.8vw, 28px);
 }
 
 /* Varios .doc-excerpt apilados (p. ej. spec.md completo, un escenario por bloque) */
 .slide-list + .doc-excerpt,
 .slide-list + .excerpt-label {
-  margin-top: 14px;
+  margin-top: 0.875rem;
 }
 
-.doc-excerpt + .doc-excerpt {
-  margin-top: 12px;
+.doc-excerpt + .doc-excerpt,
+.doc-excerpt + .excerpt-grid {
+  margin-top: 0.75rem;
 }
 
 .doc-excerpt-heading {
-  margin: 0 0 14px;
+  margin: 0 0 0.875rem;
   font-size: clamp(1.22rem, 1.3vw, 1.45rem);
   font-weight: 700;
   color: var(--subtext1);
@@ -1055,8 +1207,8 @@ cite {
 .gwt-list {
   margin: 0;
   display: grid;
-  grid-template-columns: minmax(88px, 110px) minmax(0, 1fr);
-  gap: 14px 18px;
+  grid-template-columns: minmax(5.5rem, 6.875rem) minmax(0, 1fr);
+  gap: 0.875rem 1.125rem;
 }
 
 .req-list dt {
@@ -1083,10 +1235,10 @@ cite {
   color: var(--subtext);
   background: var(--gray0);
   border: 1px solid var(--line-strong);
-  border-radius: 4px;
-  padding: 3px 8px;
-  margin-right: 2px;
-  vertical-align: 1px;
+  border-radius: 0.25rem;
+  padding: 0.1875rem 0.5rem;
+  margin-right: 0.125rem;
+  vertical-align: 0.0625rem;
 }
 
 .gwt-key {
@@ -1120,22 +1272,22 @@ cite {
   font-family: ui-monospace, monospace;
   font-size: 0.85em;
   font-weight: 700;
-  color: var(--accent-sub);
-  background: var(--accent-bg);
-  border-radius: 4px;
-  padding: 3px 8px;
-  margin-left: 6px;
+  color: var(--accent);
+  background: var(--gray0);
+  border-radius: 0.25rem;
+  padding: 0.1875rem 0.5rem;
+  margin-left: 0.375rem;
   white-space: nowrap;
 }
 
 .epics-summary {
   margin-top: auto;
-  padding-top: 14px;
+  padding-top: 0.875rem;
   border-top: 1px solid var(--line);
 }
 
 .epics-summary-title {
-  margin: 0 0 10px;
+  margin: 0 0 0.625rem;
   font-size: clamp(1.05rem, 1.1vw, 1.18rem);
   font-weight: 700;
   color: var(--subtext);
@@ -1147,7 +1299,7 @@ cite {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 0.5rem;
 }
 
 .epics-pills li {
@@ -1156,8 +1308,8 @@ cite {
   color: var(--subtext1);
   background: var(--gray0);
   border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 6px 12px;
+  border-radius: 0.375rem;
+  padding: 0.375rem 0.75rem;
 }
 
 .code-block {
@@ -1168,8 +1320,8 @@ cite {
   color: var(--fg);
   background: var(--gray2);
   border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 16px 20px;
+  border-radius: 0.625rem;
+  padding: 1rem 1.25rem;
   white-space: pre-wrap;
   overflow-x: auto;
 }
@@ -1224,7 +1376,7 @@ cite {
 }
 
 .excerpt-label {
-  margin: 0 0 8px;
+  margin: 0 0 0.5rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent);
@@ -1235,15 +1387,20 @@ cite {
 .video-embed {
   position: relative;
   width: 100%;
-  max-width: 1060px;
+  max-width: 66.25rem;
   height: auto;
   max-height: clamp(380px, 55vh, 520px);
   aspect-ratio: 16 / 9;
-  margin: 16px auto 0;
-  border-radius: 12px;
+  margin: 1rem auto 0;
+  border-radius: 0.75rem;
   overflow: hidden;
   border: 1px solid var(--line);
   background: var(--gray0);
+}
+
+/* Texto que solo aparece al imprimir o guardar como PDF */
+.print-only {
+  display: none;
 }
 
 .video-embed iframe,
@@ -1258,7 +1415,7 @@ cite {
   background: #000;
 }
 
-@media (max-width: 760px) {
+@media screen and (max-width: 760px) {
   .req-list,
   .gwt-list {
     grid-template-columns: minmax(0, 1fr);
@@ -1275,70 +1432,305 @@ cite {
   }
 }
 
-@media (max-height: 560px) and (orientation: landscape) {
+@media screen and (max-height: 560px) and (orientation: landscape) {
   .cmd-flow,
   .doc-excerpt {
     font-size: 0.92rem;
   }
 }
 
-/* ---------- Pantallas de presentación (>= 1200px) ---------- */
-@media (min-width: 1200px) {
+/* ---------- Escritorio: el deck se ajusta a la ventana ----------
+   Desde 1041 x 561 px la raíz deja de medir 16 px fijos y pasa a ser
+   proporcional a la ventana: 16 px exactos a 1440 x 900, la referencia de
+   diseño, y la misma proporción en cualquier otro tamaño, limitada por el
+   lado que primero se quede corto. Como las medidas están en rem, el deck
+   entero escala a la vez: lo que cabe a 1440 x 900 cabe en cualquier
+   pantalla de escritorio, y en una más ancha o más alta sobra espacio.
+
+   Las medidas que en la base dependen de vw o vh se fijan aquí al valor
+   que toman en la referencia. El suelo de 12 px evita una letra ilegible:
+   por debajo de 1080 x 675 px el texto deja de encoger y vuelve el scroll.
+
+   Al añadir o alargar una diapositiva, comprobar que cabe a 1440 x 900. */
+@media screen and (min-width: 1041px) and (min-height: 561px), print {
+  html {
+    font-size: max(12px, min(calc(100vw / 90), calc(100dvh / 56.25)));
+  }
+
+  .deck-app {
+    --pad: 0.875rem;
+  }
+
+  .controls-logo {
+    height: 2.4375rem;
+  }
+
+  .controls-logo-unal {
+    height: 2.625rem;
+  }
+
+  .slide {
+    padding: 1.125rem;
+    gap: 1rem;
+  }
+
+  .slide-content {
+    padding: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.89rem;
+  }
+
+  /* Slides con más texto del que cabe en la referencia: letra algo menor
+     o, si la figura lo permite, una columna de texto más ancha */
+  .slide.is-dense .slide-list {
+    font-size: 0.96rem;
+  }
+
+  .slide.is-text-wide {
+    grid-template-columns: minmax(17.5rem, 45%) minmax(0, 1fr);
+  }
+
+  /* Portada */
+  .cover-content {
+    gap: 1.0125rem;
+  }
+
+  .cover-project {
+    font-size: 2.3625rem;
+  }
+
+  .cover-logo {
+    height: 16.875rem;
+  }
+
+  .cover-meta {
+    gap: 0.3375rem;
+    font-size: 1.06875rem;
+  }
+
+  .cover-team {
+    gap: 0.45rem;
+    font-size: 0.84375rem;
+  }
+
+  .cover-team-list {
+    gap: 0.5625rem;
+  }
+
+  .cover-member {
+    padding: 0.5625rem 1rem;
+  }
+
+  /* Tutorial: el diagrama ocupa el alto que deja el resto del slide */
+  .cmd-flow {
+    padding: 1rem 1.5rem;
+  }
+
+  .cmd-flow svg {
+    height: 100%;
+    max-height: 100%;
+  }
+
+  /* Tutorial: extractos de prd.md, epics.md y spec.md */
+  .doc-excerpt {
+    padding: 1.35rem 1.75rem;
+  }
+
   .doc-excerpt-heading {
-    font-size: 1.35rem;
+    margin-bottom: 0.65rem;
+    font-size: 1.2rem;
+  }
+
+  .req-list,
+  .gwt-list {
+    grid-template-columns: minmax(4.6rem, 5.75rem) minmax(0, 1fr);
+    gap: 0.65rem 1rem;
   }
 
   .req-list dt {
-    font-size: 1.18rem;
+    font-size: 1.03rem;
   }
 
   .req-list dd,
   .gwt-list dd,
   .story-list {
-    font-size: 1.24rem;
-    line-height: 1.65;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  /* Los escenarios de un spec.md, lado a lado: caben los tres sin scroll */
+  .excerpt-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .excerpt-grid .doc-excerpt {
+    margin-top: 0;
+    padding: 1.1rem 1.25rem;
+  }
+
+  .excerpt-grid .doc-excerpt-heading {
+    font-size: 1.08rem;
+    line-height: 1.3;
+  }
+
+  .excerpt-grid .gwt-list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.1rem 0;
+  }
+
+  .excerpt-grid .gwt-list dd {
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+  }
+
+  .excerpt-grid .gwt-list dd:last-child {
+    margin-bottom: 0;
+  }
+
+  .req-tag {
+    font-size: 0.8rem;
+  }
+
+  .gwt-key {
+    font-size: 0.97rem;
   }
 
   .epics-summary-title {
-    font-size: 1.1rem;
+    font-size: 0.96rem;
   }
 
   .epics-pills li {
-    font-size: 1.05rem;
-  }
-}
-
-/* ---------- Pantallas grandes / proyectores 1080p (>= 1600px) ---------- */
-@media (min-width: 1600px) {
-  .doc-excerpt {
-    padding: 26px 34px;
+    font-size: 0.9rem;
+    padding: 0.36rem 0.75rem;
   }
 
-  .doc-excerpt-heading {
-    font-size: 1.45rem;
+  .code-block {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
   }
 
-  .req-list dt {
-    font-size: 1.24rem;
+  .slide-diagram {
+    margin: 0.7rem 0 0.6rem;
   }
 
-  .req-list dd,
-  .gwt-list dd,
-  .story-list {
-    font-size: 1.28rem;
-    line-height: 1.7;
+  .slide-diagram svg {
+    max-height: 10.5rem;
+  }
+
+  .excerpt-row {
+    margin-top: 0.9rem;
+    gap: 1.45rem;
+  }
+
+  .excerpt-row .story-list {
+    gap: 0.84rem;
   }
 
   .excerpt-label {
-    font-size: 1.08rem;
+    font-size: 0.9rem;
   }
 
-  .epics-summary-title {
-    font-size: 1.15rem;
+  .video-embed {
+    max-height: 30.9375rem;
+  }
+}
+
+/* ---------- Imprimir o guardar como PDF: una diapositiva por página ----------
+   Cada página mide 1440 x 810 px (16:9) y la letra vuelve a los 16 px de la
+   referencia, así que una diapositiva que cabe en pantalla cabe en su página.
+   Va al final de la hoja para imponerse al ajuste a la ventana. */
+@page {
+  size: 1440px 810px;
+  margin: 0;
+}
+
+@media print {
+  html {
+    font-size: 16px;
+    /* Los fondos y colores forman parte de las diapositivas: se imprimen
+       aunque el navegador tenga desactivados los gráficos de fondo */
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
-  .epics-pills li {
-    font-size: 1.08rem;
-    padding: 7px 14px;
+  html,
+  body {
+    height: auto;
+    overflow: visible;
+    background: none;
+  }
+
+  .ambient,
+  .rail,
+  .deck-controls {
+    display: none;
+  }
+
+  .deck-app,
+  .stage-layout,
+  .viewport {
+    display: block;
+    height: auto;
+    max-height: none;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .viewport {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .viewport::after {
+    display: none;
+  }
+
+  /* Todas las diapositivas a la vez, cada una en su página */
+  .slide {
+    position: relative;
+    inset: auto;
+    width: 1440px;
+    height: 810px;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    animation: none;
+    break-after: page;
+    break-inside: avoid;
+  }
+
+  .slide:last-child {
+    break-after: auto;
+  }
+
+  /* En papel no hay cursor que revele la definición de una sigla */
+  abbr[title] {
+    text-decoration: none;
+  }
+
+  /* Ni reproductor: queda el póster, con la dirección donde ver el video */
+  video::-webkit-media-controls {
+    display: none;
+  }
+
+  .print-only {
+    display: block;
+  }
+
+  .video-note {
+    margin: 0.75rem 0 0;
+    text-align: center;
+    font-size: 0.95rem;
+    color: var(--subtext1);
+  }
+
+  .video-note a {
+    color: var(--accent);
   }
 }
