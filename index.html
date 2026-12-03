@@ -1593,8 +1593,9 @@
                 </li>
                 <li>
                   <strong>El patrón se repite:</strong> cada riesgo de la
-                  diapositiva anterior desaparece cuando una de estas tres
-                  piezas está presente.
+                  diapositiva anterior se reduce cuando una de estas tres
+                  piezas está presente, aunque ninguna lo elimina por sí
+                  sola.
                 </li>
                 <li>
                   <strong>La propuesta concreta:</strong> archivos de
@@ -2277,8 +2278,8 @@
                   convertidas en reglas que el agente sigue, no en intuición.
                 </li>
                 <li>
-                  <strong>Trazabilidad de punta a punta:</strong> cada línea
-                  de código se rastrea hasta el requisito que la justifica
+                  <strong>Trazabilidad de punta a punta:</strong> el código
+                  se rastrea hasta el requisito que lo justifica
                   —el mismo principio del reparto por etapa que ya vimos.
                 </li>
                 <li>
@@ -2559,9 +2560,10 @@
                   consultable por etapa.
                 </li>
                 <li>
-                  <strong>Esto es lo que cierra el riesgo de memoria
+                  <strong>Esto es lo que reduce el riesgo de memoria
                   escasa:</strong> el agente no necesita que el equipo se lo
-                  vuelva a explicar.
+                  vuelva a explicar, siempre que el historial se mantenga al
+                  día.
                 </li>
                 <li>
                   <strong>El costo baja con el tiempo:</strong> cada sesión
@@ -3402,7 +3404,7 @@
                   <strong>Derivación 1:1 de pruebas:</strong> SpecWeaver toma cada escenario Given/When/Then del contrato (<code>spec.md</code>) y deriva directamente la suite de pruebas real en <code>registroSolicitudCredito.test.js</code>.
                 </li>
                 <li>
-                  <strong>Pruebas reales, no simuladas:</strong> <code>node --test</code> ejecutado contra el código real (<code>src/solicitud-credito/...</code>) verifica el 100% de criterios con 0 fallos.
+                  <strong>Pruebas reales, no simuladas:</strong> <code>node --test</code> ejecutado contra el código real (<code>src/solicitud-credito/...</code>) verifica el 100% de los criterios del contrato con 0 fallos.
                 </li>
               </ul>
 
