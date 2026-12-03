@@ -53,6 +53,12 @@ Se adapta a la ventana sin configuración extra:
 
 En escritorio el tamaño del texto lo fija la ventana: el zoom del navegador no lo agranda mientras el deck quepa (hasta unos 1080 × 675 px equivalentes); por debajo, el texto deja de encoger y vuelve el scroll.
 
+## Exportar a PDF
+
+Con el deck abierto, imprime la página (`Ctrl+P` o `Cmd+P`) y elige «Guardar como PDF»: salen todas las diapositivas, una por página en 16:9, sin la barra de módulos ni el pie. En papel, cada diapositiva se ajusta a una hoja apaisada.
+
+El video queda como imagen fija, con el enlace para verlo en la web. Probado en Chrome.
+
 ## Ejecutar localmente
 
 No requiere instalación ni build. Cualquier servidor estático sirve:

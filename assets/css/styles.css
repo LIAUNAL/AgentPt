@@ -792,7 +792,7 @@ body.focus-mode .deck-app {
 }
 
 /* ---------- Portátiles y tablets en horizontal ---------- */
-@media (max-width: 1040px) {
+@media screen and (max-width: 1040px) {
   .deck-app {
     height: 100dvh;
     max-height: 100dvh;
@@ -839,7 +839,7 @@ body.focus-mode .deck-app {
 }
 
 /* ---------- Pantalla alta o angosta: una sola columna ---------- */
-@media (max-aspect-ratio: 1 / 1) and (max-width: 1000px), (max-width: 560px) {
+@media screen and (max-aspect-ratio: 1 / 1) and (max-width: 1000px), screen and (max-width: 560px) {
   .slide,
   .slide.is-figure-wide {
     grid-template-columns: minmax(0, 1fr);
@@ -876,7 +876,7 @@ body.focus-mode .deck-app {
 }
 
 /* ---------- Sin espacio para el running title ---------- */
-@media (max-width: 760px) {
+@media screen and (max-width: 760px) {
   .running-title {
     display: none;
   }
@@ -887,7 +887,7 @@ body.focus-mode .deck-app {
 }
 
 /* ---------- Móvil ---------- */
-@media (max-width: 560px) {
+@media screen and (max-width: 560px) {
   .deck-app {
     --pad: 8px;
     gap: 6px;
@@ -970,13 +970,13 @@ body.focus-mode .deck-app {
 }
 
 /* ---------- Móvil en horizontal: muy poca altura ---------- */
-@media (max-height: 560px) and (orientation: landscape) {
+@media screen and (max-height: 560px) and (orientation: landscape) {
   .running-title {
     display: none;
   }
 }
 
-@media (max-height: 520px) and (orientation: landscape) {
+@media screen and (max-height: 520px) and (orientation: landscape) {
   .deck-app {
     --pad: 6px;
     gap: 6px;
@@ -1398,6 +1398,11 @@ cite.cite-multi > span {
   background: var(--gray0);
 }
 
+/* Texto que solo aparece al imprimir o guardar como PDF */
+.print-only {
+  display: none;
+}
+
 .video-embed iframe,
 .video-embed video {
   position: absolute;
@@ -1410,7 +1415,7 @@ cite.cite-multi > span {
   background: #000;
 }
 
-@media (max-width: 760px) {
+@media screen and (max-width: 760px) {
   .req-list,
   .gwt-list {
     grid-template-columns: minmax(0, 1fr);
@@ -1427,7 +1432,7 @@ cite.cite-multi > span {
   }
 }
 
-@media (max-height: 560px) and (orientation: landscape) {
+@media screen and (max-height: 560px) and (orientation: landscape) {
   .cmd-flow,
   .doc-excerpt {
     font-size: 0.92rem;
@@ -1447,7 +1452,7 @@ cite.cite-multi > span {
    por debajo de 1080 x 675 px el texto deja de encoger y vuelve el scroll.
 
    Al añadir o alargar una diapositiva, comprobar que cabe a 1440 x 900. */
-@media (min-width: 1041px) and (min-height: 561px) {
+@media screen and (min-width: 1041px) and (min-height: 561px), print {
   html {
     font-size: max(12px, min(calc(100vw / 90), calc(100dvh / 56.25)));
   }
@@ -1632,5 +1637,100 @@ cite.cite-multi > span {
 
   .video-embed {
     max-height: 30.9375rem;
+  }
+}
+
+/* ---------- Imprimir o guardar como PDF: una diapositiva por página ----------
+   Cada página mide 1440 x 810 px (16:9) y la letra vuelve a los 16 px de la
+   referencia, así que una diapositiva que cabe en pantalla cabe en su página.
+   Va al final de la hoja para imponerse al ajuste a la ventana. */
+@page {
+  size: 1440px 810px;
+  margin: 0;
+}
+
+@media print {
+  html {
+    font-size: 16px;
+    /* Los fondos y colores forman parte de las diapositivas: se imprimen
+       aunque el navegador tenga desactivados los gráficos de fondo */
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  html,
+  body {
+    height: auto;
+    overflow: visible;
+    background: none;
+  }
+
+  .ambient,
+  .rail,
+  .deck-controls {
+    display: none;
+  }
+
+  .deck-app,
+  .stage-layout,
+  .viewport {
+    display: block;
+    height: auto;
+    max-height: none;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .viewport {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .viewport::after {
+    display: none;
+  }
+
+  /* Todas las diapositivas a la vez, cada una en su página */
+  .slide {
+    position: relative;
+    inset: auto;
+    width: 1440px;
+    height: 810px;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    animation: none;
+    break-after: page;
+    break-inside: avoid;
+  }
+
+  .slide:last-child {
+    break-after: auto;
+  }
+
+  /* En papel no hay cursor que revele la definición de una sigla */
+  abbr[title] {
+    text-decoration: none;
+  }
+
+  /* Ni reproductor: queda el póster, con la dirección donde ver el video */
+  video::-webkit-media-controls {
+    display: none;
+  }
+
+  .print-only {
+    display: block;
+  }
+
+  .video-note {
+    margin: 0.75rem 0 0;
+    text-align: center;
+    font-size: 0.95rem;
+    color: var(--subtext1);
+  }
+
+  .video-note a {
+    color: var(--accent);
   }
 }
