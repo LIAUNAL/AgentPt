@@ -4,8 +4,6 @@ Deck de propuesta y entendimiento sobre la implementación de agentes de <abbr t
 
 **Presentación en vivo: https://liaunal.github.io/AgentPt/**
 
-Este repositorio es únicamente para `index.html`.
-
 ## Qué es
 
 Un <abbr title="HyperText Markup Language (lenguaje de marcado de hipertexto)">HTML</abbr> independiente (<abbr title="HyperText Markup Language (lenguaje de marcado de hipertexto)">HTML</abbr> + <abbr title="Cascading Style Sheets (hojas de estilo en cascada)">CSS</abbr> + <abbr title="JavaScript (lenguaje de programación del navegador)">JS</abbr>, sin build ni dependencias), construido de forma incremental, que desarrolla la propuesta de adopción de agentes en el <abbr title="Software Development Life Cycle (ciclo de vida del desarrollo de software)">SDLC</abbr>: motivación, evidencia con métricas citadas, riesgos y la respuesta metodológica, hasta el stack <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">SPEC-WEAVER</abbr>. 43 slides organizados en 6 módulos (portada + 42 diapositivas).
@@ -64,23 +62,50 @@ El video queda como imagen fija, con el enlace para verlo en la web. Probado en 
 No requiere instalación ni build. Cualquier servidor estático sirve:
 
 ```bash
-git clone https://github.com/GCPDSLAB/AgentPt.git
+git clone https://github.com/LIAUNAL/AgentPt.git
 cd AgentPt
 python3 -m http.server 8000
 ```
 
 Abre http://localhost:8000/.
 
+## Editar el deck
+
+Todo el contenido está en `index.html`: cada diapositiva es un `<article class="slide">`. Al cambiarlo:
+
+- **Numeración.** Al añadir, quitar o mover una diapositiva hay que renumerar los `data-index` (empiezan en 0), el número del rótulo de cada una (`slide-kicker`), el total del contador y los `data-first` de la barra de módulos.
+- **Tamaño.** Cada diapositiva debe caber sin scroll en una ventana de 1440 × 900. Si el texto no cabe, antes de recortarlo prueba `is-dense` (lista con letra algo menor) o `is-text-wide` (columna de texto más ancha). Las diapositivas sin figura llevan `is-wide`, y las que necesitan una figura grande, `is-figure-wide`.
+- **Citas.** Cada cita `(Autor, año)` necesita su entrada en las diapositivas de Fuentes, que van en orden alfabético, y cada fuente debe estar citada en alguna diapositiva. Una fuente de dos autores se cita con los dos apellidos, `(Pérez & García, 2024)`; una de tres o más, con el primero y «et al.».
+- **Imágenes.** Cada `<img>` lleva `alt` (vacío, `alt=""`, solo si es decorativa) y el `width` y `height` reales del archivo.
+- **Caché.** Si cambias `styles.css` o `app.js`, cambia también el `?v=` con el que `index.html` los enlaza; si no, quien ya abrió el deck sigue viendo la versión anterior.
+
+### Comprobar los cambios
+
+```bash
+python3 scripts/check_deck.py
+```
+
+Revisa todo lo anterior y, además, que no queden etiquetas sin cerrar, que los archivos enlazados existan y que cada diapositiva quepa en 1440 × 900, 1280 × 720 y 1920 × 1080. Solo necesita Python 3. Para medir las diapositivas usa Chrome, Chromium o Edge, y para la sintaxis de `app.js`, Node.js: si falta alguno, omite esa comprobación y lo avisa.
+
+Con `--base origin/main` comprueba también que el `?v=` cambió si lo hicieron el <abbr title="Cascading Style Sheets (hojas de estilo en cascada)">CSS</abbr> o el <abbr title="JavaScript (lenguaje de programación del navegador)">JS</abbr>.
+
 ## Estructura
 
 ```
 index.html             # Deck de la propuesta (43 slides, 6 módulos)
-assets/css/styles.css  # Estilos y tema visual compartido
-assets/js/app.js       # Navegacion, teclado y contador
+assets/css/styles.css  # Estilos y tema visual
+assets/js/app.js       # Navegación, teclado, gestos táctiles y contador
+assets/fonts/          # Tipografías, servidas desde el propio sitio
 assets/images/         # Logos, iconos y capturas usadas en las diapositivas
-.github/workflows/     # Despliegue automatico a GitHub Pages
+assets/videos/         # Video del caso Sistema de Créditos y Becas
+scripts/check_deck.py  # Comprobación automática del deck
+demos/                 # Guías de ejercicios prácticos con agentes
+odd/                   # Notas de planificación de cambios del deck
+.github/workflows/     # Despliegue a GitHub Pages y comprobaciones
 ```
 
 ## Despliegue
 
 Cada push a `main` dispara el workflow [`pages.yml`](.github/workflows/pages.yml), que publica el sitio estático de este repositorio en GitHub Pages.
+
+En paralelo, [`checks.yml`](.github/workflows/checks.yml) ejecuta la comprobación del deck con cada cambio en `main` y en cada pull request. Va aparte del despliegue: si falla, el commit queda marcado en rojo, pero el sitio se publica igual.
