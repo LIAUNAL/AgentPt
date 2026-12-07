@@ -8,3 +8,4 @@ node_modules/
 .atl/
 .claude/
 .well-known/
+__pycache__/
