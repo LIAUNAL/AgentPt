@@ -813,7 +813,11 @@ body.focus-mode .deck-app {
   }
 
   .slide.is-entering,
-  .slide.is-leaving {
+  .slide.is-leaving,
+  .slide.is-entering.from-next,
+  .slide.is-entering.from-prev,
+  .slide.is-leaving.to-next,
+  .slide.is-leaving.to-prev {
     animation: none;
   }
 
@@ -1040,7 +1044,11 @@ body.focus-mode .deck-app {
 
 @media (prefers-reduced-motion: reduce) {
   .slide.is-entering,
-  .slide.is-leaving {
+  .slide.is-leaving,
+  .slide.is-entering.from-next,
+  .slide.is-entering.from-prev,
+  .slide.is-leaving.to-next,
+  .slide.is-leaving.to-prev {
     animation: none;
     transition: none;
   }
@@ -1692,7 +1700,11 @@ cite.cite-multi > span {
   }
 
   /* Todas las diapositivas a la vez, cada una en su página */
-  .slide {
+  .slide,
+  .slide.is-entering.from-next,
+  .slide.is-entering.from-prev,
+  .slide.is-leaving.to-next,
+  .slide.is-leaving.to-prev {
     position: relative;
     inset: auto;
     width: 1440px;
