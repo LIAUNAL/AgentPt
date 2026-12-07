@@ -255,22 +255,32 @@ def image_size(path):
         if head[:2] == b"\xff\xd8":
             handle.seek(2)
             while True:
-                marker = handle.read(2)
-                if len(marker) < 2 or marker[0] != 0xFF:
+                byte = handle.read(1)
+                while byte and byte != b"\xff":
+                    byte = handle.read(1)
+                if not byte:
                     return None
-                if marker[1] in (0xD8, 0x01) or 0xD0 <= marker[1] <= 0xD7:
+                # JPEG permite bytes 0xFF de relleno antes del código de marcador
+                while byte == b"\xff":
+                    byte = handle.read(1)
+                    if not byte:
+                        return None
+                code = byte[0]
+                if code in (0xD8, 0x01) or 0xD0 <= code <= 0xD7:
                     continue
+                if code in (0xD9, 0xDA):
+                    return None
                 size = handle.read(2)
                 if len(size) < 2:
                     return None
                 length = struct.unpack(">H", size)[0]
-                is_frame = 0xC0 <= marker[1] <= 0xCF and marker[1] not in (
-                    0xC4,
-                    0xC8,
-                    0xCC,
-                )
+                if length < 2:
+                    return None
+                is_frame = 0xC0 <= code <= 0xCF and code not in (0xC4, 0xC8, 0xCC)
                 if is_frame:
                     data = handle.read(5)
+                    if len(data) < 5:
+                        return None
                     height, width = struct.unpack(">HH", data[1:5])
                     return width, height
                 handle.seek(length - 2, os.SEEK_CUR)
@@ -603,7 +613,8 @@ def check_assets(root_dir, root, css, base_ref):
                     f"{declared[1]} y el archivo mide {size[0]} x {size[1]}: {expected}"
                 )
 
-    for url in re.findall(r"url\(\s*[\"']?([^\"')]+)[\"']?\s*\)", css):
+    css_no_comments = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    for url in re.findall(r"url\(\s*[\"']?([^\"')]+)[\"']?\s*\)", css_no_comments):
         if is_local(url):
             check_file(
                 os.path.normpath(os.path.join("assets/css", url)).replace(os.sep, "/"),
