@@ -1200,7 +1200,7 @@
                 <li>
                   <strong>55% menos tiempo:</strong> en un experimento
                   con una sola tarea, el grupo con GitHub Copilot tardó 1h11
-                  frente a 2h41 (35 por grupo) <cite>(Peng et al., 2023)</cite>.
+                  frente a 2h41 (35 completaron por grupo) <cite>(Peng et al., 2023)</cite>.
                 </li>
                 <li>
                   <strong>~21% menos tiempo en una tarea compleja de empresa:</strong> ensayo
@@ -1654,7 +1654,7 @@
 
                 <line x1="48" y1="282" x2="472" y2="282" stroke="#B8C2D0" stroke-width="1" />
                 <text x="260" y="306" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">El agente decide como el equipo, no en el vacío</text>
-                <text x="260" y="328" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" font-style="italic">cada pieza cierra uno de los riesgos anteriores</text>
+                <text x="260" y="328" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" font-style="italic">cada pieza reduce uno de los riesgos anteriores</text>
               </svg>
             </figure>
           </article>
@@ -2392,7 +2392,7 @@
                 <rect x="14" y="270" width="492" height="52" rx="10" fill="none" stroke="#B8C2D0" stroke-width="1" stroke-dasharray="4 4" />
                 <text x="260" y="290" text-anchor="middle" fill="#1B2029" font-size="10" font-weight="700">trazabilidad</text>
                 <line x1="60" y1="300" x2="460" y2="300" stroke="#B8C2D0" stroke-width="1.5" marker-start="url(#sw1-arrow)" marker-end="url(#sw1-arrow)" />
-                <text x="260" y="316" text-anchor="middle" fill="#5B6472" font-size="9">cada línea de código, el requisito que la justifica</text>
+                <text x="260" y="316" text-anchor="middle" fill="#5B6472" font-size="9">del requisito al contrato, las pruebas y el código</text>
 
                 <text x="260" y="344" text-anchor="middle" fill="#454F61" font-size="9.5" font-style="italic">brief · PRD · épicas: la base de conocimiento que hereda el agente</text>
               </svg>
@@ -2419,9 +2419,9 @@
                   entradas exactas que la componen, no un resumen genérico.
                 </li>
                 <li>
-                  <strong>Del <abbr title="Product Requirements Document (documento de requisitos de producto)">PRD</abbr> al código, con números:</strong> 30
-                  requisitos funcionales se descomponen en 4 épicas, 26
-                  historias, 26 specs y 382 tareas.
+                  <strong>Del <abbr title="Product Requirements Document (documento de requisitos de producto)">PRD</abbr> al código, con números:</strong> en
+                  un proyecto real de referencia, 30 requisitos funcionales se
+                  descomponen en 4 épicas, 26 historias, 26 specs y 382 tareas.
                 </li>
                 <li>
                   <strong>Los cambios de alcance también quedan
@@ -2876,7 +2876,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama de flujo vertical de cinco etapas de la idea al código: 1. Idea y necesidad de negocio (Brief inicial), 2. Requisitos estructurados con BMAD (prd.md), 3. Épicas e Historias (11 historias con criterios GWT), 4. Definición de specs con OpenSpec (spec.md y tareas atómicas), y 5. Código y pruebas automatizadas (tests en verde con node --test)"
+                aria-label="Diagrama de flujo vertical de cinco etapas de la idea al código: 1. Idea y necesidad de negocio (Brief inicial), 2. Requisitos estructurados con BMAD (prd.md), 3. Épicas e Historias (11 historias con criterios GWT), 4. Definición de specs con SpecWeaver (spec.md y tareas atómicas), y 5. Código y pruebas automatizadas (tests en verde con node --test)"
               >
                 <defs>
                   <marker id="ah-tut-down" markerWidth="8" markerHeight="8" refX="4" refY="2.5" orient="auto">
@@ -2932,7 +2932,7 @@
                 <rect x="30" y="230" width="32" height="32" rx="8" fill="#A83D89" />
                 <text x="46" y="251" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="800">04</text>
                 <text x="74" y="243" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">Definición de specs</text>
-                <text x="74" y="258" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">Especificaciones ejecutables y tareas atómicas con OpenSpec</text>
+                <text x="74" y="258" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">Especificaciones ejecutables y tareas atómicas con SpecWeaver</text>
                 <rect x="376" y="232" width="112" height="26" rx="6" fill="#FFFFFF" stroke="#A83D89" stroke-width="1" />
                 <text x="432" y="249" text-anchor="middle" fill="#A83D89" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">spec.md · tasks</text>
 
@@ -2972,14 +2972,14 @@
                 <li>
                   Qué hace <code>init</code>: prepara el entorno completo —instala la capa de planeación
                   (BMAD + SpecWeaver), configura la memoria del proyecto con Engram, construye un grafo del
-                  código con graphify, y deja listos los comandos &ldquo;/&rdquo; dentro del editor.
+                  código con Graphify, y deja listos los comandos &ldquo;/&rdquo; dentro del editor.
                 </li>
                 <li>
                   Flags útiles: <code>--dry-run</code> muestra el plan sin tocar nada; <code>--yes</code>
                   evita repetir la confirmación del instalador remoto.
                 </li>
                 <li>
-                  Esta captura corre contra el binario del repo en desarrollo, no la versión publicada en
+                  Este tutorial corre contra el binario del repo en desarrollo, no la versión publicada en
                   npm (que va varias versiones por detrás).
                 </li>
               </ul>
@@ -2990,7 +2990,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama: el comando init en el centro arriba, con cuatro flechas que se abren hacia cuatro cajas: Planeación (BMAD más SpecWeaver), Memoria (Engram), Grafo de código (graphify), y Comandos slash en el editor"
+                aria-label="Diagrama: el comando init en el centro arriba, con cuatro flechas que se abren hacia cuatro cajas: Planeación (BMAD más SpecWeaver), Memoria (Engram), Grafo de código (Graphify), y Comandos slash en el editor"
               >
                 <defs>
                   <marker id="ah-init" markerWidth="8" markerHeight="8" refX="5" refY="2.6" orient="auto"><path d="M0 0 L5.5 2.6 L0 5.2 z" fill="#4E93B0" /></marker>
@@ -3016,7 +3016,7 @@
 
                 <rect x="276" y="140" width="120" height="72" rx="10" fill="#F2F6E9" stroke="#66862E" stroke-width="1.4" />
                 <text x="336" y="170" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700">Grafo de código</text>
-                <text x="336" y="186" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">graphify</text>
+                <text x="336" y="186" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">Graphify</text>
 
                 <rect x="409" y="140" width="120" height="72" rx="10" fill="#FBF6EC" stroke="#A8781A" stroke-width="1.4" />
                 <text x="469" y="170" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700">Comandos “/”</text>
@@ -3531,7 +3531,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Diagrama de dos caminos. Arriba, el equipo llega desde Windows, macOS o Linux y el flujo se bifurca. A la izquierda, devcontainer: imagen fija que corre en tu máquina, mismo entorno para todos, usa tu memoria y tu disco, y necesita Docker local. A la derecha, Sprite de fly.io: computadora remota, aislada por hardware, que persiste y revierte sola y solo necesita el CLI. Una franja inferior aclara que no son excluyentes, que el devcontainer estandariza y el Sprite saca al agente del portátil, y que en Windows los dos funcionan igual sin WSL"
+                aria-label="Diagrama de dos caminos. Arriba, el equipo llega desde Windows, macOS o Linux y el flujo se bifurca. A la izquierda, devcontainer: imagen fija que corre en tu máquina, mismo entorno para todos, usa tu memoria y tu disco, y necesita Docker local. A la derecha, Sprite de fly.io: computadora remota, aislada por hardware, que persiste y revierte sola y solo necesita el CLI. Una franja inferior aclara que no son excluyentes, que el devcontainer estandariza y el Sprite saca al agente del portátil, y que en Windows el Sprite funciona sin WSL ni máquina virtual local"
               >
                 <defs>
                   <marker id="ar-s27" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -3572,7 +3572,7 @@
 
                 <rect x="24" y="262" width="472" height="50" rx="10" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.2" />
                 <text x="260" y="284" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="700">No son excluyentes: uno estandariza, el otro saca al agente de tu port&aacute;til</text>
-                <text x="260" y="300" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">y en Windows los dos funcionan igual, sin <tspan font-weight="700">WSL</tspan> ni m&aacute;quina virtual</text>
+                <text x="260" y="300" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">y en Windows, Sprite funciona sin <tspan font-weight="700">WSL</tspan> ni m&aacute;quina virtual local</text>
 
                 <text x="260" y="336" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5" font-style="italic">lo &uacute;nico local es un navegador o un comando</text>
               </svg>
@@ -3626,7 +3626,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Anatomía de un Sprite. A la izquierda, una microVM Firecracker que contiene cuatro piezas: kernel propio, procesador y memoria propios, espacio de red propio y sistema de archivos ext4. A la derecha, tres capacidades: dirección HTTPS propia con TLS que se despierta con una petición, checkpoint en un segundo copy-on-write y en vivo, y disco de 100 gigabytes que sobrevive al sueño y se cobra por uso. Abajo, los tres estados: running que se factura, y warm y cold que no se facturan, con la nota de que pasa a reposo a los segundos de inactividad"
+                aria-label="Anatomía de un Sprite. A la izquierda, una microVM Firecracker que contiene cuatro piezas: kernel propio, procesador y memoria propios, espacio de red propio y sistema de archivos ext4. A la derecha, tres capacidades: dirección HTTPS propia con TLS que se despierta con una petición, checkpoint en un segundo copy-on-write y en vivo, y disco de 100 gigabytes que sobrevive al sueño y se cobra por uso. Abajo, los tres estados: running que factura cómputo, y warm y cold que no facturan cómputo (solo disco), con la nota de que pasa a reposo a los segundos de inactividad"
               >
                 <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">ANATOM&Iacute;A DE UN SPRITE</text>
                 <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">una computadora Linux, no un contenedor</text>
@@ -3666,7 +3666,7 @@
                 <text x="420" y="214" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8">sobrevive al sue&ntilde;o</text>
 
                 <rect x="20" y="246" width="480" height="66" rx="10" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.2" />
-                <text x="260" y="266" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5" font-weight="700" letter-spacing="2">LOS TRES ESTADOS</text>
+                <text x="260" y="266" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5" font-weight="700" letter-spacing="2">LOS TRES ESTADOS (C&Oacute;MPUTO)</text>
                 <rect x="44" y="276" width="132" height="24" rx="12" fill="#B86F24" opacity="0.14" />
                 <text x="110" y="292" text-anchor="middle" fill="#9A5B12" font-family="Space Grotesk,sans-serif" font-size="8.5" font-weight="700">running &mdash; factura</text>
                 <rect x="194" y="276" width="132" height="24" rx="12" fill="#4E8F82" opacity="0.14" />
@@ -3793,7 +3793,7 @@
                 <li>
                   <strong>La referencia de Fly:</strong> una sesi&oacute;n de 4
                   horas con un agente de c&oacute;digo &mdash;picos de 8
-                  n&uacute;cleos y 8 GB, promedio de 30%&mdash; cuesta
+                  n&uacute;cleos y 8 GB, promedio de 30% de 2 n&uacute;cleos y 1,5 GB&mdash; cuesta
                   <strong>US$0,23</strong> <cite>(Fly.io, s. f.-e)</cite>.
                 </li>
                 <li>
