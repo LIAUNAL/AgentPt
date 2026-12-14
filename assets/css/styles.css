@@ -660,9 +660,10 @@ p {
   line-height: 1.65;
 }
 
+/* Siglas sin subrayado (se confundía con una alerta de ortografía); la
+   definición sigue al pasar el cursor, que cambia a interrogación */
 abbr[title] {
-  text-decoration: underline dotted;
-  text-underline-offset: 2px;
+  text-decoration: none;
   cursor: help;
 }
 
@@ -1779,11 +1780,6 @@ cite.cite-multi > span {
 
   .slide:last-child {
     break-after: auto;
-  }
-
-  /* En papel no hay cursor que revele la definición de una sigla */
-  abbr[title] {
-    text-decoration: none;
   }
 
   /* Ni reproductor: queda el póster, con la dirección donde ver el video */
