@@ -492,7 +492,8 @@ body {
 
 .slide.is-cover {
   grid-template-columns: 1fr;
-  place-items: center;
+  justify-items: center;
+  align-items: start;
   text-align: center;
 }
 
@@ -504,6 +505,8 @@ body {
   gap: clamp(10px, 1.8vh, 22px);
   max-width: min(56.25rem, 92%);
   min-height: 0;
+  /* Centra en vertical sin recortar: si no cabe, sobra hacia abajo y se desplaza */
+  margin-block: auto;
 }
 
 .cover-project {
@@ -521,6 +524,21 @@ body {
   width: auto;
   max-width: 100%;
   object-fit: contain;
+}
+
+.cover-link {
+  margin-top: calc(-0.5 * clamp(10px, 1.8vh, 22px));
+  font-size: clamp(0.85rem, 1.7vh, 1.05rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+  text-decoration: none;
+  text-underline-offset: 0.2em;
+}
+
+.cover-link:hover,
+.cover-link:focus-visible {
+  text-decoration: underline;
 }
 
 .cover-meta {
@@ -849,6 +867,7 @@ body.focus-mode .deck-app {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto auto;
     align-items: start;
+    align-content: start;
     overflow-y: auto;
     overflow-x: hidden;
     -webkit-overflow-scrolling: touch;
@@ -857,8 +876,7 @@ body.focus-mode .deck-app {
 
   .slide.is-cover {
     grid-template-rows: 1fr;
-    align-items: center;
-    overflow-y: hidden;
+    align-content: stretch;
   }
 
   /* En columna manda el scroll del slide completo, no el de la tarjeta */
@@ -875,7 +893,7 @@ body.focus-mode .deck-app {
   .slide-figure svg {
     height: auto;
     max-height: none;
-    aspect-ratio: 520 / 360;
+    aspect-ratio: auto;
   }
 }
 
@@ -971,6 +989,30 @@ body.focus-mode .deck-app {
   .cover-team-list {
     grid-template-columns: 1fr;
   }
+
+  /* Diagramas a escala legible: la tarjeta se desliza de lado (el gesto no
+     cambia de diapositiva, ver scrollsSideways en app.js) */
+  .slide-figure {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .slide-figure svg {
+    min-width: 30rem;
+  }
+
+  .slide .cmd-flow {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    justify-content: flex-start;
+    padding: 10px;
+  }
+
+  .slide .cmd-flow svg {
+    min-width: 46rem;
+    max-height: none;
+  }
 }
 
 /* ---------- Móvil en horizontal: muy poca altura ---------- */
@@ -1039,6 +1081,19 @@ body.focus-mode .deck-app {
 
   .cover-logo {
     height: clamp(70px, 26vh, 130px);
+  }
+
+  .slide.is-cover {
+    overflow-y: auto;
+  }
+
+  /* Poca altura: el diagrama del CLI toma su alto natural y el texto se desplaza */
+  .slide .cmd-flow {
+    flex: none;
+  }
+
+  .slide .cmd-flow svg {
+    max-height: none;
   }
 }
 
@@ -1513,6 +1568,11 @@ cite.cite-multi > span {
     height: 16.875rem;
   }
 
+  .cover-link {
+    margin-top: -0.5rem;
+    font-size: 1rem;
+  }
+
   .cover-meta {
     gap: 0.3375rem;
     font-size: 1.06875rem;
@@ -1520,7 +1580,7 @@ cite.cite-multi > span {
 
   .cover-team {
     gap: 0.45rem;
-    font-size: 0.84375rem;
+    font-size: 0.95rem;
   }
 
   .cover-team-list {

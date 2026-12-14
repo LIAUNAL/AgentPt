@@ -46,8 +46,9 @@ Se adapta a la ventana sin configuración extra:
 - **Ventana angosta o tablet horizontal (hasta 1040 px de ancho):** mismo layout con tipografía reducida y scroll dentro del panel de texto si hace falta.
 - **Tablet vertical y móvil:** una sola columna (texto arriba, diagrama abajo) con scroll dentro del slide.
 - **Menos de 760 px de ancho:** se oculta el título del pie.
-- **Móvil (≤560 px):** tipografía, logos y botones más pequeños.
+- **Móvil (≤560 px):** tipografía, logos y botones más pequeños; los diagramas conservan una escala legible y se deslizan de lado dentro de su tarjeta (ese gesto no cambia de diapositiva).
 - **Móvil horizontal (alto ≤520 px):** modo compacto para no perder el cuerpo del slide.
+- **Portada:** si no cabe en la pantalla se desplaza hacia abajo; nunca recorta el título.
 
 En escritorio el tamaño del texto lo fija la ventana: el zoom del navegador no lo agranda mientras el deck quepa (hasta unos 1080 × 675 px equivalentes); por debajo, el texto deja de encoger y vuelve el scroll.
 
