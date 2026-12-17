@@ -78,19 +78,19 @@
           <div class="rail-dots" id="dots-1"></div>
         </div>
         <div class="rail-module" data-module="2">
-          <button class="rail-title" data-first="13">3. Los agentes de código</button>
+          <button class="rail-title" data-first="19">3. Los agentes de código</button>
           <div class="rail-dots" id="dots-2"></div>
         </div>
         <div class="rail-module" data-module="3">
-          <button class="rail-title" data-first="15">4. Evidencia: qué dicen los datos</button>
+          <button class="rail-title" data-first="21">4. Evidencia: qué dicen los datos</button>
           <div class="rail-dots" id="dots-3"></div>
         </div>
         <div class="rail-module" data-module="4">
-          <button class="rail-title" data-first="19">5. La respuesta: ingeniería aplicada</button>
+          <button class="rail-title" data-first="25">5. La respuesta: ingeniería aplicada</button>
           <div class="rail-dots" id="dots-4"></div>
         </div>
         <div class="rail-module" data-module="5">
-          <button class="rail-title" data-first="32">6. <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></button>
+          <button class="rail-title" data-first="38">6. <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></button>
           <div class="rail-dots" id="dots-5"></div>
         </div>
       </nav>
@@ -1242,21 +1242,435 @@
             class="slide"
             data-index="12"
             data-module="1"
-            data-tone="yellow"
+            data-tone="purple"
           >
             <div class="slide-content">
               <p class="slide-kicker">13 &middot; Perfiles en evoluci&oacute;n</p>
+              <h2>Los roles no desaparecieron: se estrechó la puerta de entrada</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Los títulos siguen:</strong> el
+                  <abbr title="Bureau of Labor Statistics (Oficina de Estadísticas Laborales de EE. UU.)">BLS</abbr> proyecta +10 % para desarrolladores y +6 % para
+                  <abbr title="Quality Assurance (aseguramiento de la calidad)">QA</abbr> entre 2025 y 2035, frente a +3 % del total de ocupaciones
+                  (pronóstico) <cite>(Bureau of Labor Statistics, 2026c)</cite>.
+                </li>
+                <li>
+                  <strong>La demanda volvió, pero senior:</strong> las ofertas de
+                  software en EE. UU. subieron casi 15 % desde febrero de 2025, y
+                  el 71 % del aumento fue en cargos senior (ofertas publicadas)
+                  <cite>(Gallacher, 2026)</cite>.
+                </li>
+                <li>
+                  <strong>Los jóvenes, no:</strong> en las ocupaciones más
+                  expuestas a la <abbr title="Inteligencia Artificial">IA</abbr>, el empleo de 22 a 25 años está 19 %
+                  por debajo de su trayectoria; el de los experimentados, no
+                  (nóminas) <cite>(Brynjolfsson et al., 2026)</cite>.
+                </li>
+                <li>
+                  <strong>Por menos contratación:</strong> la caída ocurre
+                  «through reduced hiring of young workers rather than increased
+                  separations» <cite>(Brynjolfsson et al., 2026)</cite>.
+                </li>
+                <li>
+                  <strong>Transformar antes que reemplazar:</strong> para la
+                  <abbr title="Organización Internacional del Trabajo">OIT</abbr>, el impacto más probable de la <abbr title="Inteligencia Artificial">IA</abbr> generativa es
+                  transformar los empleos <cite>(Gmyrek et al., 2025)</cite>.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Balanza inclinada: en el platillo que sube, títulos y cargos senior, con desarrolladores más 10 por ciento, QA más 6 por ciento y 71 por ciento del aumento de ofertas en cargos senior; en el platillo que baja, la contratación de entrada, con el empleo de 22 a 25 años 19 por ciento bajo su trayectoria"
+              >
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">EL VEREDICTO, EN UNA BALANZA</text>
+
+                <path d="M260 290 L260 120" stroke="#5B6472" stroke-width="3" stroke-linecap="round" />
+                <path d="M230 300 H290 L276 290 H244 Z" fill="#B8C2D0" />
+                <circle cx="260" cy="118" r="6" fill="#5B6472" />
+                <path d="M110 92 L410 146" stroke="#5B6472" stroke-width="3" stroke-linecap="round" />
+
+                <path d="M110 92 L60 150 M110 92 L160 150" stroke="#7189B8" stroke-width="1.2" />
+                <rect x="30" y="150" width="160" height="104" rx="10" fill="#EDF1F7" stroke="#7189B8" stroke-width="1.5" />
+                <text x="110" y="172" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Títulos y seniors</text>
+                <text x="110" y="196" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">Desarrolladores +10 %</text>
+                <text x="110" y="214" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">QA +6 %</text>
+                <text x="110" y="232" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">71 % del aumento: senior</text>
+                <text x="110" y="76" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">▲ se sostienen</text>
+
+                <path d="M410 146 L360 204 M410 146 L460 204" stroke="#C55A7B" stroke-width="1.2" />
+                <rect x="330" y="204" width="160" height="86" rx="10" fill="#F4F7FA" stroke="#C55A7B" stroke-width="1.5" />
+                <text x="410" y="226" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Contratación de entrada</text>
+                <text x="410" y="250" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">22–25 años: −19 %</text>
+                <text x="410" y="268" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">frente a su trayectoria</text>
+                <text x="410" y="130" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">▼ se estrecha</text>
+
+                <text x="260" y="330" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">No se pierden roles: se pierde el primer peldaño</text>
+                <text x="260" y="348" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">Datos de EE. UU.; patrones descriptivos, no causales</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="13"
+            data-module="1"
+            data-tone="red"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">14 &middot; Perfiles en evoluci&oacute;n</p>
+              <h2>La puerta de entrada: el junior es el más expuesto</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Dos caminos para los mismos jóvenes:</strong> entre
+                  noviembre de 2022 y junio de 2026, el empleo de 22 a 25 años
+                  cayó cerca de 11 % en las ocupaciones más expuestas y creció
+                  cerca de 10 % en las menos expuestas <cite>(Brynjolfsson et al., 2026)</cite>.
+                </li>
+                <li>
+                  <strong>Más agentes, menos vacantes:</strong> las empresas que
+                  más usan agentes publican menos ofertas, sobre todo en cargos no
+                  senior (preprint, sin revisión por pares) <cite>(Borri et al., 2026)</cite>.
+                </li>
+                <li>
+                  <strong>Menos contratación:</strong> EE. UU. contrató unos
+                  113.000 ingenieros de software entre mayo de 2025 y abril de
+                  2026, menos de la mitad que en 2022 <cite>(Rachitsky, 2026)</cite>.
+                </li>
+                <li>
+                  <strong>Con cautela:</strong> los autores presentan sus
+                  resultados como indicadores descriptivos, «rather than causal
+                  estimates» <cite>(Brynjolfsson et al., 2026)</cite>.
+                </li>
+                <li>
+                  <strong>Lectura para la universidad:</strong> si el primer
+                  empleo ya no enseña el oficio, el aula tiene que enseñar a
+                  especificar y verificar lo que el agente produce.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Gráfico de dos líneas con el empleo de personas de 22 a 25 años, con noviembre de 2022 igual a 100: en las ocupaciones menos expuestas a la IA sube hasta cerca de 110 en junio de 2026; en las más expuestas baja hasta cerca de 89. Solo los extremos son datos; el trazo intermedio es esquemático"
+              >
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">EMPLEO DE 22 A 25 AÑOS EN EE. UU.</text>
+                <text x="260" y="36" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">índice: noviembre de 2022 = 100</text>
+
+                <line x1="70" y1="60" x2="70" y2="270" stroke="#B8C2D0" stroke-width="1" />
+                <line x1="70" y1="270" x2="470" y2="270" stroke="#B8C2D0" stroke-width="1" />
+                <text x="62" y="94" text-anchor="end" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">110</text>
+                <text x="62" y="169" text-anchor="end" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">100</text>
+                <text x="62" y="244" text-anchor="end" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">90</text>
+                <line x1="70" y1="165" x2="470" y2="165" stroke="#B8C2D0" stroke-width="1" stroke-dasharray="3 4" />
+                <text x="70" y="290" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">nov 2022</text>
+                <text x="460" y="290" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">jun 2026</text>
+
+                <path d="M70 165 C180 160 300 120 460 90 L460 248 C300 220 180 175 70 165 Z" fill="#F7E9CC" opacity="0.55" />
+                <path d="M70 165 C180 160 300 120 460 90" stroke="#66862E" stroke-width="3" fill="none" />
+                <path d="M70 165 C180 175 300 220 460 248" stroke="#C55A7B" stroke-width="3" fill="none" />
+                <circle cx="460" cy="90" r="5" fill="#66862E" />
+                <circle cx="460" cy="248" r="5" fill="#C55A7B" />
+                <text x="452" y="76" text-anchor="end" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">Menos expuestas ≈ +10 %</text>
+                <text x="452" y="206" text-anchor="end" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">Más expuestas ≈ −11 %</text>
+                <text x="340" y="150" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="10">la brecha</text>
+
+                <text x="260" y="322" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Menos contratación de jóvenes, no más despidos</text>
+                <text x="260" y="342" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">Solo los extremos son datos; el trazo intermedio es esquemático</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="14"
+            data-module="1"
+            data-tone="green"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">15 &middot; Perfiles en evoluci&oacute;n</p>
+              <h2>Roles que nacen, roles que se encogen</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Nace el forward-deployed engineer:</strong> el
+                  ingeniero que trabaja junto al cliente. Sus vacantes se
+                  multiplicaron por 4,6 en un año, hasta unas 1.500, en parte por
+                  reetiquetar cargos de ventas <cite>(Rachitsky, 2026)</cite>.
+                </li>
+                <li>
+                  <strong>Crece la seguridad:</strong> está entre las
+                  especialidades que más crecen, solo detrás del
+                  <abbr title="Forward-Deployed Engineer (ingeniero desplegado con el cliente)">FDE</abbr> <cite>(Rachitsky, 2026)</cite>. Los cargos con
+                  <abbr title="Inteligencia Artificial">IA</abbr> en el título explican el 37 % del aumento de ofertas
+                  <cite>(Gallacher, 2026)</cite>.
+                </li>
+                <li>
+                  <strong>Un título que nació y se disolvió:</strong> el
+                  prompt engineer tocó su máximo en abril de 2023 y hoy es «a good
+                  thing to have, but it's not an entire title»
+                  <cite>(Fore, 2025)</cite>.
+                </li>
+                <li>
+                  <strong>Se encoge lo más codificado:</strong> la demanda de
+                  front-end y móvil casi se redujo a la mitad en un año; las
+                  vacantes de diseño de producto, 28 % interanual, y las
+                  contrataciones de investigación UX en EE. UU., 66 % frente a
+                  2022 <cite>(Rachitsky, 2026)</cite>.
+                </li>
+                <li>
+                  <strong><abbr title="Quality Assurance (aseguramiento de la calidad)">QA</abbr>, sin dato firme de caída:</strong> no hay un
+                  porcentaje primario, y el <abbr title="Bureau of Labor Statistics (Oficina de Estadísticas Laborales de EE. UU.)">BLS</abbr> aún proyecta +6 %
+                  <cite>(Bureau of Labor Statistics, 2026c)</cite>.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Barras de variación de la demanda por perfil: vacantes de forward-deployed engineer multiplicadas por 4,6 en un año; seguridad en crecimiento rápido; demanda de front-end y móvil cerca de menos 50 por ciento en un año; vacantes globales de diseño de producto menos 28 por ciento interanual; contrataciones de investigación UX en EE. UU. menos 66 por ciento frente a 2022. La causa de estos cambios no está establecida"
+              >
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">VARIACIÓN DE LA DEMANDA POR PERFIL</text>
+                <line x1="260" y1="40" x2="260" y2="290" stroke="#5B6472" stroke-width="1.2" />
+                <text x="260" y="306" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">0</text>
+
+                <text x="252" y="66" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Forward-deployed</text>
+                <rect x="262" y="52" width="200" height="22" rx="4" fill="#66862E" />
+                <text x="470" y="68" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700">×4,6</text>
+                <text x="268" y="88" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">vacantes, un año</text>
+
+                <text x="252" y="120" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Seguridad</text>
+                <rect x="262" y="106" width="120" height="22" rx="4" fill="#66862E" opacity="0.7" />
+                <path d="M382 106 L400 117 L382 128 Z" fill="#66862E" opacity="0.7" />
+                <text x="408" y="122" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700">↑ rápido</text>
+
+                <text x="268" y="172" text-anchor="start" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Front-end y móvil</text>
+                <rect x="160" y="158" width="98" height="22" rx="4" fill="#C55A7B" />
+                <text x="152" y="174" text-anchor="end" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700">≈ −50 %</text>
+
+                <text x="268" y="224" text-anchor="start" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Diseño (vacantes globales)</text>
+                <rect x="204" y="210" width="54" height="22" rx="4" fill="#C55A7B" opacity="0.85" />
+                <text x="196" y="226" text-anchor="end" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700">−28 %</text>
+
+                <text x="268" y="276" text-anchor="start" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Investigación UX (EE. UU.)</text>
+                <rect x="128" y="262" width="130" height="22" rx="4" fill="#C55A7B" opacity="0.7" />
+                <text x="120" y="278" text-anchor="end" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700">−66 %</text>
+
+                <text x="260" y="330" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Crecen el FDE y la seguridad; caen front-end, diseño y UX</text>
+                <text x="260" y="348" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">Ventanas distintas; los datos no prueban que la causa sea la IA</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="15"
+            data-module="1"
+            data-tone="orange"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">16 &middot; Perfiles en evoluci&oacute;n</p>
+              <h2>Fusiones: el PM prototipa y el ingeniero se vuelve full stack</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Más producto por diseñador:</strong> las empresas de
+                  EE. UU. contrataron 2,9 product managers por cada diseñador en
+                  el último año, frente a 1,9 en 2022 <cite>(Rachitsky, 2026)</cite>.
+                </li>
+                <li>
+                  <strong>El ingeniero cruza fronteras:</strong> en Anthropic,
+                  los ingenieros dicen volverse «más full stack», y algunos se
+                  describen como «managers of AI agents» (encuesta interna del
+                  proveedor) <cite>(Huang et al., 2025)</cite>.
+                </li>
+                <li>
+                  <strong>Equipos de una persona:</strong> quienes trabajan en
+                  una organización de una sola persona pasaron de 4 % a 10 %
+                  (encuesta) <cite>(Stack Overflow, 2026)</cite>.
+                </li>
+                <li>
+                  <strong>Nadie separa fusión de recorte:</strong> ningún dato
+                  dice si el trabajo de diseño pasó a producto e ingeniería o
+                  simplemente dejó de hacerse.
+                </li>
+                <li>
+                  <strong>Qué une la fusión:</strong> una misma persona
+                  especifica, delega al agente y verifica lo que antes iba en
+                  tres handoffs.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Diagrama de Venn con tres círculos que se solapan: producto, diseño e ingeniería; flechas muestran tareas de prototipado e investigación que migran desde diseño hacia producto e ingeniería; en el centro, especificar, delegar y verificar"
+              >
+                <defs>
+                  <marker id="fus-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M0 0 L10 5 L0 10 z" fill="#A8781A" />
+                  </marker>
+                </defs>
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">LAS FRONTERAS SE SOLAPAN</text>
+
+                <circle cx="190" cy="140" r="92" fill="#EDF1F7" fill-opacity="0.75" stroke="#4E93B0" stroke-width="1.6" />
+                <circle cx="330" cy="140" r="92" fill="#E4EFD3" fill-opacity="0.6" stroke="#66862E" stroke-width="1.6" />
+                <circle cx="260" cy="240" r="72" fill="#F4F7FA" fill-opacity="0.7" stroke="#D45FAE" stroke-width="1.6" stroke-dasharray="6 4" />
+
+                <text x="150" y="104" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Producto</text>
+                <text x="150" y="122" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">prototipa con IA</text>
+                <text x="370" y="104" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Ingeniería</text>
+                <text x="370" y="122" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">«más full stack»</text>
+                <text x="260" y="276" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Diseño</text>
+                <text x="260" y="294" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">se encoge</text>
+
+                <rect x="214" y="144" width="92" height="56" rx="9" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.3" />
+                <text x="260" y="160" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="600">especificar</text>
+                <text x="260" y="176" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="600">delegar</text>
+                <text x="260" y="192" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="600">verificar</text>
+
+                <path d="M206 262 C150 262 120 220 128 190" stroke="#A8781A" stroke-width="1.5" marker-end="url(#fus-ar)" />
+                <path d="M314 262 C370 262 400 220 392 190" stroke="#A8781A" stroke-width="1.5" marker-end="url(#fus-ar)" />
+                <text x="86" y="252" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="9.5">prototipos</text>
+                <text x="434" y="252" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="9.5">interfaz</text>
+
+                <text x="260" y="338" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">2,9 PM por diseñador (antes 1,9)</text>
+                <text x="260" y="354" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">Las flechas son una hipótesis: no hay datos que separen fusión de recorte</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="16"
+            data-module="1"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">17 &middot; Perfiles en evoluci&oacute;n</p>
+              <h2>Los nueve roles, antes y ahora: todos ganan verificación</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Desarrollo pasa a orquestar:</strong> en Anthropic,
+                  implementar funcionalidades con el agente pasó de 14,3 % a 36,9 %
+                  de las sesiones en seis meses (dato interno del proveedor)
+                  <cite>(Huang et al., 2025)</cite>.
+                </li>
+                <li>
+                  <strong>Calidad y seguridad pesan más:</strong> el 66 % se
+                  frustra con soluciones «almost right, but not quite»
+                  <cite>(Stack Overflow, 2025)</cite>, y el código generado tuvo fallos de
+                  seguridad en el 45 % de las tareas <cite>(Veracode, 2025)</cite>.
+                </li>
+                <li>
+                  <strong>La plataforma habilita:</strong> el 90 % de las
+                  organizaciones tiene al menos una plataforma interna, y su
+                  calidad se asocia con el valor que obtienen de la
+                  <abbr title="Inteligencia Artificial">IA</abbr> <cite>(DeBellis et al., 2025)</cite>.
+                </li>
+                <li>
+                  <strong>El humano como «Agent Coach»:</strong> la ingeniería
+                  de software agéntica lo describe como estratega, mentor y
+                  director de agentes <cite>(Hassan et al., 2025)</cite>.
+                </li>
+                <li>
+                  <strong>La síntesis es nuestra:</strong> la columna «ahora» es
+                  una inferencia a partir de estas fuentes, no el hallazgo de un
+                  solo estudio.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Tabla de los nueve roles con lo que hacían antes y lo que hacen ahora: producto pasaba de escribir historias a prototipar y fijar criterios; UX de hacer maquetas a validar con usuarios; arquitectura de documentar a fijar restricciones para el agente; desarrollo de escribir código a especificar, orquestar y revisar; datos de administrar a gobernar el acceso del agente; QA de ejecutar pruebas a diseñar evaluaciones; seguridad de revisar al final a poner guardas en el flujo; DevOps de operar a ofrecer la plataforma del agente; liderazgo de coordinar personas a coordinar personas y agentes"
+              >
+                <text x="20" y="22" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">ROL</text>
+                <text x="140" y="22" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">ANTES</text>
+                <text x="320" y="22" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">AHORA (+ VERIFICAR)</text>
+                <line x1="16" y1="30" x2="504" y2="30" stroke="#B8C2D0" stroke-width="1" />
+
+                <rect x="16" y="34" width="488" height="30" rx="4" fill="#F4F7FA" />
+                <text x="20" y="54" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">Producto</text>
+                <text x="140" y="54" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">escribe historias</text>
+                <text x="320" y="54" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="10">prototipa, fija criterios</text>
+
+                <text x="20" y="84" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">UX/UI</text>
+                <text x="140" y="84" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">dibuja la maqueta</text>
+                <text x="320" y="84" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="10">valida con usuarios</text>
+
+                <rect x="16" y="94" width="488" height="30" rx="4" fill="#F4F7FA" />
+                <text x="20" y="114" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">Arquitectura</text>
+                <text x="140" y="114" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">documenta vistas</text>
+                <text x="320" y="114" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="10">restricciones para el agente</text>
+
+                <text x="20" y="144" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">Desarrollo</text>
+                <text x="140" y="144" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">escribe código</text>
+                <text x="320" y="144" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="10">especifica, orquesta, revisa</text>
+
+                <rect x="16" y="154" width="488" height="30" rx="4" fill="#F4F7FA" />
+                <text x="20" y="174" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">Datos</text>
+                <text x="140" y="174" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">administra la base</text>
+                <text x="320" y="174" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="10">gobierna qué ve el agente</text>
+
+                <text x="20" y="204" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">QA</text>
+                <text x="140" y="204" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">ejecuta pruebas</text>
+                <text x="320" y="204" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="10">diseña evaluaciones</text>
+
+                <rect x="16" y="214" width="488" height="30" rx="4" fill="#F4F7FA" />
+                <text x="20" y="234" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">Seguridad</text>
+                <text x="140" y="234" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">revisa al final</text>
+                <text x="320" y="234" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="10">pone guardas en el flujo</text>
+
+                <text x="20" y="264" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">DevOps</text>
+                <text x="140" y="264" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">opera servidores</text>
+                <text x="320" y="264" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="10">plataforma para agentes</text>
+
+                <rect x="16" y="274" width="488" height="30" rx="4" fill="#F4F7FA" />
+                <text x="20" y="294" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">Liderazgo</text>
+                <text x="140" y="294" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">coordina personas</text>
+                <text x="320" y="294" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="10">personas, agentes y costo</text>
+
+                <line x1="16" y1="314" x2="504" y2="314" stroke="#B8C2D0" stroke-width="1" />
+                <text x="260" y="338" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Ningún rol desaparece; cada uno añade verificar a lo que hacía</text>
+                <text x="260" y="354" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">Síntesis propia a partir de las fuentes citadas</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="17"
+            data-module="1"
+            data-tone="yellow"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">18 &middot; Perfiles en evoluci&oacute;n</p>
               <h2>¿Dónde ejecuta la <abbr title="Inteligencia Artificial">IA</abbr> y dónde decide el humano?</h2>
               <ul class="slide-list">
                 <li>
                   <strong>La <abbr title="Inteligencia Artificial">IA</abbr> ejecuta:</strong> explorar el repo, generar
-                  código y pruebas, refactorizar, documentar y dar la primera
-                  pasada de revisión.
+                  código y pruebas, refactorizar y documentar. En Claude Code, el
+                  79 % de las conversaciones son de automatización, frente al 49 %
+                  en el chat (dato del proveedor) <cite>(Anthropic, 2025)</cite>.
                 </li>
                 <li>
-                  <strong>En requisitos, la <abbr title="Inteligencia Artificial">IA</abbr> solo asiste:</strong> propone
-                  preguntas de aclaración y borradores de historias, nunca
-                  decide alcance ni prioridad.
+                  <strong>Producción sigue siendo humana:</strong> solo el 20 %
+                  usa <abbr title="Inteligencia Artificial">IA</abbr> para desplegar u operar producción, frente al 67 %
+                  que la usa para generar código (encuesta) <cite>(Stack Overflow, 2026)</cite>.
                 </li>
                 <li>
                   <strong>El humano decide:</strong> la intención, los
@@ -1304,7 +1718,7 @@
                 <!-- Requisitos -->
                 <text x="150" y="76" text-anchor="end" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11">Requisitos</text>
                 <rect x="160" y="58" width="88" height="26" rx="6" fill="#E4EFD3" stroke="#66862E" stroke-width="1.2" />
-                <text x="172" y="76" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="8.5">propone preguntas</text>
+                <text x="204" y="76" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="9">pregunta</text>
                 <rect x="252" y="58" width="252" height="26" rx="6" fill="#F7E9CC" stroke="#A8781A" stroke-width="1.6" />
                 <text x="264" y="76" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="9">prioriza y decide con el negocio</text>
 
@@ -1352,12 +1766,89 @@
 
           <article
             class="slide"
-            data-index="13"
+            data-index="18"
+            data-module="1"
+            data-tone="cyan"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">19 &middot; Perfiles en evoluci&oacute;n</p>
+              <h2>Colombia y América Latina: mucha exposición, poca automatización total</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Exposición alta:</strong> entre 26 y 38 % de los
+                  empleos de América Latina y el Caribe podrían verse influidos
+                  por la <abbr title="Inteligencia Artificial">IA</abbr> generativa (índice de exposición)
+                  <cite>(Gmyrek et al., 2024)</cite>.
+                </li>
+                <li>
+                  <strong>Automatización total, baja:</strong> solo 2–5 % está en
+                  riesgo de ser automatizado por completo, y 8–14 % podría ganar
+                  productividad <cite>(Gmyrek et al., 2024)</cite>.
+                </li>
+                <li>
+                  <strong>La brecha digital frena:</strong> hasta 17 millones de
+                  esos empleos no aprovecharían la mejora por falta de acceso
+                  digital <cite>(Gmyrek et al., 2024)</cite>.
+                </li>
+                <li>
+                  <strong>En Colombia:</strong> según el Observatorio Laboral de
+                  la Universidad del Rosario, citado por prensa, el 25,8 % de los
+                  ocupados tiene alta exposición y alta complementariedad, y solo
+                  el 2 % de las vacantes pide <abbr title="Inteligencia Artificial">IA</abbr> <cite>(Redacción El País, 2026)</cite>.
+                </li>
+                <li>
+                  <strong>Un vacío que investigar:</strong> no encontramos datos
+                  colombianos de empleo de desarrolladores por nivel de
+                  experiencia. El laboratorio puede producirlos.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Embudo de tres niveles para el empleo en América Latina y el Caribe: 26 a 38 por ciento expuesto a la IA generativa; 8 a 14 por ciento con potencial de ganar productividad; 2 a 5 por ciento en riesgo de automatización total. Al lado, Colombia: 25,8 por ciento de los ocupados con alta exposición y alta complementariedad"
+              >
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">AMÉRICA LATINA Y EL CARIBE</text>
+
+                <path d="M30 40 H350 L320 110 H60 Z" fill="#EDF1F7" stroke="#4E93B0" stroke-width="1.5" />
+                <text x="190" y="72" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="16" font-weight="700">26–38 %</text>
+                <text x="190" y="94" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">expuesto a la IA generativa</text>
+
+                <path d="M64 120 H316 L290 190 H90 Z" fill="#E4EFD3" stroke="#66862E" stroke-width="1.5" />
+                <text x="190" y="152" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="16" font-weight="700">8–14 %</text>
+                <text x="190" y="174" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">podría ganar productividad</text>
+
+                <path d="M94 200 H286 L262 270 H118 Z" fill="#F7E9CC" stroke="#A8781A" stroke-width="1.5" />
+                <text x="190" y="232" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="16" font-weight="700">2–5 %</text>
+                <text x="190" y="254" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">automatización total</text>
+
+                <rect x="372" y="60" width="132" height="150" rx="12" fill="#F4F7FA" stroke="#4E8F82" stroke-width="1.5" />
+                <text x="438" y="84" text-anchor="middle" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="10" letter-spacing="1.5">COLOMBIA</text>
+                <text x="438" y="120" text-anchor="middle" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="20" font-weight="700">25,8 %</text>
+                <text x="438" y="142" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">alta exposición y</text>
+                <text x="438" y="156" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">complementariedad</text>
+                <text x="438" y="186" text-anchor="middle" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">2 % de vacantes</text>
+                <text x="438" y="200" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">pide IA</text>
+                <text x="438" y="228" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">vía prensa</text>
+
+                <line x1="20" y1="292" x2="500" y2="292" stroke="#B8C2D0" stroke-width="1" />
+                <text x="260" y="320" text-anchor="middle" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Aquí la IA transforma más de lo que reemplaza</text>
+                <text x="260" y="340" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">Datos de toda la fuerza laboral, no solo de desarrolladores</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="19"
             data-module="2"
             data-tone="green"
           >
             <div class="slide-content">
-              <p class="slide-kicker">14 &middot; Agentes de c&oacute;digo</p>
+              <p class="slide-kicker">20 &middot; Agentes de c&oacute;digo</p>
               <h2>Chat responde texto. Agente actúa.</h2>
               <ul class="slide-list">
                 <li>
@@ -1668,12 +2159,12 @@
 
           <article
             class="slide is-dense"
-            data-index="14"
+            data-index="20"
             data-module="2"
             data-tone="cyan"
           >
             <div class="slide-content">
-              <p class="slide-kicker">15 &middot; Agentes de c&oacute;digo</p>
+              <p class="slide-kicker">21 &middot; Agentes de c&oacute;digo</p>
               <h2>El mercado de agentes: precio, licencia y quién corre qué</h2>
               <ul class="slide-list">
                 <li>
@@ -1786,12 +2277,12 @@
 
           <article
             class="slide"
-            data-index="15"
+            data-index="21"
             data-module="3"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">16 &middot; Evidencia</p>
+              <p class="slide-kicker">22 &middot; Evidencia</p>
               <h2>Velocidad y adopción: lo que miden los estudios</h2>
               <ul class="slide-list">
                 <li>
@@ -1865,12 +2356,12 @@
 
           <article
             class="slide"
-            data-index="16"
+            data-index="22"
             data-module="3"
             data-tone="orange"
           >
             <div class="slide-content">
-              <p class="slide-kicker">17 &middot; Evidencia</p>
+              <p class="slide-kicker">23 &middot; Evidencia</p>
               <h2>El matiz: el contexto decide cuánto ayuda la <abbr title="Inteligencia Artificial">IA</abbr></h2>
               <ul class="slide-list">
                 <li>
@@ -1952,12 +2443,12 @@
 
           <article
             class="slide"
-            data-index="17"
+            data-index="23"
             data-module="3"
             data-tone="red"
           >
             <div class="slide-content">
-              <p class="slide-kicker">18 &middot; Evidencia</p>
+              <p class="slide-kicker">24 &middot; Evidencia</p>
               <h2>La <abbr title="Inteligencia Artificial">IA</abbr> amplifica: fortalezas y debilidades de la organización</h2>
               <ul class="slide-list">
                 <li>
@@ -2064,12 +2555,12 @@
 
           <article
             class="slide is-text-wide"
-            data-index="18"
+            data-index="24"
             data-module="3"
             data-tone="red"
           >
             <div class="slide-content">
-              <p class="slide-kicker">19 &middot; Evidencia</p>
+              <p class="slide-kicker">25 &middot; Evidencia</p>
               <h2>Riesgos consolidados: qué falla cuando la <abbr title="Inteligencia Artificial">IA</abbr> actúa sin reglas</h2>
               <ul class="slide-list">
                 <li>
@@ -2158,12 +2649,12 @@
 
           <article
             class="slide is-dense"
-            data-index="19"
+            data-index="25"
             data-module="4"
             data-tone="purple"
           >
             <div class="slide-content">
-              <p class="slide-kicker">20 &middot; La respuesta</p>
+              <p class="slide-kicker">26 &middot; La respuesta</p>
               <h2>Lo que se necesita: contexto amplio, no un prompt suelto</h2>
               <ul class="slide-list">
                 <li>
@@ -2256,12 +2747,12 @@
 
           <article
             class="slide"
-            data-index="20"
+            data-index="26"
             data-module="4"
             data-tone="cyan"
           >
             <div class="slide-content">
-              <p class="slide-kicker">21 &middot; La respuesta</p>
+              <p class="slide-kicker">27 &middot; La respuesta</p>
               <h2>De pedir y rezar a un proceso de ingeniería</h2>
               <ul class="slide-list">
                 <li>
@@ -2358,12 +2849,12 @@
 
           <article
             class="slide"
-            data-index="21"
+            data-index="27"
             data-module="4"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">22 &middot; La respuesta</p>
+              <p class="slide-kicker">28 &middot; La respuesta</p>
               <h2>El ecosistema completo: cinco piezas, un sistema</h2>
               <ul class="slide-list">
                 <li>
@@ -2456,12 +2947,12 @@
 
           <article
             class="slide"
-            data-index="22"
+            data-index="28"
             data-module="4"
             data-tone="orange"
           >
             <div class="slide-content">
-              <p class="slide-kicker">23 &middot; La respuesta</p>
+              <p class="slide-kicker">29 &middot; La respuesta</p>
               <h2>Antes del c&oacute;digo: d&oacute;nde nace de verdad un proyecto de consultor&iacute;a</h2>
               <ul class="slide-list">
                 <li>
@@ -2553,12 +3044,12 @@
 
           <article
             class="slide"
-            data-index="23"
+            data-index="29"
             data-module="4"
             data-tone="red"
           >
             <div class="slide-content">
-              <p class="slide-kicker">24 &middot; La respuesta</p>
+              <p class="slide-kicker">30 &middot; La respuesta</p>
               <h2>Discovery: lo que el cliente cree querer no es lo que necesita</h2>
               <ul class="slide-list">
                 <li>
@@ -2658,12 +3149,12 @@
 
           <article
             class="slide"
-            data-index="24"
+            data-index="30"
             data-module="4"
             data-tone="yellow"
           >
             <div class="slide-content">
-              <p class="slide-kicker">25 &middot; La respuesta</p>
+              <p class="slide-kicker">31 &middot; La respuesta</p>
               <h2>Antes vs. ahora: el conocimiento ya est&aacute; guardado, pero no trabaja</h2>
               <ul class="slide-list">
                 <li>
@@ -2747,12 +3238,12 @@
 
           <article
             class="slide"
-            data-index="25"
+            data-index="31"
             data-module="4"
             data-tone="green"
           >
             <div class="slide-content">
-              <p class="slide-kicker">26 &middot; La respuesta</p>
+              <p class="slide-kicker">32 &middot; La respuesta</p>
               <h2><abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">SPEC-WEAVER</abbr> a nivel de requerimientos: la propuesta como artefacto vivo</h2>
               <ul class="slide-list">
                 <li>
@@ -2850,12 +3341,12 @@
 
           <article
             class="slide"
-            data-index="26"
+            data-index="32"
             data-module="4"
             data-tone="purple"
           >
             <div class="slide-content">
-              <p class="slide-kicker">27 &middot; La respuesta</p>
+              <p class="slide-kicker">33 &middot; La respuesta</p>
               <h2>Vincular el proceso: de los requisitos al código</h2>
               <ul class="slide-list">
                 <li>
@@ -2996,12 +3487,12 @@
 
           <article
             class="slide"
-            data-index="27"
+            data-index="33"
             data-module="4"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">28 &middot; La respuesta</p>
+              <p class="slide-kicker">34 &middot; La respuesta</p>
               <h2>Esfuerzo por etapa: qué queda escrito, no cuánto tardó</h2>
               <ul class="slide-list">
                 <li>
@@ -3041,12 +3532,12 @@
 
           <article
             class="slide"
-            data-index="28"
+            data-index="34"
             data-module="4"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">29 &middot; La respuesta</p>
+              <p class="slide-kicker">35 &middot; La respuesta</p>
               <h2>Del <abbr title="Product Requirements Document (documento de requisitos de producto)">Product Requirements Document (PRD)</abbr> al código, sin saltos</h2>
               <ul class="slide-list">
                 <li>
@@ -3087,12 +3578,12 @@
 
           <article
             class="slide"
-            data-index="29"
+            data-index="35"
             data-module="4"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">30 &middot; La respuesta</p>
+              <p class="slide-kicker">36 &middot; La respuesta</p>
               <h2>El <abbr title="Product Requirements Document (documento de requisitos de producto)">Product Requirements Document (PRD)</abbr> como documento vivo, no un acta de reunión</h2>
               <ul class="slide-list">
                 <li>
@@ -3133,12 +3624,12 @@
 
           <article
             class="slide"
-            data-index="30"
+            data-index="36"
             data-module="4"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">31 &middot; La respuesta</p>
+              <p class="slide-kicker">37 &middot; La respuesta</p>
               <h2>Memoria del proyecto: el historial que no se pierde</h2>
               <ul class="slide-list">
                 <li>
@@ -3180,12 +3671,12 @@
 
           <article
             class="slide"
-            data-index="31"
+            data-index="37"
             data-module="4"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">32 &middot; La respuesta</p>
+              <p class="slide-kicker">38 &middot; La respuesta</p>
               <h2>Con workflow vs. sin workflow: menos tokens por tarea</h2>
               <ul class="slide-list">
                 <li>
@@ -3269,12 +3760,12 @@
 
           <article
             class="slide"
-            data-index="32"
+            data-index="38"
             data-module="5"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">33 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">39 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>El stack <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">SPEC-WEAVER</abbr>: qué se conecta y qué no (todavía)</h2>
               <ul class="slide-list">
                 <li>
@@ -3435,12 +3926,12 @@
 
           <article
             class="slide"
-            data-index="33"
+            data-index="39"
             data-module="5"
             data-tone="cyan"
           >
             <div class="slide-content">
-              <p class="slide-kicker">34 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">40 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Tutorial: SpecWeaver, con un caso real</h2>
               <ul class="slide-list">
                 <li>
@@ -3549,12 +4040,12 @@
 
           <article
             class="slide"
-            data-index="34"
+            data-index="40"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">35 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">41 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Paso 1 — Crear el proyecto desde cero</h2>
               <ul class="slide-list">
                 <li>
@@ -3621,12 +4112,12 @@
 
           <article
             class="slide is-wide"
-            data-index="35"
+            data-index="41"
             data-module="5"
             data-tone="yellow"
           >
             <div class="slide-content">
-              <p class="slide-kicker">36 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">42 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Los comandos del CLI</h2>
               <p>
                 Un comando arranca el proyecto una sola vez; el resto se repite mientras avanza:
@@ -3712,12 +4203,12 @@
 
           <article
             class="slide is-wide"
-            data-index="36"
+            data-index="42"
             data-module="5"
             data-tone="purple"
           >
             <div class="slide-content">
-              <p class="slide-kicker">37 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">43 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Los comandos &ldquo;/&rdquo; dentro del harness</h2>
               <p>
                 Cinco puertas de entrada, una sola tubería: todo converge en planificar, construir,
@@ -3846,12 +4337,12 @@
 
           <article
             class="slide is-wide"
-            data-index="37"
+            data-index="43"
             data-module="5"
             data-tone="green"
           >
             <div class="slide-content">
-              <p class="slide-kicker">38 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">44 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>De la idea a las historias: el caso real</h2>
               <ul class="slide-list">
                 <li>
@@ -3918,12 +4409,12 @@
 
           <article
             class="slide is-wide"
-            data-index="38"
+            data-index="44"
             data-module="5"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">39 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">45 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>El contrato completo: spec.md</h2>
               <ul class="slide-list">
                 <li>
@@ -3982,12 +4473,12 @@
 
           <article
             class="slide is-wide"
-            data-index="39"
+            data-index="45"
             data-module="5"
             data-tone="orange"
           >
             <div class="slide-content">
-              <p class="slide-kicker">40 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">46 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>De SpecWeaver al código, sin saltos</h2>
               <ul class="slide-list">
                 <li>
@@ -4079,12 +4570,12 @@
 
           <article
             class="slide"
-            data-index="40"
+            data-index="46"
             data-module="5"
             data-tone="orange"
           >
             <div class="slide-content">
-              <p class="slide-kicker">41 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">47 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>D&oacute;nde corre el agente: el entorno deja de ser problema de cada quien</h2>
               <ul class="slide-list">
                 <li>
@@ -4173,12 +4664,12 @@
 
           <article
             class="slide is-dense"
-            data-index="41"
+            data-index="47"
             data-module="5"
             data-tone="purple"
           >
             <div class="slide-content">
-              <p class="slide-kicker">42 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">48 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Qu&eacute; es un Sprite: una computadora Linux, no un contenedor</h2>
               <ul class="slide-list">
                 <li>
@@ -4273,12 +4764,12 @@
 
           <article
             class="slide is-dense"
-            data-index="42"
+            data-index="48"
             data-module="5"
             data-tone="red"
           >
             <div class="slide-content">
-              <p class="slide-kicker">43 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">49 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Seguridad: el agente corre con las manos atadas, a prop&oacute;sito</h2>
               <ul class="slide-list">
                 <li>
@@ -4367,12 +4858,12 @@
 
           <article
             class="slide is-dense"
-            data-index="43"
+            data-index="49"
             data-module="5"
             data-tone="green"
           >
             <div class="slide-content">
-              <p class="slide-kicker">44 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">50 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Cu&aacute;nto cuesta y d&oacute;nde encaja con <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">SPEC-WEAVER</abbr></h2>
               <ul class="slide-list">
                 <li>
@@ -4456,12 +4947,12 @@
 
           <article
             class="slide is-figure-wide"
-            data-index="44"
+            data-index="50"
             data-module="5"
             data-tone="red"
           >
             <div class="slide-content">
-              <p class="slide-kicker">45 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">51 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Levantar la interfaz web</h2>
               <ul class="slide-list">
                 <li>
@@ -4485,12 +4976,12 @@
 
           <article
             class="slide is-figure-wide"
-            data-index="45"
+            data-index="51"
             data-module="5"
             data-tone="cyan"
           >
             <div class="slide-content">
-              <p class="slide-kicker">46 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">52 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>El dashboard: pestaña Dependencias</h2>
               <ul class="slide-list">
                 <li>
@@ -4513,12 +5004,12 @@
 
           <article
             class="slide is-wide"
-            data-index="46"
+            data-index="52"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">47 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">53 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>El video completo</h2>
               <ul class="slide-list">
                 <li>
@@ -4541,20 +5032,20 @@
               </div>
               <p class="print-only video-note">
                 El video se reproduce en la versión web del deck:
-                <a href="https://liaunal.github.io/AgentPt/#47">liaunal.github.io/AgentPt/#47</a>
+                <a href="https://liaunal.github.io/AgentPt/#53">liaunal.github.io/AgentPt/#53</a>
               </p>
             </div>
           </article>
 
           <article
             class="slide is-wide"
-            data-index="47"
+            data-index="53"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">48 &middot; Fuentes</p>
-              <h2>Fuentes (1/5)</h2>
+              <p class="slide-kicker">54 &middot; Fuentes</p>
+              <h2>Fuentes (1/6)</h2>
               <ul class="slide-list slide-references">
                 <li>
                   Agentic AI Foundation. (s. f.). <em>goose</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
@@ -4602,6 +5093,12 @@
                   >
                 </li>
                 <li>
+                  Anthropic. (2025, 28 de abril). <em>Anthropic Economic Index: AI’s impact on software development</em>.
+                  <a href="https://www.anthropic.com/research/impact-software-development"
+                    >https://www.anthropic.com/research/&hellip;</a
+                  >
+                </li>
+                <li>
                   Becker, J., Rush, N., Barnes, E., &amp; Rein, D. (2025).
                   <em>Measuring the impact of early-2025 <abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr> on experienced
                   open-source developer productivity</em> (arXiv:2507.09089). arXiv.
@@ -4624,6 +5121,12 @@
                   >
                 </li>
                 <li>
+                  Borri, N., Cheremukhin, A., Liu, Y., &amp; Tsyvinski, A. (2026). <em>The rise of agents and the labor market</em> (arXiv:2611.27210v3) [Preprint]. arXiv.
+                  <a href="https://arxiv.org/abs/2611.27210"
+                    >https://arxiv.org/abs/2611.27210</a
+                  >
+                </li>
+                <li>
                   Bossavit, L. (2017). <em>The leprechauns of software engineering: How folklore turns into fact and what to do about it</em>. Leanpub.
                   <a href="https://leanpub.com/leprechauns"
                     >https://leanpub.com/leprechauns</a
@@ -4631,6 +5134,12 @@
                 </li>
                 <li>
                   Brooks, F. P., Jr. (1995). <em>The mythical man-month: Essays on software engineering</em> (edición de aniversario). Addison-Wesley.
+                </li>
+                <li>
+                  Brynjolfsson, E., Chandar, B., &amp; Chen, R. (2026, agosto). <em>Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence</em> [Documento de trabajo, versión revisada]. Stanford Digital Economy Lab.
+                  <a href="https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf"
+                    >https://digitaleconomy.stanford.edu/app/&hellip;</a
+                  >
                 </li>
                 <li>
                   Bureau of Labor Statistics. (2026a, 30 de noviembre). Database administrators and architects. En <em>Occupational outlook handbook</em>. U.S. Department of Labor.
@@ -4644,6 +5153,20 @@
                     >https://www.bls.gov/ooh/&hellip;</a
                   >
                 </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="54"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">55 &middot; Fuentes</p>
+              <h2>Fuentes (2/6)</h2>
+              <ul class="slide-list slide-references">
                 <li>
                   Bureau of Labor Statistics. (2026c, 30 de noviembre). Software developers, quality assurance analysts, and testers. En <em>Occupational outlook handbook</em>. U.S. Department of Labor.
                   <a href="https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
@@ -4666,20 +5189,6 @@
                     >https://doi.org/10.48550/arXiv.2511.12884</a
                   >
                 </li>
-              </ul>
-            </div>
-          </article>
-
-          <article
-            class="slide is-wide"
-            data-index="48"
-            data-module="5"
-            data-tone="blue"
-          >
-            <div class="slide-content">
-              <p class="slide-kicker">49 &middot; Fuentes</p>
-              <h2>Fuentes (2/5)</h2>
-              <ul class="slide-list slide-references">
                 <li>
                   Cline. (s. f.). <em>cline</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
                   <a href="https://github.com/cline/cline"
@@ -4783,9 +5292,35 @@
                   >
                 </li>
                 <li>
+                  Fore, P. (2025, 7 de mayo). <em>Prompt engineering, the $200K six-figure role, is now obsolete thanks to AI</em>. Fortune.
+                  <a href="https://fortune.com/2025/05/07/prompt-engineering-200k-six-figure-role-now-obsolete-thanks-to-ai/"
+                    >https://fortune.com/2025/&hellip;</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="55"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">56 &middot; Fuentes</p>
+              <h2>Fuentes (3/6)</h2>
+              <ul class="slide-list slide-references">
+                <li>
                   Forsgren, N., Smith, D., Humble, J., &amp; Frazelle, J. (2019). <em>Accelerate: State of DevOps 2019</em>. DORA; Google Cloud.
                   <a href="https://services.google.com/fh/files/misc/state-of-devops-2019.pdf"
                     >https://services.google.com/fh/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Gallacher, G. (2026, 8 de julio). <em>AI and job postings: From destruction to creation?</em> Indeed Hiring Lab.
+                  <a href="https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/"
+                    >https://hiringlab.indeed.com/2026/&hellip;</a
                   >
                 </li>
                 <li>
@@ -4811,20 +5346,18 @@
                     >https://doi.org/10.48550/arXiv.2602.11988</a
                   >
                 </li>
-              </ul>
-            </div>
-          </article>
-
-          <article
-            class="slide is-wide"
-            data-index="49"
-            data-module="5"
-            data-tone="blue"
-          >
-            <div class="slide-content">
-              <p class="slide-kicker">50 &middot; Fuentes</p>
-              <h2>Fuentes (3/5)</h2>
-              <ul class="slide-list slide-references">
+                <li>
+                  Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A., Nafradi, B., Rosłaniec, K., &amp; Troszyński, M. (2025, 20 de mayo). <em>Generative AI and jobs: A refined global index of occupational exposure</em> (ILO Working Paper 140). Organización Internacional del Trabajo.
+                  <a href="https://doi.org/10.54394/HETP0387"
+                    >https://doi.org/10.54394/HETP0387</a
+                  >
+                </li>
+                <li>
+                  Gmyrek, P., Winkler, H., &amp; Garganta, S. (2024). <em>Buffer or bottleneck? Employment exposure to generative AI and the digital divide in Latin America</em> (ILO Working Paper 121). Organización Internacional del Trabajo y Banco Mundial.
+                  <a href="https://www.ilo.org/publications/buffer-or-bottleneck-employment-exposure-generative-ai-and-digital-divide"
+                    >https://www.ilo.org/publications/&hellip;</a
+                  >
+                </li>
                 <li>
                   Google. (s. f.-a). <em>gemini-cli</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
                   <a href="https://github.com/google-gemini/gemini-cli"
@@ -4849,6 +5382,12 @@
                   >
                 </li>
                 <li>
+                  Hassan, A. E., Li, H., Lin, D., Adams, B., Chen, T.-H., Kashiwa, Y., &amp; Qiu, D. (2025). <em>Agentic software engineering: Foundational pillars and a research roadmap</em> (arXiv:2509.06216) [Preprint]. arXiv.
+                  <a href="https://arxiv.org/abs/2509.06216"
+                    >https://arxiv.org/abs/2509.06216</a
+                  >
+                </li>
+                <li>
                   Hou, X., Zhao, Y., Liu, Y., Yang, Z., Wang, K., Li, L.,
                   Luo, X., Lo, D., Grundy, J., &amp; Wang, H. (2024). Large
                   language models for software engineering: A systematic
@@ -4865,6 +5404,12 @@
                   towards AI-generated pull requests</em> (arXiv:2601.21276). arXiv.
                   <a href="https://doi.org/10.48550/arXiv.2601.21276"
                     >https://doi.org/10.48550/arXiv.2601.21276</a
+                  >
+                </li>
+                <li>
+                  Huang, S., Seethor, B., Durmus, E., Handa, K., McCain, M., Stern, M., &amp; Ganguli, D. (2025, 2 de diciembre). <em>How AI is transforming work at Anthropic</em>. Anthropic.
+                  <a href="https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic"
+                    >https://www.anthropic.com/research/&hellip;</a
                   >
                 </li>
                 <li>
@@ -4885,6 +5430,20 @@
                     >https://www.istqb.org/wp-content/&hellip;</a
                   >
                 </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="56"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">57 &middot; Fuentes</p>
+              <h2>Fuentes (4/6)</h2>
+              <ul class="slide-list slide-references">
                 <li>
                   Jimenez, C. E., Yang, J., Wettig, A., Yao, S., Pei, K.,
                   Press, O., &amp; Narasimhan, K. (2024). <abbr title="Software Engineering Benchmark (punto de referencia de ingeniería de software)">SWE-bench</abbr>: Can
@@ -4948,20 +5507,6 @@
                     >https://github.com/openai/codex</a
                   >
                 </li>
-              </ul>
-            </div>
-          </article>
-
-          <article
-            class="slide is-wide"
-            data-index="50"
-            data-module="5"
-            data-tone="blue"
-          >
-            <div class="slide-content">
-              <p class="slide-kicker">51 &middot; Fuentes</p>
-              <h2>Fuentes (4/5)</h2>
-              <ul class="slide-list slide-references">
                 <li>
                   OpenAI. (s. f.-c). <em>GPT-6.2 Sol</em>. Recuperado el 1 de diciembre de 2026, de
                   <a href="https://developers.openai.com/api/docs/models/gpt-6.2-sol"
@@ -5022,6 +5567,32 @@
                     >https://github.com/QwenLM/qwen-code</a
                   >
                 </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="57"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">58 &middot; Fuentes</p>
+              <h2>Fuentes (5/6)</h2>
+              <ul class="slide-list slide-references">
+                <li>
+                  Rachitsky, L. (2026, 10 de noviembre). <em>State of the tech job market: Late 2026</em>. Lenny’s Newsletter.
+                  <a href="https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late"
+                    >https://www.lennysnewsletter.com/p/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Redacción El País. (2026, 1 de mayo). <em>¿Qué tanto la IA ha reemplazado las ocupaciones en Colombia? Así está el mercado laboral</em>.
+                  <a href="https://www.elpais.com.co/economia/que-tanto-la-ia-ha-reemplazado-las-ocupaciones-en-colombia-asi-esta-el-mercado-laboral-0130.html"
+                    >https://www.elpais.com.co/economia/&hellip;</a
+                  >
+                </li>
                 <li>
                   Royce, W. W. (1970). Managing the development of large software systems. En <em>Proceedings of IEEE WESCON</em> (pp. 1–9).
                   <a href="https://www.praxisframework.org/files/royce1970.pdf"
@@ -5060,6 +5631,18 @@
                   >
                 </li>
                 <li>
+                  Stack Overflow. (2025). <em>2025 Developer Survey: AI</em>.
+                  <a href="https://survey.stackoverflow.co/2025/ai"
+                    >https://survey.stackoverflow.co/2025/ai</a
+                  >
+                </li>
+                <li>
+                  Stack Overflow. (2026, 6 de octubre). <em>The results of the 2026 Developer Survey are here!</em> Stack Overflow Blog.
+                  <a href="https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/"
+                    >https://stackoverflow.blog/2026/&hellip;</a
+                  >
+                </li>
+                <li>
                   Tabassi, E. (2023). <em>Artificial intelligence risk management
                   framework (<abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr> RMF 1.0)</em> (<abbr title="National Institute of Standards and Technology (Instituto Nacional de Estándares y Tecnología (EE. UU.))">NIST</abbr> AI 100-1). National Institute
                   of Standards and Technology. Marco voluntario.
@@ -5086,20 +5669,6 @@
                     >https://www.veracode.com/&hellip;</a
                   >
                 </li>
-              </ul>
-            </div>
-          </article>
-
-          <article
-            class="slide is-wide"
-            data-index="51"
-            data-module="5"
-            data-tone="blue"
-          >
-            <div class="slide-content">
-              <p class="slide-kicker">52 &middot; Fuentes</p>
-              <h2>Fuentes (5/5)</h2>
-              <ul class="slide-list slide-references">
                 <li>
                   Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J.,
                   Chen, Z., Tang, J., Chen, X., Lin, Y., Zhao, W. X., Wei, Z.,
@@ -5128,6 +5697,20 @@
                     >https://doi.org/10.1109/TSE.2017.2734091</a
                   >
                 </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="58"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">59 &middot; Fuentes</p>
+              <h2>Fuentes (6/6)</h2>
+              <ul class="slide-list slide-references">
                 <li>
                   Z.ai. (s. f.-a). <em>GLM-5.3</em> [Modelo]. Hugging Face. Recuperado el 1 de diciembre de 2026, de
                   <a href="https://huggingface.co/zai-org/GLM-5.3"
@@ -5171,7 +5754,7 @@
             <path d="M15 5 L8 12 L15 19" />
           </svg>
         </button>
-        <span id="counter">01 / 52</span>
+        <span id="counter">01 / 59</span>
         <button type="button" id="next" class="solid" aria-label="Diapositiva siguiente" title="Diapositiva siguiente">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path d="M9 5 L16 12 L9 19" />
