@@ -70,27 +70,27 @@
     <div class="deck-app">
       <nav class="rail" aria-label="Módulos">
         <div class="rail-module" data-module="0">
-          <button class="rail-title" data-first="1">1. Motivación: de fases a bucles</button>
+          <button class="rail-title" data-first="1">1. Antes de la IA: el ciclo y sus roles</button>
           <div class="rail-dots" id="dots-0"></div>
         </div>
         <div class="rail-module" data-module="1">
-          <button class="rail-title" data-first="3">2. Perfiles en evolución</button>
+          <button class="rail-title" data-first="11">2. La IA reconfigura los roles</button>
           <div class="rail-dots" id="dots-1"></div>
         </div>
         <div class="rail-module" data-module="2">
-          <button class="rail-title" data-first="6">3. Chat vs Agente</button>
+          <button class="rail-title" data-first="13">3. Los agentes de código</button>
           <div class="rail-dots" id="dots-2"></div>
         </div>
         <div class="rail-module" data-module="3">
-          <button class="rail-title" data-first="8">4. Evidencia: qué dicen los datos</button>
+          <button class="rail-title" data-first="15">4. Evidencia: qué dicen los datos</button>
           <div class="rail-dots" id="dots-3"></div>
         </div>
         <div class="rail-module" data-module="4">
-          <button class="rail-title" data-first="12">5. La respuesta: ingeniería aplicada</button>
+          <button class="rail-title" data-first="19">5. La respuesta: ingeniería aplicada</button>
           <div class="rail-dots" id="dots-4"></div>
         </div>
         <div class="rail-module" data-module="5">
-          <button class="rail-title" data-first="25">6. <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></button>
+          <button class="rail-title" data-first="32">6. <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></button>
           <div class="rail-dots" id="dots-5"></div>
         </div>
       </nav>
@@ -155,8 +155,6 @@
             </div>
           </article>
 
-          <!-- M0: 1. Motivación: de fases a bucles -->
-
           <article
             class="slide"
             data-index="1"
@@ -164,8 +162,8 @@
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">2 &middot; Motivaci&oacute;n</p>
-              <h2>El ciclo de vida tradicional: fases y handoffs</h2>
+              <p class="slide-kicker">2 &middot; Antes de la IA</p>
+              <h2>Antes de la IA: un ciclo de fases unidas por handoffs</h2>
               <ul class="slide-list">
                 <li>
                   <strong>Fases secuenciales:</strong> requisitos, diseño,
@@ -174,15 +172,20 @@
                 </li>
                 <li>
                   <strong>Tres estrategias dominantes:</strong> cascada, iterativo/ágil y <abbr title="Development + Operations (desarrollo y operaciones)">Development + Operations (DevOps)</abbr> con <abbr title="Continuous Integration / Continuous Delivery (integración continua y entrega continua)">Continuous Integration / Continuous Delivery (CI-CD)</abbr>.
+                  Royce, a quien se atribuye la cascada, ya advertía que hacerla
+                  en una sola pasada «invites failure» <cite>(Royce, 1970)</cite>.
                 </li>
                 <li>
                   <strong>Cada frontera es un handoff humano:</strong> un
-                  documento, una reunión y una espera entre fases.
+                  documento, una reunión y una espera. Depender de un comité
+                  externo de cambios hacía 2,6 veces más probable estar entre
+                  los equipos de bajo desempeño <cite>(Forsgren et al., 2019)</cite>.
                 </li>
                 <li>
-                  <strong>El costo de corregir crece con la fase:</strong> cuanto más tarde se
-                  detecta un error de requisitos, más caro resulta
-                  corregirlo.
+                  <strong>Corregir tarde no siempre cuesta más:</strong> Bossavit
+                  no halló un estudio publicado tras el famoso «100 veces más
+                  caro» <cite>(Bossavit, 2017)</cite>, y un estudio de 171 proyectos no halló ese efecto
+                  <cite>(Menzies et al., 2017)</cite>.
                 </li>
                 <li>
                   <strong>Feedback lento:</strong> el ciclo de aprendizaje se
@@ -296,7 +299,7 @@
                 <rect x="348" y="294" width="156" height="30" rx="8" fill="#EDF1F7" stroke="#7189B8" stroke-width="1.2" />
                 <text x="426" y="313" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11">DevOps · CI-CD</text>
 
-                <text x="260" y="344" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">Cada frontera = handoff humano · corregir tarde cuesta más</text>
+                <text x="260" y="344" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">Cada frontera = un handoff humano entre roles</text>
               </svg>
             </figure>
           </article>
@@ -305,10 +308,825 @@
             class="slide"
             data-index="2"
             data-module="0"
+            data-tone="cyan"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">3 &middot; Antes de la IA</p>
+              <h2>Producto: <abbr title="Product Owner (dueño del producto)">Product Owner (PO)</abbr>, <abbr title="Product Manager (gerente de producto)">PM</abbr> y analista de negocio</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Product Owner:</strong> responde por maximizar el
+                  valor del producto; define el objetivo y ordena el backlog
+                  <cite>(Schwaber &amp; Sutherland, 2020)</cite>.
+                </li>
+                <li>
+                  <strong>Analista de negocio:</strong> traduce la necesidad
+                  del negocio en requisitos, historias y criterios de
+                  aceptación. Los requisitos no son una fase inicial, sino un
+                  proceso que se refina durante toda la vida del software
+                  <cite>(Washizaki, 2024)</cite>.
+                </li>
+                <li>
+                  <strong>Entregables:</strong> visión del producto, backlog
+                  ordenado, historias con criterios de aceptación y
+                  especificación de requisitos.
+                </li>
+                <li>
+                  <strong>Un trabajo concentrado:</strong> los desarrolladores
+                  dedicaban apenas el 4 % del día, unos 20 minutos, a requisitos
+                  <cite>(Meyer et al., 2021)</cite>. Depurar la idea recaía sobre todo en producto.
+                </li>
+                <li>
+                  <strong>Su handoff:</strong> recibe del cliente y entrega
+                  historias al equipo. Lo que se entiende mal aquí se descubre
+                  después, ya en código.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Diagrama del rol de producto antes de la IA: la necesidad del negocio pasa por el analista, que la convierte en requisitos, y por el Product Owner, que ordena el backlog y entrega historias al equipo de desarrollo, con un bucle de refinamiento"
+              >
+                <defs>
+                  <marker id="prd-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M0 0 L10 5 L0 10 z" fill="#4E93B0" />
+                  </marker>
+                </defs>
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">DE LA NECESIDAD A LA HISTORIA</text>
+
+                <rect x="20" y="40" width="140" height="64" rx="10" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.5" />
+                <text x="90" y="66" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Negocio</text>
+                <text x="90" y="84" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">necesidad, problema</text>
+
+                <rect x="190" y="40" width="140" height="64" rx="10" fill="#EDF1F7" stroke="#4E93B0" stroke-width="1.5" />
+                <text x="260" y="66" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Analista</text>
+                <text x="260" y="84" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">requisitos y criterios</text>
+
+                <rect x="360" y="40" width="140" height="64" rx="10" fill="#EDF1F7" stroke="#4E93B0" stroke-width="1.5" />
+                <text x="430" y="66" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Product Owner</text>
+                <text x="430" y="84" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">valor y prioridad</text>
+
+                <path d="M160 72 H186" stroke="#4E93B0" stroke-width="1.5" marker-end="url(#prd-ar)" />
+                <path d="M330 72 H356" stroke="#4E93B0" stroke-width="1.5" marker-end="url(#prd-ar)" />
+
+                <path d="M430 104 V140" stroke="#4E93B0" stroke-width="1.5" marker-end="url(#prd-ar)" />
+                <rect x="300" y="144" width="200" height="96" rx="10" fill="#FFFFFF" stroke="#7189B8" stroke-width="1.5" />
+                <text x="400" y="166" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">BACKLOG ORDENADO</text>
+                <rect x="316" y="176" width="168" height="16" rx="4" fill="#F7F5FA" stroke="#7189B8" stroke-width="1" />
+                <text x="324" y="188" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9">1 · historia + criterios</text>
+                <rect x="316" y="196" width="168" height="16" rx="4" fill="#F7F5FA" stroke="#7189B8" stroke-width="1" />
+                <text x="324" y="208" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9">2 · historia + criterios</text>
+                <rect x="316" y="216" width="168" height="16" rx="4" fill="#F7F5FA" stroke="#7189B8" stroke-width="1" />
+                <text x="324" y="228" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9">3 · …</text>
+
+                <path d="M300 192 H196" stroke="#4E93B0" stroke-width="1.5" marker-end="url(#prd-ar)" />
+                <rect x="20" y="160" width="172" height="64" rx="10" fill="#E4EFD3" stroke="#66862E" stroke-width="1.5" />
+                <text x="106" y="186" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Equipo de desarrollo</text>
+                <text x="106" y="204" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">construye el incremento</text>
+
+                <path d="M106 160 C106 132 230 132 252 108" stroke="#A8781A" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#prd-ar)" />
+                <text x="180" y="153" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="9.5">refinamiento</text>
+
+                <line x1="20" y1="262" x2="500" y2="262" stroke="#B8C2D0" stroke-width="1" />
+                <text x="20" y="284" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">JORNADA DEL DESARROLLADOR EN REQUISITOS</text>
+                <rect x="20" y="294" width="480" height="18" rx="4" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1" />
+                <rect x="20" y="294" width="19" height="18" rx="4" fill="#4E93B0" />
+                <text x="48" y="307" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="600">4 % · unos 20 minutos al día</text>
+                <text x="260" y="340" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">Depurar la idea recaía sobre todo en producto</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="3"
+            data-module="0"
+            data-tone="magenta"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">4 &middot; Antes de la IA</p>
+              <h2>Diseño <abbr title="User Experience / User Interface (experiencia e interfaz de usuario)">UX/UI</abbr>: diseñar para las personas, no para el sistema</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Misión:</strong> que el producto sea útil y usable.
+                  La norma ISO 9241-210 fija el diseño centrado en las personas
+                  a lo largo de todo el ciclo de vida <cite>(International Organization for Standardization, 2019)</cite>.
+                </li>
+                <li>
+                  <strong>Cuatro actividades:</strong> entender el contexto de
+                  uso, especificar los requisitos de usuario, producir
+                  soluciones de diseño y evaluarlas con usuarios
+                  <cite>(International Organization for Standardization, 2019)</cite>.
+                </li>
+                <li>
+                  <strong>Entregables:</strong> investigación con usuarios,
+                  flujos, wireframes, prototipos, sistema de diseño y la
+                  maqueta final.
+                </li>
+                <li>
+                  <strong>Su handoff:</strong> recibe requisitos de producto y
+                  entrega la maqueta a front-end, que la traduce a código. Cada
+                  diferencia entre ambos vuelve como corrección.
+                </li>
+                <li>
+                  <strong>Un oficio propio:</strong> en EE. UU. había 132.700
+                  diseñadores web y de interfaz digital en 2025
+                  <cite>(Bureau of Labor Statistics, 2026d)</cite>.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Ciclo de diseño centrado en las personas de la norma ISO 9241-210: entender el contexto de uso, especificar requisitos de usuario, producir soluciones de diseño y evaluarlas, con iteración; al final la maqueta pasa a front-end"
+              >
+                <defs>
+                  <marker id="ux-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M0 0 L10 5 L0 10 z" fill="#D45FAE" />
+                  </marker>
+                </defs>
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">ISO 9241-210 · DISEÑO CENTRADO EN LAS PERSONAS</text>
+
+                <rect x="170" y="36" width="180" height="50" rx="10" fill="#F4F7FA" stroke="#D45FAE" stroke-width="1.5" />
+                <text x="260" y="57" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">1 · Entender</text>
+                <text x="260" y="74" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">el contexto de uso</text>
+
+                <rect x="330" y="118" width="180" height="50" rx="10" fill="#F4F7FA" stroke="#D45FAE" stroke-width="1.5" />
+                <text x="420" y="139" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">2 · Especificar</text>
+                <text x="420" y="156" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">requisitos de usuario</text>
+
+                <rect x="170" y="200" width="180" height="50" rx="10" fill="#F4F7FA" stroke="#D45FAE" stroke-width="1.5" />
+                <text x="260" y="221" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">3 · Diseñar</text>
+                <text x="260" y="238" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">soluciones y prototipos</text>
+
+                <rect x="10" y="118" width="180" height="50" rx="10" fill="#F4F7FA" stroke="#D45FAE" stroke-width="1.5" />
+                <text x="100" y="139" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">4 · Evaluar</text>
+                <text x="100" y="156" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">con usuarios reales</text>
+
+                <path d="M350 70 C392 78 412 94 416 114" stroke="#D45FAE" stroke-width="1.4" marker-end="url(#ux-ar)" />
+                <path d="M416 168 C412 190 392 210 354 220" stroke="#D45FAE" stroke-width="1.4" marker-end="url(#ux-ar)" />
+                <path d="M170 220 C128 210 108 190 104 172" stroke="#D45FAE" stroke-width="1.4" marker-end="url(#ux-ar)" />
+                <path d="M104 118 C108 94 128 78 166 70" stroke="#D45FAE" stroke-width="1.4" marker-end="url(#ux-ar)" />
+                <text x="260" y="148" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">se itera hasta</text>
+                <text x="260" y="162" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">cumplir los requisitos</text>
+
+                <line x1="20" y1="272" x2="500" y2="272" stroke="#B8C2D0" stroke-width="1" />
+                <rect x="40" y="288" width="150" height="34" rx="8" fill="#FFFFFF" stroke="#D45FAE" stroke-width="1.5" />
+                <text x="115" y="310" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Maqueta final</text>
+                <path d="M190 305 H322" stroke="#4E93B0" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ux-ar)" />
+                <text x="256" y="298" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">handoff</text>
+                <rect x="330" y="288" width="150" height="34" rx="8" fill="#EDF1F7" stroke="#4E93B0" stroke-width="1.5" />
+                <text x="405" y="310" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Front-end</text>
+                <text x="260" y="348" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">La traducción de diseño a código era manual</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="4"
+            data-module="0"
+            data-tone="purple"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">5 &middot; Antes de la IA</p>
+              <h2>Arquitecto de software: las decisiones que cuestan cambiar</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Qué es la arquitectura:</strong> los conceptos y
+                  principios fundamentales que gobiernan cómo se construye y
+                  evoluciona un sistema <cite>(International Organization for Standardization, 2022)</cite>.
+                </li>
+                <li>
+                  <strong>Qué hace el arquitecto:</strong> concebir la
+                  arquitectura, documentarla, comunicarla, velar por que se
+                  implemente como se diseñó y mejorarla durante todo el ciclo
+                  <cite>(International Organization for Standardization, 2022)</cite>.
+                </li>
+                <li>
+                  <strong>Entregables:</strong> descripción de arquitectura con
+                  vistas, decisiones registradas y evaluación de compromisos,
+                  por ejemplo con
+                  <abbr title="Architecture Tradeoff Analysis Method (método de análisis de compromisos de arquitectura)">ATAM</abbr>
+                  <cite>(Washizaki, 2024)</cite>.
+                </li>
+                <li>
+                  <strong>Su handoff:</strong> convierte requisitos de calidad
+                  en estructura y restricciones que desarrollo debe respetar.
+                </li>
+                <li>
+                  <strong>Ley de Conway:</strong> los sistemas tienden a copiar
+                  la estructura de comunicación de la organización que los
+                  diseña <cite>(Conway, 1968)</cite>.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Cadena de la norma ISO/IEC/IEEE 42010: partes interesadas, sus intereses, los puntos de vista que los atienden, las vistas y la descripción de arquitectura; debajo, los requisitos de calidad que el arquitecto convierte en restricciones para desarrollo"
+              >
+                <defs>
+                  <marker id="arq-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M0 0 L10 5 L0 10 z" fill="#7189B8" />
+                  </marker>
+                </defs>
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">ISO/IEC/IEEE 42010 · DESCRIBIR UNA ARQUITECTURA</text>
+
+                <rect x="20" y="36" width="220" height="40" rx="9" fill="#F7F5FA" stroke="#7189B8" stroke-width="1.5" />
+                <text x="130" y="61" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Partes interesadas</text>
+                <rect x="280" y="36" width="220" height="40" rx="9" fill="#F7F5FA" stroke="#7189B8" stroke-width="1.5" />
+                <text x="390" y="61" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Sus intereses (concerns)</text>
+                <path d="M240 56 H276" stroke="#7189B8" stroke-width="1.5" marker-end="url(#arq-ar)" />
+
+                <path d="M390 76 V100" stroke="#7189B8" stroke-width="1.5" marker-end="url(#arq-ar)" />
+                <rect x="280" y="104" width="220" height="40" rx="9" fill="#F7F5FA" stroke="#7189B8" stroke-width="1.5" />
+                <text x="390" y="129" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Puntos de vista</text>
+                <path d="M280 124 H244" stroke="#7189B8" stroke-width="1.5" marker-end="url(#arq-ar)" />
+                <rect x="20" y="104" width="220" height="40" rx="9" fill="#F7F5FA" stroke="#7189B8" stroke-width="1.5" />
+                <text x="130" y="129" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Vistas del sistema</text>
+
+                <path d="M130 144 V168" stroke="#7189B8" stroke-width="1.5" marker-end="url(#arq-ar)" />
+                <rect x="20" y="172" width="480" height="46" rx="10" fill="#EDF1F7" stroke="#7189B8" stroke-width="1.8" />
+                <text x="260" y="192" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Descripción de arquitectura</text>
+                <text x="260" y="209" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">el producto tangible: vistas, decisiones y su justificación</text>
+
+                <line x1="20" y1="240" x2="500" y2="240" stroke="#B8C2D0" stroke-width="1" />
+                <text x="20" y="262" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">REQUISITOS DE CALIDAD → RESTRICCIONES</text>
+                <rect x="20" y="274" width="110" height="28" rx="7" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1" />
+                <text x="75" y="292" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">rendimiento</text>
+                <rect x="142" y="274" width="110" height="28" rx="7" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1" />
+                <text x="197" y="292" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">seguridad</text>
+                <rect x="264" y="274" width="110" height="28" rx="7" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1" />
+                <text x="319" y="292" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">disponibilidad</text>
+                <rect x="386" y="274" width="114" height="28" rx="7" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1" />
+                <text x="443" y="292" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">mantenibilidad</text>
+                <text x="260" y="336" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">Decidir la estructura y saber qué NO construir</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="5"
+            data-module="0"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">6 &middot; Antes de la IA</p>
+              <h2>Desarrollador: back-end, front-end, full stack y móvil</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Back-end:</strong> <abbr title="Application Programming Interface (interfaz de programación de aplicaciones)">APIs</abbr>, lógica de negocio, modelo de datos e
+                  integraciones. Manda en el servidor.
+                </li>
+                <li>
+                  <strong>Front-end y móvil:</strong> interfaz, estado,
+                  accesibilidad y rendimiento en el navegador o el teléfono.
+                </li>
+                <li>
+                  <strong>Full stack:</strong> cruza ambas puntas. En 2022 fue
+                  la autodefinición más común, 46,8 %, frente a 43,4 %
+                  back-end y 26,0 % front-end, con respuesta múltiple
+                  <cite>(Stack Overflow, 2022)</cite>.
+                </li>
+                <li>
+                  <strong>Entregables:</strong> código, pruebas unitarias,
+                  revisiones y documentación técnica. En Scrum, todo el equipo
+                  responde por cumplir la Definition of Done
+                  <cite>(Schwaber &amp; Sutherland, 2020)</cite>.
+                </li>
+                <li>
+                  <strong>Programar era la minoría del día:</strong> leer y
+                  escribir código ocupaba un 15 % de la jornada en Microsoft, tanto como las reuniones
+                  <cite>(Meyer et al., 2021)</cite>; entender código ajeno se llevaba
+                  cerca del 58 % en otro estudio <cite>(Xia et al., 2018)</cite>.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Barras con la jornada media en 5.928 respuestas de desarrolladores de Microsoft: programar (leer o escribir código) 15 %, reuniones 15 %, corregir errores 14 %, correo 10 %, pruebas 8 %, revisar código 5 %, requisitos 4 % y documentación 2 %"
+              >
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">EN QUÉ SE IBA LA JORNADA (MICROSOFT)</text>
+                <text x="260" y="36" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">5.928 respuestas · % de una jornada de 9,1 horas</text>
+
+                <text x="150" y="66" text-anchor="end" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Programar</text>
+                <rect x="160" y="54" width="225" height="16" rx="4" fill="#4E93B0" />
+                <text x="393" y="66" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">15 %</text>
+
+                <text x="150" y="94" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Reuniones</text>
+                <rect x="160" y="82" width="225" height="16" rx="4" fill="#B8C2D0" />
+                <text x="393" y="94" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">15 %</text>
+
+                <text x="150" y="122" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Corregir errores</text>
+                <rect x="160" y="110" width="210" height="16" rx="4" fill="#B8C2D0" />
+                <text x="378" y="122" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">14 %</text>
+
+                <text x="150" y="150" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Correo</text>
+                <rect x="160" y="138" width="150" height="16" rx="4" fill="#B8C2D0" />
+                <text x="318" y="150" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">10 %</text>
+
+                <text x="150" y="178" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Pruebas</text>
+                <rect x="160" y="166" width="120" height="16" rx="4" fill="#B8C2D0" />
+                <text x="288" y="178" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">8 %</text>
+
+                <text x="150" y="206" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Revisar código</text>
+                <rect x="160" y="194" width="75" height="16" rx="4" fill="#B8C2D0" />
+                <text x="243" y="206" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">5 %</text>
+
+                <text x="150" y="234" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Requisitos</text>
+                <rect x="160" y="222" width="60" height="16" rx="4" fill="#B8C2D0" />
+                <text x="228" y="234" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">4 %</text>
+
+                <text x="150" y="262" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Documentación</text>
+                <rect x="160" y="250" width="30" height="16" rx="4" fill="#B8C2D0" />
+                <text x="198" y="262" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">2 %</text>
+
+                <text x="160" y="290" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">El resto: tareas administrativas, ayudar a otros, pausas…</text>
+                <line x1="20" y1="306" x2="500" y2="306" stroke="#B8C2D0" stroke-width="1" />
+                <text x="260" y="330" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Programar era menos de una sexta parte del trabajo</text>
+                <text x="260" y="348" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">El resto: entender, coordinar y verificar</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="6"
+            data-module="0"
             data-tone="green"
           >
             <div class="slide-content">
-              <p class="slide-kicker">3 &middot; Motivaci&oacute;n</p>
+              <p class="slide-kicker">7 &middot; Antes de la IA</p>
+              <h2>Datos: <abbr title="Database Administrator (administrador de bases de datos)">DBA</abbr>, arquitecto e ingeniero de datos</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong><abbr title="Database Administrator (administrador de bases de datos)">DBA</abbr>:</strong> crea u organiza sistemas para
+                  guardar y proteger datos: diseña bases, respalda y restaura,
+                  modifica estructuras y gestiona permisos
+                  <cite>(Bureau of Labor Statistics, 2026a)</cite>.
+                </li>
+                <li>
+                  <strong>Arquitecto e ingeniero de datos:</strong> modelan la
+                  información y construyen los flujos que la mueven entre
+                  sistemas. El data engineer nació en la práctica: aún no tiene
+                  ocupación propia en las estadísticas de EE. UU.
+                  <cite>(Bureau of Labor Statistics, 2026a)</cite>.
+                </li>
+                <li>
+                  <strong>Entregables:</strong> modelo de datos, esquemas y
+                  migraciones, políticas de respaldo y de acceso, y flujos de
+                  extracción y carga (<abbr title="Extract, Transform, Load (extraer, transformar y cargar)">ETL</abbr>).
+                </li>
+                <li>
+                  <strong>Su handoff:</strong> cada cambio de esquema solía
+                  pasar por una solicitud al <abbr title="Database Administrator (administrador de bases de datos)">DBA</abbr> antes de llegar a
+                  producción, un punto de espera más en la cadena.
+                </li>
+                <li>
+                  <strong>Un rol estable:</strong> en 2025 había 75.000
+                  <abbr title="Database Administrator (administrador de bases de datos)">DBA</abbr> y 69.500 arquitectos de bases de datos en EE. UU. A
+                  2035, los <abbr title="Database Administrator (administrador de bases de datos)">DBA</abbr> no crecerían y los arquitectos, un 9 %
+                  <cite>(Bureau of Labor Statistics, 2026a)</cite>.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Diagrama del flujo de un cambio de esquema antes de la IA: el desarrollador pide el cambio, el DBA lo revisa y escribe la migración, y solo entonces llega a producción; a la derecha, las responsabilidades del DBA: diseño, respaldo, permisos y rendimiento"
+              >
+                <defs>
+                  <marker id="dat-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M0 0 L10 5 L0 10 z" fill="#66862E" />
+                  </marker>
+                </defs>
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">UN CAMBIO DE ESQUEMA, ANTES DE LA IA</text>
+
+                <rect x="20" y="40" width="140" height="54" rx="10" fill="#EDF1F7" stroke="#4E93B0" stroke-width="1.5" />
+                <text x="90" y="63" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Desarrollador</text>
+                <text x="90" y="80" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">necesita una columna</text>
+                <path d="M160 67 H186" stroke="#66862E" stroke-width="1.5" marker-end="url(#dat-ar)" />
+                <rect x="190" y="40" width="140" height="54" rx="10" fill="#E4EFD3" stroke="#66862E" stroke-width="1.5" />
+                <text x="260" y="63" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Solicitud al DBA</text>
+                <text x="260" y="80" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">revisión y migración</text>
+                <path d="M330 67 H356" stroke="#66862E" stroke-width="1.5" marker-end="url(#dat-ar)" />
+                <rect x="360" y="40" width="140" height="54" rx="10" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.5" />
+                <text x="430" y="63" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Producción</text>
+                <text x="430" y="80" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">ventana de cambios</text>
+                <text x="260" y="114" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="10">cada flecha es una espera</text>
+
+                <line x1="20" y1="132" x2="500" y2="132" stroke="#B8C2D0" stroke-width="1" />
+                <text x="20" y="154" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">QUÉ CUIDABA EL ROL DE DATOS</text>
+
+                <rect x="20" y="166" width="230" height="52" rx="9" fill="#F4F7FA" stroke="#66862E" stroke-width="1.3" />
+                <text x="135" y="188" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Diseño y modelo</text>
+                <text x="135" y="205" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">esquemas, índices, migraciones</text>
+                <rect x="270" y="166" width="230" height="52" rx="9" fill="#F4F7FA" stroke="#66862E" stroke-width="1.3" />
+                <text x="385" y="188" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Respaldo y recuperación</text>
+                <text x="385" y="205" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">copias, restauración, continuidad</text>
+                <rect x="20" y="230" width="230" height="52" rx="9" fill="#F4F7FA" stroke="#66862E" stroke-width="1.3" />
+                <text x="135" y="252" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Acceso y permisos</text>
+                <text x="135" y="269" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">quién lee y quién escribe</text>
+                <rect x="270" y="230" width="230" height="52" rx="9" fill="#F4F7FA" stroke="#66862E" stroke-width="1.3" />
+                <text x="385" y="252" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Flujos de datos</text>
+                <text x="385" y="269" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">ETL entre sistemas</text>
+                <text x="260" y="320" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">Los datos sobreviven al código: un error aquí</text>
+                <text x="260" y="336" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">no se arregla con un nuevo despliegue</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="7"
+            data-module="0"
+            data-tone="orange"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">8 &middot; Antes de la IA</p>
+              <h2><abbr title="Quality Assurance (aseguramiento de la calidad)">QA</abbr> y tester: encontrar el defecto antes que el usuario</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Misión:</strong> identificar problemas y reportar
+                  defectos con planes de prueba y pruebas manuales,
+                  automatizadas y exploratorias <cite>(Bureau of Labor Statistics, 2026c)</cite>.
+                </li>
+                <li>
+                  <strong>Dos roles:</strong> la gestión de pruebas planifica,
+                  monitorea y controla; el testing analiza, diseña, implementa y
+                  ejecuta las pruebas <cite>(International Software Testing Qualifications Board, 2024)</cite>.
+                </li>
+                <li>
+                  <strong>Entregables:</strong> plan y casos de prueba, matriz
+                  de trazabilidad con los requisitos, reportes de defectos e
+                  informe de cierre.
+                </li>
+                <li>
+                  <strong>El costo de la independencia:</strong> el propio
+                  <abbr title="International Software Testing Qualifications Board (junta internacional de certificación en pruebas de software)">ISTQB</abbr> advierte que el tester independiente puede verse como un
+                  cuello de botella y cargar con la culpa de los retrasos
+                  <cite>(International Software Testing Qualifications Board, 2024)</cite>.
+                </li>
+                <li>
+                  <strong>Proporciones muy distintas:</strong> en Microsoft
+                  había cerca de un tester por desarrollador; Google asignaba
+                  uno a muchos más <cite class="cite-multi"><span>(Page, 2008;</span> <span>Whittaker, 2008)</span></cite>.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Diagrama del flujo de pruebas antes de la IA: desarrollo entrega una versión a QA por encima de un muro; QA es un embudo por el que pasan todas las versiones antes de liberarse, y los defectos vuelven a desarrollo"
+              >
+                <defs>
+                  <marker id="qa-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M0 0 L10 5 L0 10 z" fill="#A8781A" />
+                  </marker>
+                  <marker id="qa-back" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M0 0 L10 5 L0 10 z" fill="#C55A7B" />
+                  </marker>
+                </defs>
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">LA PRUEBA COMO FASE APARTE</text>
+
+                <rect x="16" y="70" width="120" height="64" rx="10" fill="#EDF1F7" stroke="#4E93B0" stroke-width="1.5" />
+                <text x="76" y="97" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Desarrollo</text>
+                <text x="76" y="114" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">termina la versión</text>
+
+                <rect x="156" y="44" width="10" height="116" rx="2" fill="#B8C2D0" />
+                <text x="161" y="38" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">muro</text>
+                <path d="M136 92 C150 70 172 70 190 92" stroke="#A8781A" stroke-width="1.5" marker-end="url(#qa-ar)" />
+
+                <path d="M188 50 L344 50 L298 104 L298 142 L234 142 L234 104 Z" fill="#F7E9CC" stroke="#A8781A" stroke-width="1.5" />
+                <text x="266" y="72" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">QA</text>
+                <text x="266" y="86" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">plan · casos</text>
+                <text x="266" y="162" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="9.5">cuello de botella</text>
+
+                <path d="M298 122 H372" stroke="#A8781A" stroke-width="1.5" marker-end="url(#qa-ar)" />
+                <rect x="376" y="90" width="128" height="64" rx="10" fill="#E4EFD3" stroke="#66862E" stroke-width="1.5" />
+                <text x="440" y="117" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Liberación</text>
+                <text x="440" y="134" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">si pasa la prueba</text>
+
+                <path d="M234 136 C196 204 118 200 80 140" stroke="#C55A7B" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#qa-back)" />
+                <text x="150" y="216" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="10">defectos de vuelta</text>
+
+                <line x1="16" y1="230" x2="504" y2="230" stroke="#B8C2D0" stroke-width="1" />
+                <text x="16" y="252" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">TESTERS POR DESARROLLADOR</text>
+                <text x="16" y="282" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Microsoft</text>
+                <circle cx="140" cy="278" r="9" fill="#4E93B0" />
+                <circle cx="166" cy="278" r="9" fill="#A8781A" />
+                <text x="190" y="282" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">≈ 1 : 1</text>
+                <text x="16" y="316" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Google</text>
+                <circle cx="140" cy="312" r="9" fill="#4E93B0" />
+                <circle cx="166" cy="312" r="9" fill="#4E93B0" />
+                <circle cx="192" cy="312" r="9" fill="#4E93B0" />
+                <circle cx="218" cy="312" r="9" fill="#4E93B0" />
+                <circle cx="244" cy="312" r="9" fill="#4E93B0" />
+                <circle cx="270" cy="312" r="9" fill="#A8781A" />
+                <text x="294" y="316" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">muchos desarrolladores por tester</text>
+                <text x="260" y="348" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">La calidad se verificaba al final, en otra mesa</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="8"
+            data-module="0"
+            data-tone="red"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">9 &middot; Antes de la IA</p>
+              <h2>Seguridad: de la última compuerta a cada fase</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Misión:</strong> planear y ejecutar las medidas que
+                  protegen sistemas y datos, y buscar vulnerabilidades antes
+                  que un atacante <cite>(Bureau of Labor Statistics, 2026b)</cite>.
+                </li>
+                <li>
+                  <strong>La última compuerta:</strong> la revisión de
+                  seguridad solía llegar justo antes de liberar. La guía
+                  <abbr title="Software Engineering Body of Knowledge (cuerpo de conocimiento de la ingeniería de software)">SWEBOK</abbr> pide lo contrario: que no sea «an afterthought later in
+                  production» <cite>(Washizaki, 2024)</cite>.
+                </li>
+                <li>
+                  <strong>Pocos ciclos la incluían:</strong> el
+                  <abbr title="National Institute of Standards and Technology (Instituto Nacional de Estándares y Tecnología de EE. UU.)">NIST</abbr> reconoce que pocos modelos de ciclo de vida tratan la
+                  seguridad en detalle, y propone prácticas para cada fase en
+                  su marco <abbr title="Secure Software Development Framework (marco de desarrollo de software seguro)">SSDF</abbr> <cite>(Souppaya et al., 2022)</cite>.
+                </li>
+                <li>
+                  <strong>Entregables:</strong> modelo de amenazas, revisión
+                  de arquitectura y de código, pruebas de penetración y gestión
+                  de vulnerabilidades.
+                </li>
+                <li>
+                  <strong>Un rol escaso:</strong> 192.900 analistas de
+                  seguridad en EE. UU. en 2025, con un 21 % de crecimiento
+                  proyectado a 2035 <cite>(Bureau of Labor Statistics, 2026b)</cite>.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Dos tuberías de entrega comparadas: arriba, la seguridad como una sola compuerta al final, antes de producción; abajo, la seguridad desde el inicio, con un control en cada fase: requisitos, diseño, código, pruebas y despliegue"
+              >
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">DÓNDE ENTRA LA SEGURIDAD</text>
+
+                <text x="20" y="48" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="600" letter-spacing="1">ANTES · LA ÚLTIMA COMPUERTA</text>
+                <rect x="20" y="60" width="66" height="36" rx="7" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.2" />
+                <text x="53" y="82" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">Requisitos</text>
+                <rect x="94" y="60" width="66" height="36" rx="7" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.2" />
+                <text x="127" y="82" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">Diseño</text>
+                <rect x="168" y="60" width="66" height="36" rx="7" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.2" />
+                <text x="201" y="82" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">Código</text>
+                <rect x="242" y="60" width="66" height="36" rx="7" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.2" />
+                <text x="275" y="82" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">Pruebas</text>
+                <rect x="320" y="54" width="92" height="48" rx="8" fill="#FFFFFF" stroke="#C55A7B" stroke-width="2" />
+                <text x="366" y="76" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">Revisión de</text>
+                <text x="366" y="90" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">seguridad</text>
+                <rect x="424" y="60" width="76" height="36" rx="7" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.2" />
+                <text x="462" y="82" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">Producción</text>
+                <text x="260" y="124" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">Lo que se encuentra aquí obliga a rehacer diseño y código</text>
+
+                <line x1="20" y1="146" x2="500" y2="146" stroke="#B8C2D0" stroke-width="1" />
+
+                <text x="20" y="176" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="10" font-weight="600" letter-spacing="1">LO QUE PIDEN SWEBOK Y EL SSDF · EN CADA FASE</text>
+                <rect x="20" y="190" width="88" height="36" rx="7" fill="#F4F7FA" stroke="#66862E" stroke-width="1.2" />
+                <text x="64" y="212" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">Requisitos</text>
+                <rect x="118" y="190" width="88" height="36" rx="7" fill="#F4F7FA" stroke="#66862E" stroke-width="1.2" />
+                <text x="162" y="212" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">Diseño</text>
+                <rect x="216" y="190" width="88" height="36" rx="7" fill="#F4F7FA" stroke="#66862E" stroke-width="1.2" />
+                <text x="260" y="212" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">Código</text>
+                <rect x="314" y="190" width="88" height="36" rx="7" fill="#F4F7FA" stroke="#66862E" stroke-width="1.2" />
+                <text x="358" y="212" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">Pruebas</text>
+                <rect x="412" y="190" width="88" height="36" rx="7" fill="#F4F7FA" stroke="#66862E" stroke-width="1.2" />
+                <text x="456" y="212" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">Despliegue</text>
+                <text x="64" y="246" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="9">amenazas</text>
+                <text x="162" y="246" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="9">revisión</text>
+                <text x="260" y="246" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="9">análisis estático</text>
+                <text x="358" y="246" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="9">pentest</text>
+                <text x="456" y="246" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="9">vulnerabilidades</text>
+
+                <line x1="20" y1="270" x2="500" y2="270" stroke="#B8C2D0" stroke-width="1" />
+                <text x="260" y="300" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">La norma ya pedía seguridad en cada fase;</text>
+                <text x="260" y="318" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">la práctica la dejaba para el final</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="9"
+            data-module="0"
+            data-tone="cyan"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">10 &middot; Antes de la IA</p>
+              <h2>DevOps, <abbr title="Site Reliability Engineering (ingeniería de confiabilidad del sitio)">SRE</abbr> y plataforma: de operar servidores a operar como ingeniería</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Antes, dos mundos:</strong> desarrollo quería cambiar
+                  rápido y operaciones quería estabilidad, con metas
+                  «fundamentally in tension» <cite>(Beyer et al., 2016)</cite>.
+                </li>
+                <li>
+                  <strong>DevOps:</strong> junta a quienes construyen y a
+                  quienes operan, con integración y entrega continuas, en vez de
+                  pasarse el software por encima del muro <cite>(Washizaki, 2024)</cite>.
+                </li>
+                <li>
+                  <strong><abbr title="Site Reliability Engineering (ingeniería de confiabilidad del sitio)">SRE</abbr>:</strong> trata la operación como ingeniería, con un tope del
+                  50 % de trabajo operativo y un presupuesto de error igual a
+                  uno menos la meta de disponibilidad <cite>(Beyer et al., 2016)</cite>.
+                </li>
+                <li>
+                  <strong>Plataforma:</strong> un equipo que ofrece a los demás
+                  un producto interno que acelera su entrega
+                  <cite>(Skelton &amp; Pais, 2019)</cite>.
+                </li>
+                <li>
+                  <strong>La brecha medida:</strong> los equipos de élite
+                  desplegaban 208 veces más seguido y se recuperaban 2.604 veces
+                  más rápido que los de bajo desempeño <cite>(Forsgren et al., 2019)</cite>.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Línea de tiempo de la operación del software en tres etapas: administración de sistemas con tickets y un muro entre desarrollo y operaciones; DevOps con integración y entrega continuas; y SRE con plataforma interna como producto. Debajo, la brecha medida por DORA en 2019 entre equipos de élite y de bajo desempeño"
+              >
+                <defs>
+                  <marker id="ops-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M0 0 L10 5 L0 10 z" fill="#4E8F82" />
+                  </marker>
+                </defs>
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">TRES FORMAS DE OPERAR</text>
+
+                <rect x="16" y="36" width="150" height="112" rx="10" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1.5" />
+                <text x="91" y="60" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Sysadmin</text>
+                <text x="91" y="82" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">desarrollo | ops</text>
+                <rect x="88" y="90" width="6" height="28" fill="#B8C2D0" />
+                <text x="91" y="136" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">tickets y ventanas</text>
+
+                <path d="M166 92 H182" stroke="#4E8F82" stroke-width="1.5" marker-end="url(#ops-ar)" />
+                <rect x="185" y="36" width="150" height="112" rx="10" fill="#F4F7FA" stroke="#4E8F82" stroke-width="1.5" />
+                <text x="260" y="60" text-anchor="middle" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">DevOps</text>
+                <text x="260" y="82" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">un solo equipo</text>
+                <text x="260" y="104" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">CI/CD</text>
+                <text x="260" y="136" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">automatizar la entrega</text>
+
+                <path d="M335 92 H351" stroke="#4E8F82" stroke-width="1.5" marker-end="url(#ops-ar)" />
+                <rect x="354" y="36" width="150" height="112" rx="10" fill="#F4F7FA" stroke="#4E8F82" stroke-width="1.5" />
+                <text x="429" y="60" text-anchor="middle" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">SRE · plataforma</text>
+                <text x="429" y="82" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">presupuesto de error</text>
+                <text x="429" y="104" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">≤ 50 % de trabajo operativo</text>
+                <text x="429" y="136" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">plataforma como producto</text>
+
+                <line x1="16" y1="172" x2="504" y2="172" stroke="#B8C2D0" stroke-width="1" />
+                <text x="16" y="194" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">DORA 2019 · ÉLITE FRENTE A BAJO DESEMPEÑO</text>
+
+                <text x="16" y="228" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Frecuencia de despliegue</text>
+                <text x="504" y="228" text-anchor="end" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">208×</text>
+                <text x="16" y="256" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Tiempo de cambio a producción</text>
+                <text x="504" y="256" text-anchor="end" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">106×</text>
+                <text x="16" y="284" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Tiempo de recuperación</text>
+                <text x="504" y="284" text-anchor="end" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">2.604×</text>
+                <text x="16" y="312" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Tasa de fallos de cambio</text>
+                <text x="504" y="312" text-anchor="end" fill="#2E6B60" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">7×</text>
+                <text x="260" y="344" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">Bajo desempeño: desplegar entre una vez al mes y una cada seis meses</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="10"
+            data-module="0"
+            data-tone="yellow"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">11 &middot; Antes de la IA</p>
+              <h2>Liderazgo: tech lead, Scrum Master y gerentes</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>Scrum Master:</strong> responde por que Scrum
+                  funcione. El equipo es de 10 personas o menos, sin subequipos
+                  ni jerarquías internas <cite>(Schwaber &amp; Sutherland, 2020)</cite>.
+                </li>
+                <li>
+                  <strong>Gerente de proyecto:</strong> así llama el
+                  <abbr title="Bureau of Labor Statistics (Oficina de Estadísticas Laborales de EE. UU.)">BLS</abbr> al desarrollador que supervisa un proyecto desde la
+                  planeación hasta la implementación <cite>(Bureau of Labor Statistics, 2026c)</cite>.
+                </li>
+                <li>
+                  <strong>Tech lead y gerente de ingeniería:</strong> el
+                  primero cuida el criterio técnico del equipo; el segundo, a
+                  las personas y su crecimiento. Ninguno tiene una definición
+                  normativa: cada organización los define.
+                </li>
+                <li>
+                  <strong>Entregables:</strong> plan y cronograma, gestión de
+                  riesgos, ceremonias y métricas del equipo, estándares de
+                  código y decisiones técnicas.
+                </li>
+                <li>
+                  <strong>Coordinar cuesta:</strong> el esfuerzo de
+                  comunicación crece como n(n−1)/2: 45 pares con 10 personas y
+                  1.225 con 50. Por eso sumar gente a un proyecto retrasado lo
+                  retrasa más <cite>(Brooks, 1995)</cite>.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Matriz de quién decide qué en un equipo antes de la IA: el Product Owner decide el valor, el Scrum Master el proceso, el tech lead la técnica, el gerente de ingeniería las personas y el gerente de proyecto el plazo y el costo; debajo, los pares que coordinar crecen de 3 con 3 personas a 10 con 5, 45 con 10 y 1.225 con 50"
+              >
+                <text x="260" y="18" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">QUIÉN DECIDE QUÉ</text>
+
+                <rect x="16" y="34" width="488" height="32" rx="8" fill="#F7E9CC" stroke="#A8781A" stroke-width="1.3" />
+                <text x="30" y="55" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Valor</text>
+                <text x="490" y="55" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Product Owner</text>
+                <rect x="16" y="72" width="488" height="32" rx="8" fill="#F4F7FA" stroke="#A8781A" stroke-width="1.3" />
+                <text x="30" y="93" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Proceso</text>
+                <text x="490" y="93" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Scrum Master</text>
+                <rect x="16" y="110" width="488" height="32" rx="8" fill="#F7E9CC" stroke="#A8781A" stroke-width="1.3" />
+                <text x="30" y="131" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Técnica</text>
+                <text x="490" y="131" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Tech lead</text>
+                <rect x="16" y="148" width="488" height="32" rx="8" fill="#F4F7FA" stroke="#A8781A" stroke-width="1.3" />
+                <text x="30" y="169" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Personas</text>
+                <text x="490" y="169" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Gerente de ingeniería</text>
+                <rect x="16" y="186" width="488" height="32" rx="8" fill="#F7E9CC" stroke="#A8781A" stroke-width="1.3" />
+                <text x="30" y="207" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Plazo y costo</text>
+                <text x="490" y="207" text-anchor="end" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11">Gerente de proyecto</text>
+
+                <line x1="16" y1="236" x2="504" y2="236" stroke="#B8C2D0" stroke-width="1" />
+                <text x="16" y="256" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">PARES QUE COORDINAR · n(n−1)/2</text>
+
+                <circle cx="60" cy="276" r="5" fill="#A8781A" />
+                <circle cx="44" cy="302" r="5" fill="#A8781A" />
+                <circle cx="76" cy="302" r="5" fill="#A8781A" />
+                <path d="M60 276 L44 302 L76 302 Z" stroke="#A8781A" stroke-width="1" />
+                <text x="60" y="334" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">3 personas: 3</text>
+
+                <path d="M196.0 272.0 L222.6 291.3 M196.0 272.0 L212.5 322.7 M196.0 272.0 L179.5 322.7 M196.0 272.0 L169.4 291.3 M222.6 291.3 L212.5 322.7 M222.6 291.3 L179.5 322.7 M222.6 291.3 L169.4 291.3 M212.5 322.7 L179.5 322.7 M212.5 322.7 L169.4 291.3 M179.5 322.7 L169.4 291.3" stroke="#A8781A" stroke-width="1" />
+                <circle cx="196.0" cy="272.0" r="5" fill="#A8781A" />
+                <circle cx="222.6" cy="291.3" r="5" fill="#A8781A" />
+                <circle cx="212.5" cy="322.7" r="5" fill="#A8781A" />
+                <circle cx="179.5" cy="322.7" r="5" fill="#A8781A" />
+                <circle cx="169.4" cy="291.3" r="5" fill="#A8781A" />
+                <text x="196" y="346" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">5 personas: 10</text>
+
+                <text x="290" y="290" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">10 personas → 45</text>
+                <text x="290" y="312" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">50 personas → 1.225</text>
+                <text x="290" y="334" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">Por eso los equipos se mantenían pequeños</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide"
+            data-index="11"
+            data-module="1"
+            data-tone="green"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">12 &middot; Perfiles en evoluci&oacute;n</p>
               <h2>La <abbr title="Inteligencia Artificial">IA</abbr> reconstruye el ciclo: de fases a bucles</h2>
               <ul class="slide-list">
                 <li>
@@ -420,233 +1238,14 @@
             </figure>
           </article>
 
-          <!-- M1: 2. Perfiles en evolución -->
-
           <article
             class="slide"
-            data-index="3"
-            data-module="1"
-            data-tone="purple"
-          >
-            <div class="slide-content">
-              <p class="slide-kicker">4 &middot; Perfiles en evoluci&oacute;n</p>
-              <h2>Perfiles tradicionales: back-end, front-end, full stack</h2>
-              <ul class="slide-list">
-                <li>
-                  <strong>Back-end:</strong> APIs, modelo de datos, escalabilidad
-                  e infraestructura. Manda en el servidor.
-                </li>
-                <li>
-                  <strong>Front-end:</strong> interfaz, manejo de estado,
-                  accesibilidad y rendimiento en el navegador.
-                </li>
-                <li>
-                  <strong>Full stack:</strong> cruza las dos puntas, pero rara
-                  vez con la misma profundidad en ambas.
-                </li>
-                <li>
-                  <strong>El límite de la vieja escuela:</strong> el perfil se
-                  optimizó para producir código rápido, y esa es justo la capa
-                  que la <abbr title="Inteligencia Artificial">IA</abbr> ya cubre.
-                </li>
-                <li>
-                  <strong>Lo que no se automatiza:</strong> decidir la
-                  arquitectura, poner los límites del sistema y saber qué NO
-                  construir.
-                </li>
-              </ul>
-            </div>
-            <figure class="slide-figure">
-              <svg
-                viewBox="0 0 520 360"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                role="img"
-                aria-label="Diagrama de los perfiles tradicionales de software: front-end, back-end y full stack, con la capa de producción de código ya cubierta por la IA y la capa de criterio que sigue siendo humana"
-              >
-                <defs>
-                  <marker
-                    id="fde1-up"
-                    viewBox="0 0 10 10"
-                    refX="9"
-                    refY="5"
-                    markerWidth="6"
-                    markerHeight="6"
-                    orient="auto-start-reverse"
-                  >
-                    <path d="M0 0 L10 5 L0 10 z" fill="#B86F24" />
-                  </marker>
-                </defs>
-
-                <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">PERFILES TRADICIONALES</text>
-
-                <!-- Front-end -->
-                <rect x="22" y="30" width="150" height="28" rx="8" fill="#EDF1F7" stroke="#4E93B0" stroke-width="1.5" />
-                <text x="97" y="49" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Front-end</text>
-                <rect x="22" y="66" width="150" height="22" rx="6" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1" />
-                <text x="97" y="81" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">Interfaz</text>
-                <rect x="22" y="92" width="150" height="22" rx="6" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1" />
-                <text x="97" y="107" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">Estado</text>
-                <rect x="22" y="118" width="150" height="22" rx="6" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1" />
-                <text x="97" y="133" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">Accesibilidad</text>
-
-                <!-- Back-end -->
-                <rect x="185" y="30" width="150" height="28" rx="8" fill="#EDF1F7" stroke="#66862E" stroke-width="1.5" />
-                <text x="260" y="49" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Back-end</text>
-                <rect x="185" y="66" width="150" height="22" rx="6" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1" />
-                <text x="260" y="81" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">APIs</text>
-                <rect x="185" y="92" width="150" height="22" rx="6" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1" />
-                <text x="260" y="107" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">Datos</text>
-                <rect x="185" y="118" width="150" height="22" rx="6" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1" />
-                <text x="260" y="133" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">Infraestructura</text>
-
-                <!-- Full stack -->
-                <rect x="348" y="30" width="150" height="28" rx="8" fill="#EDF1F7" stroke="#7189B8" stroke-width="1.5" />
-                <text x="423" y="49" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Full stack</text>
-                <rect x="348" y="66" width="150" height="74" rx="6" fill="#F4F7FA" stroke="#B8C2D0" stroke-width="1" stroke-dasharray="4 4" />
-                <text x="423" y="94" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">Cruza las dos puntas</text>
-                <text x="423" y="112" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">amplitud, no siempre</text>
-                <text x="423" y="125" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">profundidad</text>
-
-                <!-- Flechas hacia la capa cubierta por la IA -->
-                <path d="M97 168 V148" stroke="#B86F24" stroke-width="1.4" marker-end="url(#fde1-up)" />
-                <path d="M260 168 V148" stroke="#B86F24" stroke-width="1.4" marker-end="url(#fde1-up)" />
-                <path d="M423 168 V148" stroke="#B86F24" stroke-width="1.4" marker-end="url(#fde1-up)" />
-
-                <rect x="22" y="172" width="476" height="42" rx="10" fill="#F7E9CC" stroke="#B86F24" stroke-width="1.5" />
-                <text x="260" y="190" text-anchor="middle" fill="#9A5B12" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">LA IA YA CUBRE ESTA CAPA</text>
-                <text x="260" y="205" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9.5">CRUD · boilerplate · glue code · tests base · migraciones</text>
-
-                <line x1="22" y1="234" x2="498" y2="234" stroke="#B8C2D0" stroke-width="1" />
-
-                <rect x="22" y="248" width="476" height="58" rx="10" fill="#E4EFD3" stroke="#66862E" stroke-width="1.5" />
-                <text x="260" y="268" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">LO QUE SIGUE SIENDO TUYO</text>
-                <text x="260" y="284" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">arquitectura · límites del sistema · criterio técnico</text>
-                <text x="260" y="298" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">saber qué NO construir</text>
-
-                <text x="260" y="332" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">Especializarse solo en una punta ya no alcanza</text>
-              </svg>
-            </figure>
-          </article>
-
-          <article
-            class="slide"
-            data-index="4"
-            data-module="1"
-            data-tone="cyan"
-          >
-            <div class="slide-content">
-              <p class="slide-kicker">5 &middot; Perfiles en evoluci&oacute;n</p>
-              <h2><abbr title="Product Owner (dueño del producto)">Product Owner (PO)</abbr> y analistas: depurar la idea antes de que exista código</h2>
-              <ul class="slide-list">
-                <li>
-                  <strong>Product Owner / Business Analyst:</strong> traducen
-                  la necesidad del negocio en historias, criterios de
-                  aceptación y prioridad.
-                </li>
-                <li>
-                  <strong>El tiempo real se va aquí:</strong> depurar la idea
-                  —preguntas de aclaración, ejemplos, casos borde— antes de que
-                  exista una sola línea de código.
-                </li>
-                <li>
-                  <strong>La ambigüedad no resuelta se paga después:</strong>
-                  un requisito mal entendido se detecta ya en código y obliga
-                  a reprocesar diseño e implementación.
-                </li>
-                <li>
-                  <strong>Los agentes asisten, no decretan:</strong> proponen
-                  preguntas de clarificación y borradores de historias, pero la
-                  prioridad y el alcance siguen siendo criterio humano —aquí
-                  con más supervisión que en código.
-                </li>
-                <li>
-                  <strong>El rol no desaparece, se afila:</strong> menos tiempo
-                  redactando documentos, más tiempo validando con el cliente
-                  real.
-                </li>
-              </ul>
-            </div>
-            <figure class="slide-figure">
-              <svg
-                viewBox="0 0 520 360"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                role="img"
-                aria-label="Diagrama de gestión de requerimientos: el agente propone preguntas de aclaración, el PO o analista decide alcance y prioridad, y la ambigüedad resuelta tarde en código cuesta un reproceso"
-              >
-                <defs>
-                  <marker
-                    id="req-ar"
-                    viewBox="0 0 10 10"
-                    refX="9"
-                    refY="5"
-                    markerWidth="6"
-                    markerHeight="6"
-                    orient="auto-start-reverse"
-                  >
-                    <path d="M0 0 L10 5 L0 10 z" fill="#6C7A8C" />
-                  </marker>
-                </defs>
-
-                <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">GESTIÓN DE REQUERIMIENTOS</text>
-
-                <!-- Leyenda -->
-                <rect x="150" y="28" width="10" height="10" rx="3" fill="#66862E" />
-                <text x="166" y="37" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">Agente asiste</text>
-                <rect x="270" y="28" width="10" height="10" rx="3" fill="#A8781A" />
-                <text x="286" y="37" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">Humano decide</text>
-
-                <!-- Necesidad del negocio -->
-                <rect x="185" y="46" width="150" height="30" rx="9" fill="#EDF1F7" stroke="#6C7A8C" stroke-width="1.5" />
-                <text x="260" y="65" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="500">Necesidad del negocio</text>
-
-                <path d="M230 76 L155 98" stroke="#6C7A8C" stroke-width="1.3" marker-end="url(#req-ar)" />
-                <path d="M290 76 L365 98" stroke="#6C7A8C" stroke-width="1.3" marker-end="url(#req-ar)" />
-
-                <!-- Agente: preguntas -->
-                <rect x="60" y="104" width="170" height="56" rx="10" fill="#EDF1F7" stroke="#66862E" stroke-width="1.5" />
-                <text x="145" y="122" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Agente</text>
-                <text x="145" y="138" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">propone preguntas</text>
-                <text x="145" y="150" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">de aclaración</text>
-
-                <!-- PO / Analista: decide -->
-                <rect x="250" y="104" width="210" height="56" rx="10" fill="#EDF1F7" stroke="#A8781A" stroke-width="1.5" />
-                <text x="355" y="122" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">PO / Analista</text>
-                <text x="355" y="138" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">prioriza y decide alcance</text>
-                <text x="355" y="150" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">valida con el negocio real</text>
-
-                <line x1="145" y1="160" x2="145" y2="186" stroke="#6C7A8C" stroke-width="1.2" stroke-dasharray="3 4" />
-                <line x1="355" y1="160" x2="355" y2="186" stroke="#6C7A8C" stroke-width="1.2" stroke-dasharray="3 4" />
-
-                <!-- Salida -->
-                <rect x="110" y="186" width="300" height="34" rx="8" fill="#EDF1F7" stroke="#7189B8" stroke-width="1.5" />
-                <text x="260" y="207" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Historia + criterios de aceptación</text>
-
-                <line x1="22" y1="234" x2="498" y2="234" stroke="#B8C2D0" stroke-width="1" />
-                <text x="22" y="250" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="2">¿QUÉ PASA SI LA AMBIGÜEDAD LLEGA TARDE?</text>
-
-                <rect x="22" y="260" width="476" height="32" rx="8" fill="#FFFFFF" stroke="#66862E" stroke-width="1.2" />
-                <text x="38" y="280" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">Se resuelve en requisitos</text>
-                <text x="215" y="280" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">preguntas + ejemplos: cuesta minutos</text>
-
-                <rect x="22" y="298" width="476" height="32" rx="8" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.2" />
-                <text x="38" y="318" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">Se detecta ya en código</text>
-                <text x="215" y="318" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10">reproceso de diseño e implementación: cuesta días</text>
-
-                <text x="260" y="346" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">El objetivo: preguntas más claras, resueltas más temprano</text>
-              </svg>
-            </figure>
-          </article>
-
-          <article
-            class="slide"
-            data-index="5"
+            data-index="12"
             data-module="1"
             data-tone="yellow"
           >
             <div class="slide-content">
-              <p class="slide-kicker">6 &middot; Perfiles en evoluci&oacute;n</p>
+              <p class="slide-kicker">13 &middot; Perfiles en evoluci&oacute;n</p>
               <h2>¿Dónde ejecuta la <abbr title="Inteligencia Artificial">IA</abbr> y dónde decide el humano?</h2>
               <ul class="slide-list">
                 <li>
@@ -751,16 +1350,14 @@
             </figure>
           </article>
 
-          <!-- M2: 3. Chat vs Agente -->
-
           <article
             class="slide"
-            data-index="6"
+            data-index="13"
             data-module="2"
             data-tone="green"
           >
             <div class="slide-content">
-              <p class="slide-kicker">7 &middot; Chat vs Agente</p>
+              <p class="slide-kicker">14 &middot; Agentes de c&oacute;digo</p>
               <h2>Chat responde texto. Agente actúa.</h2>
               <ul class="slide-list">
                 <li>
@@ -1071,12 +1668,12 @@
 
           <article
             class="slide is-dense"
-            data-index="7"
+            data-index="14"
             data-module="2"
             data-tone="cyan"
           >
             <div class="slide-content">
-              <p class="slide-kicker">8 &middot; Chat vs Agente</p>
+              <p class="slide-kicker">15 &middot; Agentes de c&oacute;digo</p>
               <h2>El mercado de agentes: precio, licencia y quién corre qué</h2>
               <ul class="slide-list">
                 <li>
@@ -1187,16 +1784,14 @@
             </figure>
           </article>
 
-          <!-- M3: 4. Evidencia: qué dicen los datos -->
-
           <article
             class="slide"
-            data-index="8"
+            data-index="15"
             data-module="3"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">9 &middot; Evidencia</p>
+              <p class="slide-kicker">16 &middot; Evidencia</p>
               <h2>Velocidad y adopción: lo que miden los estudios</h2>
               <ul class="slide-list">
                 <li>
@@ -1270,12 +1865,12 @@
 
           <article
             class="slide"
-            data-index="9"
+            data-index="16"
             data-module="3"
             data-tone="orange"
           >
             <div class="slide-content">
-              <p class="slide-kicker">10 &middot; Evidencia</p>
+              <p class="slide-kicker">17 &middot; Evidencia</p>
               <h2>El matiz: el contexto decide cuánto ayuda la <abbr title="Inteligencia Artificial">IA</abbr></h2>
               <ul class="slide-list">
                 <li>
@@ -1357,12 +1952,12 @@
 
           <article
             class="slide"
-            data-index="10"
+            data-index="17"
             data-module="3"
             data-tone="red"
           >
             <div class="slide-content">
-              <p class="slide-kicker">11 &middot; Evidencia</p>
+              <p class="slide-kicker">18 &middot; Evidencia</p>
               <h2>La <abbr title="Inteligencia Artificial">IA</abbr> amplifica: fortalezas y debilidades de la organización</h2>
               <ul class="slide-list">
                 <li>
@@ -1469,12 +2064,12 @@
 
           <article
             class="slide is-text-wide"
-            data-index="11"
+            data-index="18"
             data-module="3"
             data-tone="red"
           >
             <div class="slide-content">
-              <p class="slide-kicker">12 &middot; Evidencia</p>
+              <p class="slide-kicker">19 &middot; Evidencia</p>
               <h2>Riesgos consolidados: qué falla cuando la <abbr title="Inteligencia Artificial">IA</abbr> actúa sin reglas</h2>
               <ul class="slide-list">
                 <li>
@@ -1561,16 +2156,14 @@
             </figure>
           </article>
 
-          <!-- M4: 5. La respuesta: ingeniería aplicada -->
-
           <article
             class="slide is-dense"
-            data-index="12"
+            data-index="19"
             data-module="4"
             data-tone="purple"
           >
             <div class="slide-content">
-              <p class="slide-kicker">13 &middot; La respuesta</p>
+              <p class="slide-kicker">20 &middot; La respuesta</p>
               <h2>Lo que se necesita: contexto amplio, no un prompt suelto</h2>
               <ul class="slide-list">
                 <li>
@@ -1663,12 +2256,12 @@
 
           <article
             class="slide"
-            data-index="13"
+            data-index="20"
             data-module="4"
             data-tone="cyan"
           >
             <div class="slide-content">
-              <p class="slide-kicker">14 &middot; La respuesta</p>
+              <p class="slide-kicker">21 &middot; La respuesta</p>
               <h2>De pedir y rezar a un proceso de ingeniería</h2>
               <ul class="slide-list">
                 <li>
@@ -1765,12 +2358,12 @@
 
           <article
             class="slide"
-            data-index="14"
+            data-index="21"
             data-module="4"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">15 &middot; La respuesta</p>
+              <p class="slide-kicker">22 &middot; La respuesta</p>
               <h2>El ecosistema completo: cinco piezas, un sistema</h2>
               <ul class="slide-list">
                 <li>
@@ -1863,12 +2456,12 @@
 
           <article
             class="slide"
-            data-index="15"
+            data-index="22"
             data-module="4"
             data-tone="orange"
           >
             <div class="slide-content">
-              <p class="slide-kicker">16 &middot; La respuesta</p>
+              <p class="slide-kicker">23 &middot; La respuesta</p>
               <h2>Antes del c&oacute;digo: d&oacute;nde nace de verdad un proyecto de consultor&iacute;a</h2>
               <ul class="slide-list">
                 <li>
@@ -1960,12 +2553,12 @@
 
           <article
             class="slide"
-            data-index="16"
+            data-index="23"
             data-module="4"
             data-tone="red"
           >
             <div class="slide-content">
-              <p class="slide-kicker">17 &middot; La respuesta</p>
+              <p class="slide-kicker">24 &middot; La respuesta</p>
               <h2>Discovery: lo que el cliente cree querer no es lo que necesita</h2>
               <ul class="slide-list">
                 <li>
@@ -2065,12 +2658,12 @@
 
           <article
             class="slide"
-            data-index="17"
+            data-index="24"
             data-module="4"
             data-tone="yellow"
           >
             <div class="slide-content">
-              <p class="slide-kicker">18 &middot; La respuesta</p>
+              <p class="slide-kicker">25 &middot; La respuesta</p>
               <h2>Antes vs. ahora: el conocimiento ya est&aacute; guardado, pero no trabaja</h2>
               <ul class="slide-list">
                 <li>
@@ -2154,12 +2747,12 @@
 
           <article
             class="slide"
-            data-index="18"
+            data-index="25"
             data-module="4"
             data-tone="green"
           >
             <div class="slide-content">
-              <p class="slide-kicker">19 &middot; La respuesta</p>
+              <p class="slide-kicker">26 &middot; La respuesta</p>
               <h2><abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">SPEC-WEAVER</abbr> a nivel de requerimientos: la propuesta como artefacto vivo</h2>
               <ul class="slide-list">
                 <li>
@@ -2257,12 +2850,12 @@
 
           <article
             class="slide"
-            data-index="19"
+            data-index="26"
             data-module="4"
             data-tone="purple"
           >
             <div class="slide-content">
-              <p class="slide-kicker">20 &middot; La respuesta</p>
+              <p class="slide-kicker">27 &middot; La respuesta</p>
               <h2>Vincular el proceso: de los requisitos al código</h2>
               <ul class="slide-list">
                 <li>
@@ -2403,12 +2996,12 @@
 
           <article
             class="slide"
-            data-index="20"
+            data-index="27"
             data-module="4"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">21 &middot; La respuesta</p>
+              <p class="slide-kicker">28 &middot; La respuesta</p>
               <h2>Esfuerzo por etapa: qué queda escrito, no cuánto tardó</h2>
               <ul class="slide-list">
                 <li>
@@ -2448,12 +3041,12 @@
 
           <article
             class="slide"
-            data-index="21"
+            data-index="28"
             data-module="4"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">22 &middot; La respuesta</p>
+              <p class="slide-kicker">29 &middot; La respuesta</p>
               <h2>Del <abbr title="Product Requirements Document (documento de requisitos de producto)">Product Requirements Document (PRD)</abbr> al código, sin saltos</h2>
               <ul class="slide-list">
                 <li>
@@ -2494,12 +3087,12 @@
 
           <article
             class="slide"
-            data-index="22"
+            data-index="29"
             data-module="4"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">23 &middot; La respuesta</p>
+              <p class="slide-kicker">30 &middot; La respuesta</p>
               <h2>El <abbr title="Product Requirements Document (documento de requisitos de producto)">Product Requirements Document (PRD)</abbr> como documento vivo, no un acta de reunión</h2>
               <ul class="slide-list">
                 <li>
@@ -2540,12 +3133,12 @@
 
           <article
             class="slide"
-            data-index="23"
+            data-index="30"
             data-module="4"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">24 &middot; La respuesta</p>
+              <p class="slide-kicker">31 &middot; La respuesta</p>
               <h2>Memoria del proyecto: el historial que no se pierde</h2>
               <ul class="slide-list">
                 <li>
@@ -2587,12 +3180,12 @@
 
           <article
             class="slide"
-            data-index="24"
+            data-index="31"
             data-module="4"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">25 &middot; La respuesta</p>
+              <p class="slide-kicker">32 &middot; La respuesta</p>
               <h2>Con workflow vs. sin workflow: menos tokens por tarea</h2>
               <ul class="slide-list">
                 <li>
@@ -2674,16 +3267,14 @@
             </figure>
           </article>
 
-          <!-- M5: 6. UN-SpecWeaver -->
-
           <article
             class="slide"
-            data-index="25"
+            data-index="32"
             data-module="5"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">26 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">33 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>El stack <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">SPEC-WEAVER</abbr>: qué se conecta y qué no (todavía)</h2>
               <ul class="slide-list">
                 <li>
@@ -2841,16 +3432,15 @@
               </svg>
             </figure>
           </article>
-          <!-- M5: 6. UN-SpecWeaver — Tutorial: Sistema de Créditos y Becas -->
 
           <article
             class="slide"
-            data-index="26"
+            data-index="33"
             data-module="5"
             data-tone="cyan"
           >
             <div class="slide-content">
-              <p class="slide-kicker">27 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">34 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Tutorial: SpecWeaver, con un caso real</h2>
               <ul class="slide-list">
                 <li>
@@ -2959,12 +3549,12 @@
 
           <article
             class="slide"
-            data-index="27"
+            data-index="34"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">28 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">35 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Paso 1 — Crear el proyecto desde cero</h2>
               <ul class="slide-list">
                 <li>
@@ -3031,12 +3621,12 @@
 
           <article
             class="slide is-wide"
-            data-index="28"
+            data-index="35"
             data-module="5"
             data-tone="yellow"
           >
             <div class="slide-content">
-              <p class="slide-kicker">29 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">36 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Los comandos del CLI</h2>
               <p>
                 Un comando arranca el proyecto una sola vez; el resto se repite mientras avanza:
@@ -3122,12 +3712,12 @@
 
           <article
             class="slide is-wide"
-            data-index="29"
+            data-index="36"
             data-module="5"
             data-tone="purple"
           >
             <div class="slide-content">
-              <p class="slide-kicker">30 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">37 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Los comandos &ldquo;/&rdquo; dentro del harness</h2>
               <p>
                 Cinco puertas de entrada, una sola tubería: todo converge en planificar, construir,
@@ -3256,12 +3846,12 @@
 
           <article
             class="slide is-wide"
-            data-index="30"
+            data-index="37"
             data-module="5"
             data-tone="green"
           >
             <div class="slide-content">
-              <p class="slide-kicker">31 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">38 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>De la idea a las historias: el caso real</h2>
               <ul class="slide-list">
                 <li>
@@ -3328,12 +3918,12 @@
 
           <article
             class="slide is-wide"
-            data-index="31"
+            data-index="38"
             data-module="5"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">32 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">39 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>El contrato completo: spec.md</h2>
               <ul class="slide-list">
                 <li>
@@ -3392,12 +3982,12 @@
 
           <article
             class="slide is-wide"
-            data-index="32"
+            data-index="39"
             data-module="5"
             data-tone="orange"
           >
             <div class="slide-content">
-              <p class="slide-kicker">33 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">40 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>De SpecWeaver al código, sin saltos</h2>
               <ul class="slide-list">
                 <li>
@@ -3489,12 +4079,12 @@
 
           <article
             class="slide"
-            data-index="33"
+            data-index="40"
             data-module="5"
             data-tone="orange"
           >
             <div class="slide-content">
-              <p class="slide-kicker">34 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">41 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>D&oacute;nde corre el agente: el entorno deja de ser problema de cada quien</h2>
               <ul class="slide-list">
                 <li>
@@ -3583,12 +4173,12 @@
 
           <article
             class="slide is-dense"
-            data-index="34"
+            data-index="41"
             data-module="5"
             data-tone="purple"
           >
             <div class="slide-content">
-              <p class="slide-kicker">35 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">42 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Qu&eacute; es un Sprite: una computadora Linux, no un contenedor</h2>
               <ul class="slide-list">
                 <li>
@@ -3683,12 +4273,12 @@
 
           <article
             class="slide is-dense"
-            data-index="35"
+            data-index="42"
             data-module="5"
             data-tone="red"
           >
             <div class="slide-content">
-              <p class="slide-kicker">36 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">43 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Seguridad: el agente corre con las manos atadas, a prop&oacute;sito</h2>
               <ul class="slide-list">
                 <li>
@@ -3777,12 +4367,12 @@
 
           <article
             class="slide is-dense"
-            data-index="36"
+            data-index="43"
             data-module="5"
             data-tone="green"
           >
             <div class="slide-content">
-              <p class="slide-kicker">37 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">44 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Cu&aacute;nto cuesta y d&oacute;nde encaja con <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">SPEC-WEAVER</abbr></h2>
               <ul class="slide-list">
                 <li>
@@ -3866,12 +4456,12 @@
 
           <article
             class="slide is-figure-wide"
-            data-index="37"
+            data-index="44"
             data-module="5"
             data-tone="red"
           >
             <div class="slide-content">
-              <p class="slide-kicker">38 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">45 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Levantar la interfaz web</h2>
               <ul class="slide-list">
                 <li>
@@ -3895,12 +4485,12 @@
 
           <article
             class="slide is-figure-wide"
-            data-index="38"
+            data-index="45"
             data-module="5"
             data-tone="cyan"
           >
             <div class="slide-content">
-              <p class="slide-kicker">39 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">46 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>El dashboard: pestaña Dependencias</h2>
               <ul class="slide-list">
                 <li>
@@ -3923,12 +4513,12 @@
 
           <article
             class="slide is-wide"
-            data-index="39"
+            data-index="46"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">40 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">47 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>El video completo</h2>
               <ul class="slide-list">
                 <li>
@@ -3951,20 +4541,20 @@
               </div>
               <p class="print-only video-note">
                 El video se reproduce en la versión web del deck:
-                <a href="https://liaunal.github.io/AgentPt/#40">liaunal.github.io/AgentPt/#40</a>
+                <a href="https://liaunal.github.io/AgentPt/#47">liaunal.github.io/AgentPt/#47</a>
               </p>
             </div>
           </article>
 
           <article
             class="slide is-wide"
-            data-index="40"
+            data-index="47"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">41 &middot; Fuentes</p>
-              <h2>Fuentes (1/3)</h2>
+              <p class="slide-kicker">48 &middot; Fuentes</p>
+              <h2>Fuentes (1/5)</h2>
               <ul class="slide-list slide-references">
                 <li>
                   Agentic AI Foundation. (s. f.). <em>goose</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
@@ -3973,7 +4563,7 @@
                   >
                 </li>
                 <li>
-                  Anomaly. (s. f.-a). <em>opencode</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
+                  Anomaly. (s. f.-a). <em>opencode</em> [Software]. GitHub. Recuperado el 16 de diciembre de 2026, de
                   <a href="https://github.com/anomalyco/opencode"
                     >https://github.com/anomalyco/opencode</a
                   >
@@ -4028,6 +4618,45 @@
                   >
                 </li>
                 <li>
+                  Beyer, B., Jones, C., Petoff, J., &amp; Murphy, N. R. (Eds.). (2016). <em>Site reliability engineering: How Google runs production systems</em>. O’Reilly Media.
+                  <a href="https://sre.google/sre-book/introduction/"
+                    >https://sre.google/sre-book/introduction/</a
+                  >
+                </li>
+                <li>
+                  Bossavit, L. (2017). <em>The leprechauns of software engineering: How folklore turns into fact and what to do about it</em>. Leanpub.
+                  <a href="https://leanpub.com/leprechauns"
+                    >https://leanpub.com/leprechauns</a
+                  >
+                </li>
+                <li>
+                  Brooks, F. P., Jr. (1995). <em>The mythical man-month: Essays on software engineering</em> (edición de aniversario). Addison-Wesley.
+                </li>
+                <li>
+                  Bureau of Labor Statistics. (2026a, 30 de noviembre). Database administrators and architects. En <em>Occupational outlook handbook</em>. U.S. Department of Labor.
+                  <a href="https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm"
+                    >https://www.bls.gov/ooh/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Bureau of Labor Statistics. (2026b, 30 de noviembre). Information security analysts. En <em>Occupational outlook handbook</em>. U.S. Department of Labor.
+                  <a href="https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+                    >https://www.bls.gov/ooh/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Bureau of Labor Statistics. (2026c, 30 de noviembre). Software developers, quality assurance analysts, and testers. En <em>Occupational outlook handbook</em>. U.S. Department of Labor.
+                  <a href="https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
+                    >https://www.bls.gov/ooh/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Bureau of Labor Statistics. (2026d, 30 de noviembre). Web developers and digital designers. En <em>Occupational outlook handbook</em>. U.S. Department of Labor.
+                  <a href="https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm"
+                    >https://www.bls.gov/ooh/&hellip;</a
+                  >
+                </li>
+                <li>
                   Chatlatanagulchai, W., Li, H., Kashiwa, Y., Reid, B.,
                   Thonglek, K., Leelaprute, P., Rungsawang, A., Manaskasemsak,
                   B., Adams, B., Hassan, A. E., &amp; Iida, H. (2025).
@@ -4037,6 +4666,20 @@
                     >https://doi.org/10.48550/arXiv.2511.12884</a
                   >
                 </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="48"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">49 &middot; Fuentes</p>
+              <h2>Fuentes (2/5)</h2>
+              <ul class="slide-list slide-references">
                 <li>
                   Cline. (s. f.). <em>cline</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
                   <a href="https://github.com/cline/cline"
@@ -4050,6 +4693,12 @@
                   componente de confianza ejecuta fuera del sandbox.
                   <a href="https://www.pillar.security/blog/the-week-of-sandbox-escapes"
                     >https://www.pillar.security/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Conway, M. E. (1968). How do committees invent? <em>Datamation, 14</em>(4), 28–31.
+                  <a href="https://www.melconway.com/Home/Committees_Paper.html"
+                    >https://www.melconway.com/Home/&hellip;</a
                   >
                 </li>
                 <li>
@@ -4090,20 +4739,6 @@
                     >https://github.com/earendil-works/pi</a
                   >
                 </li>
-              </ul>
-            </div>
-          </article>
-
-          <article
-            class="slide is-wide"
-            data-index="41"
-            data-module="5"
-            data-tone="blue"
-          >
-            <div class="slide-content">
-              <p class="slide-kicker">42 &middot; Fuentes</p>
-              <h2>Fuentes (2/3)</h2>
-              <ul class="slide-list slide-references">
                 <li>
                   Fly.io. (s. f.-a). <em>Agents need their own computer</em>.
                   Cada Sprite es una micro<abbr title="Virtual Machine (máquina virtual)">VM</abbr>
@@ -4148,6 +4783,12 @@
                   >
                 </li>
                 <li>
+                  Forsgren, N., Smith, D., Humble, J., &amp; Frazelle, J. (2019). <em>Accelerate: State of DevOps 2019</em>. DORA; Google Cloud.
+                  <a href="https://services.google.com/fh/files/misc/state-of-devops-2019.pdf"
+                    >https://services.google.com/fh/&hellip;</a
+                  >
+                </li>
+                <li>
                   GitClear. (2025). <em>AI Copilot code quality: 2025 data suggests
                   4x growth in code clones</em>. Porcentajes sobre líneas
                   cambiadas (211 millones, 2020&ndash;2024).
@@ -4170,6 +4811,20 @@
                     >https://doi.org/10.48550/arXiv.2602.11988</a
                   >
                 </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="49"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">50 &middot; Fuentes</p>
+              <h2>Fuentes (3/5)</h2>
+              <ul class="slide-list slide-references">
                 <li>
                   Google. (s. f.-a). <em>gemini-cli</em> [Software]. GitHub. Recuperado el 1 de diciembre de 2026, de
                   <a href="https://github.com/google-gemini/gemini-cli"
@@ -4213,6 +4868,24 @@
                   >
                 </li>
                 <li>
+                  International Organization for Standardization. (2019). <em>Ergonomics of human-system interaction — Part 210: Human-centred design for interactive systems</em> (Norma ISO 9241-210:2019).
+                  <a href="https://www.iso.org/standard/77520.html"
+                    >https://www.iso.org/standard/77520.html</a
+                  >
+                </li>
+                <li>
+                  International Organization for Standardization. (2022). <em>Software, systems and enterprise — Architecture description</em> (Norma ISO/IEC/IEEE 42010:2022).
+                  <a href="https://www.iso.org/standard/74393.html"
+                    >https://www.iso.org/standard/74393.html</a
+                  >
+                </li>
+                <li>
+                  International Software Testing Qualifications Board. (2024). <em>Certified Tester Foundation Level syllabus</em> (versión 4.0.1).
+                  <a href="https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf"
+                    >https://www.istqb.org/wp-content/&hellip;</a
+                  >
+                </li>
+                <li>
                   Jimenez, C. E., Yang, J., Wettig, A., Yao, S., Pei, K.,
                   Press, O., &amp; Narasimhan, K. (2024). <abbr title="Software Engineering Benchmark (punto de referencia de ingeniería de software)">SWE-bench</abbr>: Can
                   language models resolve real-world GitHub issues? En
@@ -4239,20 +4912,18 @@
                     >https://www.coderabbit.ai/&hellip;</a
                   >
                 </li>
-              </ul>
-            </div>
-          </article>
-
-          <article
-            class="slide is-wide"
-            data-index="42"
-            data-module="5"
-            data-tone="blue"
-          >
-            <div class="slide-content">
-              <p class="slide-kicker">43 &middot; Fuentes</p>
-              <h2>Fuentes (3/3)</h2>
-              <ul class="slide-list slide-references">
+                <li>
+                  Menzies, T., Nichols, W., Shull, F., &amp; Layman, L. (2017). Are delayed issues harder to resolve? Revisiting cost-to-fix of defects throughout the lifecycle. <em>Empirical Software Engineering, 22</em>(4), 1903–1935.
+                  <a href="https://doi.org/10.1007/s10664-016-9469-x"
+                    >https://doi.org/10.1007/s10664-016-9469-x</a
+                  >
+                </li>
+                <li>
+                  Meyer, A. N., Barr, E. T., Bird, C., &amp; Zimmermann, T. (2021). Today was a good day: The daily life of software developers. <em>IEEE Transactions on Software Engineering, 47</em>(5), 863–880.
+                  <a href="https://doi.org/10.1109/TSE.2019.2904957"
+                    >https://doi.org/10.1109/TSE.2019.2904957</a
+                  >
+                </li>
                 <li>
                   Moonshot AI. (s. f.-a). <em>Kimi-K3</em> [Modelo]. Hugging Face. Recuperado el 1 de diciembre de 2026, de
                   <a href="https://huggingface.co/moonshotai/Kimi-K3"
@@ -4277,15 +4948,29 @@
                     >https://github.com/openai/codex</a
                   >
                 </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="50"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">51 &middot; Fuentes</p>
+              <h2>Fuentes (4/5)</h2>
+              <ul class="slide-list slide-references">
                 <li>
-                  OpenAI. (s. f.-c). <em>GPT-6 Luna</em>. Recuperado el 1 de diciembre de 2026, de
-                  <a href="https://developers.openai.com/api/docs/models/gpt-6-luna"
+                  OpenAI. (s. f.-c). <em>GPT-6.2 Sol</em>. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://developers.openai.com/api/docs/models/gpt-6.2-sol"
                     >https://developers.openai.com/&hellip;</a
                   >
                 </li>
                 <li>
-                  OpenAI. (s. f.-d). <em>GPT-6.2 Sol</em>. Recuperado el 1 de diciembre de 2026, de
-                  <a href="https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+                  OpenAI. (s. f.-d). <em>GPT-6 Luna</em>. Recuperado el 1 de diciembre de 2026, de
+                  <a href="https://developers.openai.com/api/docs/models/gpt-6-luna"
                     >https://developers.openai.com/&hellip;</a
                   >
                 </li>
@@ -4302,6 +4987,12 @@
                   prompt (LLM01:2026) encabeza la lista.
                   <a href="https://genai.owasp.org/top-10-for-llm-applications-2026/"
                     >https://genai.owasp.org/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Page, A. (2008, 24 de mayo). <em>Test to developer ratios – you’re probably doing it wrong</em>. Archivo de blogs de MSDN, Microsoft Learn.
+                  <a href="https://learn.microsoft.com/en-us/archive/blogs/alanpa/test-to-developer-ratios-youre-probably-doing-it-wrong"
+                    >https://learn.microsoft.com/en-us/&hellip;</a
                   >
                 </li>
                 <li>
@@ -4332,10 +5023,40 @@
                   >
                 </li>
                 <li>
+                  Royce, W. W. (1970). Managing the development of large software systems. En <em>Proceedings of IEEE WESCON</em> (pp. 1–9).
+                  <a href="https://www.praxisframework.org/files/royce1970.pdf"
+                    >https://www.praxisframework.org/files/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Schwaber, K., &amp; Sutherland, J. (2020). <em>The Scrum Guide</em>.
+                  <a href="https://scrumguides.org/scrum-guide.html"
+                    >https://scrumguides.org/scrum-guide.html</a
+                  >
+                </li>
+                <li>
+                  Skelton, M., &amp; Pais, M. (2019). <em>Team topologies: Organizing business and technology teams for fast flow</em>. IT Revolution Press.
+                  <a href="https://teamtopologies.com/key-concepts"
+                    >https://teamtopologies.com/key-concepts</a
+                  >
+                </li>
+                <li>
                   Sonar. (2026). <em>State of Code developer survey
                   report</em> (n &asymp; 1.149).
                   <a href="https://www.sonarsource.com/state-of-code-developer-survey-report.pdf"
                     >https://www.sonarsource.com/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Souppaya, M., Scarfone, K., &amp; Dodson, D. (2022). <em>Secure software development framework (SSDF) version 1.1</em> (NIST Special Publication 800-218). National Institute of Standards and Technology.
+                  <a href="https://doi.org/10.6028/NIST.SP.800-218"
+                    >https://doi.org/10.6028/NIST.SP.800-218</a
+                  >
+                </li>
+                <li>
+                  Stack Overflow. (2022). <em>2022 Developer Survey</em>.
+                  <a href="https://survey.stackoverflow.co/2022/"
+                    >https://survey.stackoverflow.co/2022/</a
                   >
                 </li>
                 <li>
@@ -4365,6 +5086,20 @@
                     >https://www.veracode.com/&hellip;</a
                   >
                 </li>
+              </ul>
+            </div>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="51"
+            data-module="5"
+            data-tone="blue"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">52 &middot; Fuentes</p>
+              <h2>Fuentes (5/5)</h2>
+              <ul class="slide-list slide-references">
                 <li>
                   Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J.,
                   Chen, Z., Tang, J., Chen, X., Lin, Y., Zhao, W. X., Wei, Z.,
@@ -4373,6 +5108,24 @@
                   Science</em>, <em>18</em>(6), Artículo 186345.
                   <a href="https://doi.org/10.1007/s11704-024-40231-1"
                     >https://doi.org/10.1007/s11704-024-40231-1</a
+                  >
+                </li>
+                <li>
+                  Washizaki, H. (Ed.). (2024). <em>Guide to the software engineering body of knowledge (SWEBOK Guide)</em> (versión 4.0; se consultó la 4.0a). IEEE Computer Society.
+                  <a href="https://www.computer.org/education/bodies-of-knowledge/software-engineering"
+                    >https://www.computer.org/education/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Whittaker, J. (2008, 9 de diciembre). <em>Google v. Microsoft, and the dev:test ratio debate</em>. Archivo de blogs de MSDN, Microsoft Learn.
+                  <a href="https://learn.microsoft.com/en-us/archive/blogs/james_whittaker/google-v-microsoft-and-the-devtest-ratio-debate"
+                    >https://learn.microsoft.com/en-us/&hellip;</a
+                  >
+                </li>
+                <li>
+                  Xia, X., Bao, L., Lo, D., Xing, Z., Hassan, A. E., &amp; Li, S. (2018). Measuring program comprehension: A large-scale field study with professionals. <em>IEEE Transactions on Software Engineering, 44</em>(10), 951–976.
+                  <a href="https://doi.org/10.1109/TSE.2017.2734091"
+                    >https://doi.org/10.1109/TSE.2017.2734091</a
                   >
                 </li>
                 <li>
@@ -4418,7 +5171,7 @@
             <path d="M15 5 L8 12 L15 19" />
           </svg>
         </button>
-        <span id="counter">01 / 43</span>
+        <span id="counter">01 / 52</span>
         <button type="button" id="next" class="solid" aria-label="Diapositiva siguiente" title="Diapositiva siguiente">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path d="M9 5 L16 12 L9 19" />
