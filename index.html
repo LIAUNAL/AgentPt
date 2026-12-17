@@ -4788,13 +4788,121 @@
           </article>
 
           <article
-            class="slide is-wide"
+            class="slide is-dense"
             data-index="50"
+            data-module="5"
+            data-tone="magenta"
+          >
+            <div class="slide-content">
+              <p class="slide-kicker">51 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <h2>¿Qué agente puede alojar UN-SpecWeaver?</h2>
+              <ul class="slide-list">
+                <li>
+                  <strong>La parte portable:</strong> si el método se empaqueta como <code>AGENTS.md</code> más skills, viaja con pocos cambios entre agentes <cite class="cite-multi"><span>(Agent Skills, s. f.;</span> <span>AGENTS.md, s. f.)</span></cite>.
+                </li>
+                <li>
+                  <strong>Claude Code, el más completo:</strong> un solo plugin entrega los comandos <code>/sw:*</code>, las compuertas como hooks y los revisores como subagentes <cite>(Anthropic, s. f.-i)</cite>.
+                </li>
+                <li>
+                  <strong>Codex, el más auditable:</strong> CLI abierta, <code>AGENTS.md</code> nativo y sandbox activo por defecto <cite>(OpenAI, s. f.-f, s. f.-h)</cite>.
+                </li>
+                <li>
+                  <strong>OpenCode y Pi, abiertos:</strong> cada uno invoca skills con su propia sintaxis, así que <code>/sw:*</code> necesita un adaptador; OpenCode hay que aislarlo, y en Pi compuertas y revisores se programan <cite class="cite-multi"><span>(Anomaly, s. f.-a, s. f.-c;</span> <span>Earendil, s. f.-b)</span></cite>.
+                </li>
+                <li>
+                  <strong>Antigravity, gratuito:</strong> su cuota sin costo y sus Artifacts sirven para aprender, con su sandbox de terminal activo <cite>(Google, s. f.-e, s. f.-g)</cite>.
+                </li>
+              </ul>
+            </div>
+            <figure class="slide-figure">
+              <svg
+                viewBox="0 0 520 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Matriz de las piezas de UN-SpecWeaver frente a cinco agentes, como propuesta de diseño. Contexto (AGENTS.md): Claude Code parcial, Codex nativo, Antigravity nativo, OpenCode nativo, Pi nativo; Comandos (/sw:* tal cual): Claude Code nativo, Codex parcial, Antigravity parcial, OpenCode parcial, Pi parcial; Compuertas (hooks que bloquean): Claude Code nativo, Codex nativo, Antigravity parcial, OpenCode parcial, Pi a construir; Revisión (subagentes): Claude Code nativo, Codex nativo, Antigravity nativo, OpenCode nativo, Pi a construir; CI (sin interfaz): Claude Code nativo, Codex nativo, Antigravity parcial, OpenCode nativo, Pi nativo; Aislamiento (sandbox del sistema): Claude Code parcial, Codex nativo, Antigravity parcial, OpenCode a construir, Pi a construir"
+              >
+                <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="10.5" letter-spacing="2">QUÉ PIEZA DEL MÉTODO TRAE CADA AGENTE</text>
+                <text x="236" y="44" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="600">Claude Code</text>
+                <text x="292" y="44" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="600">Codex</text>
+                <text x="348" y="44" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="600">Antigravity</text>
+                <text x="404" y="44" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="600">OpenCode</text>
+                <text x="460" y="44" text-anchor="middle" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="9.5" font-weight="600">Pi</text>
+                <rect x="12" y="62" width="496" height="38" rx="6" fill="#F4F7FA" />
+                <text x="22" y="79" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Contexto</text>
+                <text x="22" y="93" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">AGENTS.md</text>
+                <circle cx="236" cy="81" r="9" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.6" />
+                <path d="M236 72 A9 9 0 0 1 236 90 Z" fill="#A8781A" />
+                <circle cx="292" cy="81" r="9" fill="#66862E" />
+                <circle cx="348" cy="81" r="9" fill="#66862E" />
+                <circle cx="404" cy="81" r="9" fill="#66862E" />
+                <circle cx="460" cy="81" r="9" fill="#66862E" />
+                <text x="22" y="119" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Comandos</text>
+                <text x="22" y="133" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">/sw:* tal cual</text>
+                <circle cx="236" cy="121" r="9" fill="#66862E" />
+                <circle cx="292" cy="121" r="9" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.6" />
+                <path d="M292 112 A9 9 0 0 1 292 130 Z" fill="#A8781A" />
+                <circle cx="348" cy="121" r="9" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.6" />
+                <path d="M348 112 A9 9 0 0 1 348 130 Z" fill="#A8781A" />
+                <circle cx="404" cy="121" r="9" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.6" />
+                <path d="M404 112 A9 9 0 0 1 404 130 Z" fill="#A8781A" />
+                <circle cx="460" cy="121" r="9" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.6" />
+                <path d="M460 112 A9 9 0 0 1 460 130 Z" fill="#A8781A" />
+                <rect x="12" y="142" width="496" height="38" rx="6" fill="#F4F7FA" />
+                <text x="22" y="159" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Compuertas</text>
+                <text x="22" y="173" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">hooks que bloquean</text>
+                <circle cx="236" cy="161" r="9" fill="#66862E" />
+                <circle cx="292" cy="161" r="9" fill="#66862E" />
+                <circle cx="348" cy="161" r="9" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.6" />
+                <path d="M348 152 A9 9 0 0 1 348 170 Z" fill="#A8781A" />
+                <circle cx="404" cy="161" r="9" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.6" />
+                <path d="M404 152 A9 9 0 0 1 404 170 Z" fill="#A8781A" />
+                <circle cx="460" cy="161" r="9" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.6" />
+                <text x="22" y="199" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Revisión</text>
+                <text x="22" y="213" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">subagentes</text>
+                <circle cx="236" cy="201" r="9" fill="#66862E" />
+                <circle cx="292" cy="201" r="9" fill="#66862E" />
+                <circle cx="348" cy="201" r="9" fill="#66862E" />
+                <circle cx="404" cy="201" r="9" fill="#66862E" />
+                <circle cx="460" cy="201" r="9" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.6" />
+                <rect x="12" y="222" width="496" height="38" rx="6" fill="#F4F7FA" />
+                <text x="22" y="239" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">CI</text>
+                <text x="22" y="253" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">sin interfaz</text>
+                <circle cx="236" cy="241" r="9" fill="#66862E" />
+                <circle cx="292" cy="241" r="9" fill="#66862E" />
+                <circle cx="348" cy="241" r="9" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.6" />
+                <path d="M348 232 A9 9 0 0 1 348 250 Z" fill="#A8781A" />
+                <circle cx="404" cy="241" r="9" fill="#66862E" />
+                <circle cx="460" cy="241" r="9" fill="#66862E" />
+                <text x="22" y="279" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Aislamiento</text>
+                <text x="22" y="293" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">sandbox del sistema</text>
+                <circle cx="236" cy="281" r="9" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.6" />
+                <path d="M236 272 A9 9 0 0 1 236 290 Z" fill="#A8781A" />
+                <circle cx="292" cy="281" r="9" fill="#66862E" />
+                <circle cx="348" cy="281" r="9" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.6" />
+                <path d="M348 272 A9 9 0 0 1 348 290 Z" fill="#A8781A" />
+                <circle cx="404" cy="281" r="9" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.6" />
+                <circle cx="460" cy="281" r="9" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.6" />
+                <circle cx="30" cy="312" r="9" fill="#66862E" />
+                <text x="46" y="316" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">nativo</text>
+                <circle cx="120" cy="312" r="9" fill="#FFFFFF" stroke="#A8781A" stroke-width="1.6" />
+                <path d="M120 303 A9 9 0 0 1 120 321 Z" fill="#A8781A" />
+                <text x="136" y="316" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">parcial o con adaptador</text>
+                <circle cx="290" cy="312" r="9" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.6" />
+                <text x="306" y="316" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">hay que construirlo o aislar por fuera</text>
+                <text x="260" y="344" text-anchor="middle" fill="#A83D89" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">Propuesta de diseño a partir de la documentación de cada agente</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article
+            class="slide is-wide"
+            data-index="51"
             data-module="5"
             data-tone="green"
           >
             <div class="slide-content">
-              <p class="slide-kicker">51 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">52 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>De la idea a las historias: el caso real</h2>
               <ul class="slide-list">
                 <li>
@@ -4861,12 +4969,12 @@
 
           <article
             class="slide is-wide"
-            data-index="51"
+            data-index="52"
             data-module="5"
             data-tone="magenta"
           >
             <div class="slide-content">
-              <p class="slide-kicker">52 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">53 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>El contrato completo: spec.md</h2>
               <ul class="slide-list">
                 <li>
@@ -4925,12 +5033,12 @@
 
           <article
             class="slide is-wide"
-            data-index="52"
+            data-index="53"
             data-module="5"
             data-tone="orange"
           >
             <div class="slide-content">
-              <p class="slide-kicker">53 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">54 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>De SpecWeaver al código, sin saltos</h2>
               <ul class="slide-list">
                 <li>
@@ -5022,12 +5130,12 @@
 
           <article
             class="slide"
-            data-index="53"
+            data-index="54"
             data-module="5"
             data-tone="orange"
           >
             <div class="slide-content">
-              <p class="slide-kicker">54 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">55 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>D&oacute;nde corre el agente: el entorno deja de ser problema de cada quien</h2>
               <ul class="slide-list">
                 <li>
@@ -5116,12 +5224,12 @@
 
           <article
             class="slide is-dense"
-            data-index="54"
+            data-index="55"
             data-module="5"
             data-tone="purple"
           >
             <div class="slide-content">
-              <p class="slide-kicker">55 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">56 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Qu&eacute; es un Sprite: una computadora Linux, no un contenedor</h2>
               <ul class="slide-list">
                 <li>
@@ -5216,12 +5324,12 @@
 
           <article
             class="slide is-dense"
-            data-index="55"
+            data-index="56"
             data-module="5"
             data-tone="red"
           >
             <div class="slide-content">
-              <p class="slide-kicker">56 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">57 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Seguridad: el agente corre con las manos atadas, a prop&oacute;sito</h2>
               <ul class="slide-list">
                 <li>
@@ -5310,12 +5418,12 @@
 
           <article
             class="slide is-dense"
-            data-index="56"
+            data-index="57"
             data-module="5"
             data-tone="green"
           >
             <div class="slide-content">
-              <p class="slide-kicker">57 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">58 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Cu&aacute;nto cuesta y d&oacute;nde encaja con <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">SPEC-WEAVER</abbr></h2>
               <ul class="slide-list">
                 <li>
@@ -5399,12 +5507,12 @@
 
           <article
             class="slide is-figure-wide"
-            data-index="57"
+            data-index="58"
             data-module="5"
             data-tone="red"
           >
             <div class="slide-content">
-              <p class="slide-kicker">58 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">59 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>Levantar la interfaz web</h2>
               <ul class="slide-list">
                 <li>
@@ -5428,12 +5536,12 @@
 
           <article
             class="slide is-figure-wide"
-            data-index="58"
+            data-index="59"
             data-module="5"
             data-tone="cyan"
           >
             <div class="slide-content">
-              <p class="slide-kicker">59 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">60 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>El dashboard: pestaña Dependencias</h2>
               <ul class="slide-list">
                 <li>
@@ -5456,12 +5564,12 @@
 
           <article
             class="slide is-wide"
-            data-index="59"
+            data-index="60"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">60 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
+              <p class="slide-kicker">61 &middot; <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">UN-SpecWeaver</abbr></p>
               <h2>El video completo</h2>
               <ul class="slide-list">
                 <li>
@@ -5484,19 +5592,19 @@
               </div>
               <p class="print-only video-note">
                 El video se reproduce en la versión web del deck:
-                <a href="https://liaunal.github.io/AgentPt/#60">liaunal.github.io/AgentPt/#60</a>
+                <a href="https://liaunal.github.io/AgentPt/#61">liaunal.github.io/AgentPt/#61</a>
               </p>
             </div>
           </article>
 
           <article
             class="slide is-wide"
-            data-index="60"
+            data-index="61"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">61 &middot; Fuentes</p>
+              <p class="slide-kicker">62 &middot; Fuentes</p>
               <h2>Fuentes (1/8)</h2>
               <ul class="slide-list slide-references">
                 <li>
@@ -5610,12 +5718,12 @@
 
           <article
             class="slide is-wide"
-            data-index="61"
+            data-index="62"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">62 &middot; Fuentes</p>
+              <p class="slide-kicker">63 &middot; Fuentes</p>
               <h2>Fuentes (2/8)</h2>
               <ul class="slide-list slide-references">
                 <li>
@@ -5734,12 +5842,12 @@
 
           <article
             class="slide is-wide"
-            data-index="62"
+            data-index="63"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">63 &middot; Fuentes</p>
+              <p class="slide-kicker">64 &middot; Fuentes</p>
               <h2>Fuentes (3/8)</h2>
               <ul class="slide-list slide-references">
                 <li>
@@ -5871,12 +5979,12 @@
 
           <article
             class="slide is-wide"
-            data-index="63"
+            data-index="64"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">64 &middot; Fuentes</p>
+              <p class="slide-kicker">65 &middot; Fuentes</p>
               <h2>Fuentes (4/8)</h2>
               <ul class="slide-list slide-references">
                 <li>
@@ -5992,12 +6100,12 @@
 
           <article
             class="slide is-wide"
-            data-index="64"
+            data-index="65"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">65 &middot; Fuentes</p>
+              <p class="slide-kicker">66 &middot; Fuentes</p>
               <h2>Fuentes (5/8)</h2>
               <ul class="slide-list slide-references">
                 <li>
@@ -6124,12 +6232,12 @@
 
           <article
             class="slide is-wide"
-            data-index="65"
+            data-index="66"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">66 &middot; Fuentes</p>
+              <p class="slide-kicker">67 &middot; Fuentes</p>
               <h2>Fuentes (6/8)</h2>
               <ul class="slide-list slide-references">
                 <li>
@@ -6252,12 +6360,12 @@
 
           <article
             class="slide is-wide"
-            data-index="66"
+            data-index="67"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">67 &middot; Fuentes</p>
+              <p class="slide-kicker">68 &middot; Fuentes</p>
               <h2>Fuentes (7/8)</h2>
               <ul class="slide-list slide-references">
                 <li>
@@ -6382,12 +6490,12 @@
 
           <article
             class="slide is-wide"
-            data-index="67"
+            data-index="68"
             data-module="5"
             data-tone="blue"
           >
             <div class="slide-content">
-              <p class="slide-kicker">68 &middot; Fuentes</p>
+              <p class="slide-kicker">69 &middot; Fuentes</p>
               <h2>Fuentes (8/8)</h2>
               <ul class="slide-list slide-references">
                 <li>
@@ -6457,7 +6565,7 @@
             <path d="M15 5 L8 12 L15 19" />
           </svg>
         </button>
-        <span id="counter">01 / 68</span>
+        <span id="counter">01 / 69</span>
         <button type="button" id="next" class="solid" aria-label="Diapositiva siguiente" title="Diapositiva siguiente">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path d="M9 5 L16 12 L9 19" />
