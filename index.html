@@ -13,7 +13,7 @@
     <title>Desarrollo de Software mediante Agentes de IA</title>
     <meta
       name="description"
-      content="Presentación del Laboratorio de Inteligencia Artificial de la Universidad Nacional de Colombia sede Manizales: evidencia, riesgos y método para adoptar agentes de IA en el desarrollo de software."
+      content="Presentación del Laboratorio de Inteligencia Artificial de la Universidad Nacional de Colombia sede Manizales: roles del ciclo de software antes y después de la IA, agentes de código, evidencia, riesgos y el método UN-SpecWeaver."
     />
     <link rel="canonical" href="https://liaunal.github.io/AgentPt/" />
     <!-- Tono del borde superior del fondo, para la barra del navegador en móvil -->
@@ -34,7 +34,7 @@
     />
     <meta
       property="og:description"
-      content="Presentación del Laboratorio de Inteligencia Artificial de la Universidad Nacional de Colombia sede Manizales: evidencia, riesgos y método para adoptar agentes de IA en el desarrollo de software."
+      content="Presentación del Laboratorio de Inteligencia Artificial de la Universidad Nacional de Colombia sede Manizales: roles del ciclo de software antes y después de la IA, agentes de código, evidencia, riesgos y el método UN-SpecWeaver."
     />
     <meta
       property="og:image"
@@ -171,7 +171,7 @@
                   con su rol y su entregable.
                 </li>
                 <li>
-                  <strong>Tres estrategias dominantes:</strong> cascada, iterativo/ágil y <abbr title="Development + Operations (desarrollo y operaciones)">Development + Operations (DevOps)</abbr> con <abbr title="Continuous Integration / Continuous Delivery (integración continua y entrega continua)">Continuous Integration / Continuous Delivery (CI-CD)</abbr>.
+                  <strong>Tres estrategias dominantes:</strong> cascada, iterativo/ágil y <abbr title="Development + Operations (desarrollo y operaciones)">Development + Operations (DevOps)</abbr> con <abbr title="Continuous Integration / Continuous Delivery (integración continua y entrega continua)">Continuous Integration / Continuous Delivery (CI/CD)</abbr>.
                   Royce, a quien se atribuye la cascada, ya advertía que hacerla
                   en una sola pasada «invites failure» <cite>(Royce, 1970)</cite>.
                 </li>
@@ -298,7 +298,7 @@
                 <rect x="182" y="294" width="150" height="30" rx="8" fill="#EDF1F7" stroke="#7189B8" stroke-width="1.2" />
                 <text x="257" y="313" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11">Iterativo / Ágil</text>
                 <rect x="348" y="294" width="156" height="30" rx="8" fill="#EDF1F7" stroke="#7189B8" stroke-width="1.2" />
-                <text x="426" y="313" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11">DevOps · CI-CD</text>
+                <text x="426" y="313" text-anchor="middle" fill="#4A5F8C" font-family="Space Grotesk,sans-serif" font-size="11">DevOps · CI/CD</text>
 
                 <text x="260" y="344" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="10">Cada frontera = un handoff humano entre roles</text>
               </svg>
@@ -588,7 +588,7 @@
               <h2>Desarrollador: back-end, front-end, full stack y móvil</h2>
               <ul class="slide-list">
                 <li>
-                  <strong>Back-end:</strong> <abbr title="Application Programming Interface (interfaz de programación de aplicaciones)">APIs</abbr>, lógica de negocio, modelo de datos e
+                  <strong>Back-end:</strong> <abbr title="Application Programming Interfaces (interfaces de programación de aplicaciones)">APIs</abbr>, lógica de negocio, modelo de datos e
                   integraciones. Manda en el servidor.
                 </li>
                 <li>
@@ -1690,7 +1690,7 @@
                 <li>
                   <strong>El humano verifica:</strong> lee el diff, corre las
                   pruebas que importan y responde por seguridad y datos
-                  sensibles, según el marco de riesgos del <abbr title="National Institute of Standards and Technology (Instituto Nacional de Estándares y Tecnología (EE. UU.))">NIST</abbr> <cite>(Tabassi, 2023)</cite>.
+                  sensibles, según el marco de riesgos del <abbr title="National Institute of Standards and Technology (Instituto Nacional de Estándares y Tecnología de EE. UU.)">NIST</abbr> <cite>(Tabassi, 2023)</cite>.
                 </li>
                 <li>
                   <strong>Puertas irrenunciables:</strong> merge, despliegue a
@@ -2755,12 +2755,12 @@
               <h2>Velocidad y adopción: lo que miden los estudios</h2>
               <ul class="slide-list">
                 <li>
-                  <strong>55% menos tiempo:</strong> en un experimento
+                  <strong>55 % menos tiempo:</strong> en un experimento
                   con una sola tarea, el grupo con GitHub Copilot tardó 1h11
                   frente a 2h41 (35 completaron por grupo) <cite>(Peng et al., 2023)</cite>.
                 </li>
                 <li>
-                  <strong>~21% menos tiempo en una tarea compleja de empresa:</strong> ensayo
+                  <strong>~21 % menos tiempo en una tarea compleja de empresa:</strong> ensayo
                   controlado con 96 ingenieros de Google; intervalo de
                   confianza amplio <cite>(Paradis et al., 2025)</cite>.
                 </li>
@@ -2770,8 +2770,8 @@
                   estudio interno de McKinsey <cite>(Karaci Deniz et al., 2023)</cite>.
                 </li>
                 <li>
-                  <strong>La adopción ya es mayoritaria:</strong> 90% de casi
-                  5.000 profesionales usa <abbr title="Inteligencia Artificial">IA</abbr> en su trabajo y más del 80%
+                  <strong>La adopción ya es mayoritaria:</strong> 90 % de casi
+                  5.000 profesionales usa <abbr title="Inteligencia Artificial">IA</abbr> en su trabajo y más del 80 %
                   percibe una mejora de productividad <cite>(DeBellis et al., 2025)</cite>.
                 </li>
               </ul>
@@ -2782,7 +2782,7 @@
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 role="img"
-                aria-label="Gráfico de barras con la reducción de tiempo en tareas medida por dos experimentos controlados (GitHub Copilot 55%, Google cerca de 21%) y un estudio interno de McKinsey (hasta 2 veces más rápido en tareas rutinarias), y dos indicadores de DORA 2025: 90% usa IA en su trabajo y más del 80% percibe mejora de productividad"
+                aria-label="Gráfico de barras con la reducción de tiempo en tareas medida por dos experimentos controlados (GitHub Copilot 55 %, Google cerca de 21 %) y un estudio interno de McKinsey (hasta 2 veces más rápido en tareas rutinarias), y dos indicadores de DORA 2025: 90 % usa IA en su trabajo y más del 80 % percibe mejora de productividad"
               >
                 <text x="260" y="16" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="11" letter-spacing="2">REDUCCIÓN DE TIEMPO EN TAREAS CON IA</text>
                 <text x="260" y="30" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8" font-style="italic">muestras y metodologías distintas · McKinsey: estudio interno, sin revisión por pares</text>
@@ -2790,12 +2790,12 @@
                 <!-- Barra 1: GitHub Copilot -->
                 <text x="170" y="70" text-anchor="end" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="500">GitHub Copilot</text>
                 <rect x="180" y="52" width="220" height="28" rx="6" fill="#E4EFD3" stroke="#66862E" stroke-width="1.3" />
-                <text x="408" y="70" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">55%</text>
+                <text x="408" y="70" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">55 %</text>
 
                 <!-- Barra 2: Google -->
                 <text x="170" y="114" text-anchor="end" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="500">Google (empresa)</text>
                 <rect x="180" y="96" width="84" height="28" rx="6" fill="#EDF1F7" stroke="#4E93B0" stroke-width="1.3" />
-                <text x="272" y="114" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">21%</text>
+                <text x="272" y="114" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700">21 %</text>
 
                 <!-- Barra 3: McKinsey -->
                 <text x="170" y="158" text-anchor="end" fill="#1B2029" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="500">McKinsey (rutinarias)</text>
@@ -2807,13 +2807,13 @@
 
                 <!-- Tile 1: adopcion en el trabajo -->
                 <rect x="40" y="212" width="200" height="96" rx="12" fill="#EDF1F7" stroke="#4E93B0" stroke-width="1.4" />
-                <text x="140" y="254" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="28" font-weight="700">90%</text>
+                <text x="140" y="254" text-anchor="middle" fill="#2C6B87" font-family="Space Grotesk,sans-serif" font-size="28" font-weight="700">90 %</text>
                 <text x="140" y="272" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">usa IA en su trabajo</text>
                 <text x="140" y="298" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8">DORA · n≈5.000 · 2025</text>
 
                 <!-- Tile 2: productividad percibida -->
                 <rect x="280" y="212" width="200" height="96" rx="12" fill="#EDF1F7" stroke="#66862E" stroke-width="1.4" />
-                <text x="380" y="254" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="28" font-weight="700">80%+</text>
+                <text x="380" y="254" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="28" font-weight="700">80 %+</text>
                 <text x="380" y="270" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">percibe mejora de</text>
                 <text x="380" y="283" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="9.5">productividad</text>
                 <text x="380" y="298" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8">DORA · n≈5.000 · 2025</text>
@@ -2835,24 +2835,24 @@
               <ul class="slide-list">
                 <li>
                   <strong>No es parejo:</strong> en código nuevo y simple la <abbr title="Inteligencia Artificial">IA</abbr>
-                  aporta 30-40%; en código existente y complejo, 0-10% o incluso
+                  aporta 30–40 %; en código existente y complejo, 0–10 % o incluso
                   menos <cite>(Denisov-Blanch, 2025)</cite>.
                 </li>
                 <li>
                   <strong>A veces resta:</strong> 16 desarrolladores
                   experimentados, 246 tareas reales y herramientas de inicios de
-                  2025: 19% más lentos <cite>(Becker et al., 2025)</cite>. El
+                  2025: 19 % más lentos <cite>(Becker et al., 2025)</cite>. El
                   seguimiento de 2026 sugiere aceleración, pero <abbr title="Model Evaluation and Threat Research (evaluación e investigación de modelos)">METR</abbr> lo
                   considera evidencia débil <cite>(Becker et al., 2026)</cite>.
                 </li>
                 <li>
                   <strong>La percepción engaña:</strong> al terminar, esos
-                  mismos desarrolladores creían que la <abbr title="Inteligencia Artificial">IA</abbr> los había hecho 20%
+                  mismos desarrolladores creían que la <abbr title="Inteligencia Artificial">IA</abbr> los había hecho 20 %
                   más rápidos <cite>(Becker et al., 2025)</cite>.
                 </li>
                 <li>
                   <strong>La ganancia neta no es el código generado:</strong> la que
-                  reporta el estudio ronda 15-20% tras revisión y reproceso <cite>(Denisov-Blanch, 2025)</cite>.
+                  reporta el estudio ronda 15–20 % tras revisión y reproceso <cite>(Denisov-Blanch, 2025)</cite>.
                 </li>
                 <li>
                   <strong>La conclusión no cambia:</strong> la <abbr title="Inteligencia Artificial">IA</abbr> rinde más
@@ -2876,14 +2876,14 @@
                 <rect x="40" y="44" width="200" height="92" rx="10" fill="#E4EFD3" stroke="#66862E" stroke-width="1.4" />
                 <text x="140" y="64" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Código nuevo</text>
                 <text x="140" y="78" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">baja complejidad (greenfield)</text>
-                <text x="140" y="110" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="20" font-weight="700">30&ndash;40%</text>
+                <text x="140" y="110" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="20" font-weight="700">30&ndash;40 %</text>
                 <text x="140" y="126" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8.5">ganancia de productividad</text>
 
                 <!-- Columna derecha: brownfield -->
                 <rect x="280" y="44" width="200" height="92" rx="10" fill="#F7E9CC" stroke="#A8781A" stroke-width="1.4" />
                 <text x="380" y="64" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="12" font-weight="600">Código existente</text>
                 <text x="380" y="78" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">alta complejidad (brownfield)</text>
-                <text x="380" y="110" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="20" font-weight="700">0&ndash;10%</text>
+                <text x="380" y="110" text-anchor="middle" fill="#8A5A00" font-family="Space Grotesk,sans-serif" font-size="20" font-weight="700">0&ndash;10 %</text>
                 <text x="380" y="126" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8.5">ganancia de productividad</text>
 
                 <text x="260" y="150" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8">Stanford SWEPR · Denisov-Blanch, 2025 (charla, 136 equipos)</text>
@@ -2896,12 +2896,12 @@
                 <!-- Percepcion (positiva, derecha) -->
                 <text x="294" y="210" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8.5">Percepción (al terminar)</text>
                 <rect x="260" y="214" width="68" height="24" rx="5" fill="#E4EFD3" stroke="#66862E" stroke-width="1.3" />
-                <text x="332" y="230" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700">+20%</text>
+                <text x="332" y="230" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700">+20 %</text>
 
                 <!-- Medicion real (negativa, izquierda) -->
                 <text x="227" y="246" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="8.5">Medición real (tiempo cronometrado)</text>
                 <rect x="195" y="250" width="65" height="24" rx="5" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.4" />
-                <text x="188" y="266" text-anchor="end" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700">&minus;19%</text>
+                <text x="188" y="266" text-anchor="end" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700">&minus;19 %</text>
 
                 <text x="260" y="300" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">n = 16 devs · 246 tareas reales en repos que ya conocían</text>
                 <text x="260" y="334" text-anchor="middle" fill="#9A5B12" font-family="Space Grotesk,sans-serif" font-size="10.5" font-weight="600">El criterio humano decide cuándo delegar y cuándo no</text>
@@ -3033,8 +3033,8 @@
               <h2>Riesgos consolidados: qué falla cuando la <abbr title="Inteligencia Artificial">IA</abbr> actúa sin reglas</h2>
               <ul class="slide-list">
                 <li>
-                  <strong>Riesgo de seguridad:</strong> sin revisión, 45%
-                  de las muestras generadas falla pruebas de seguridad (72% en Java) <cite>(Veracode, 2025)</cite>;
+                  <strong>Riesgo de seguridad:</strong> sin revisión, 45 %
+                  de las muestras generadas falla pruebas de seguridad (72 % en Java) <cite>(Veracode, 2025)</cite>;
                   en pull requests reales, el código con <abbr title="Inteligencia Artificial">IA</abbr> tiene ~1,7× más
                   problemas <cite>(Loker, 2025)</cite>.
                 </li>
@@ -3042,19 +3042,19 @@
                   <strong>Memoria escasa del agente:</strong> decidir bien
                   exige conocer el sistema y las reglas ya documentadas, pero
                   los archivos de contexto casi nunca cubren seguridad
-                  (14,8%) ni rendimiento (14,5%) —el agente decide sin esa
+                  (14,8 %) ni rendimiento (14,5 %) —el agente decide sin esa
                   memoria <cite>(Chatlatanagulchai et al., 2025)</cite>.
                 </li>
                 <li>
                   <strong>Desconexión con el código y las reglas:</strong> los
                   agentes suelen ignorar la reutilización y generan redundancia <cite>(Huang et al., 2026)</cite>;
                   de 2020 a 2024 las líneas movidas (proxy de refactor) bajaron
-                  de 24,1% a 9,5% del total cambiado y las copiadas subieron a 12,3% <cite>(GitClear, 2025)</cite>.
+                  de 24,1 % a 9,5 % del total cambiado y las copiadas subieron a 12,3 % <cite>(GitClear, 2025)</cite>.
                 </li>
                 <li>
-                  <strong>La consecuencia:</strong> 88% de los desarrolladores
+                  <strong>La consecuencia:</strong> 88 % de los desarrolladores
                   reporta al menos un impacto negativo de la <abbr title="Inteligencia Artificial">IA</abbr> en deuda
-                  técnica, y 53% señala en concreto código que parece correcto
+                  técnica, y 53 % señala en concreto código que parece correcto
                   pero no es confiable <cite>(Sonar, 2026)</cite>.
                 </li>
                 <li>
@@ -3080,28 +3080,28 @@
                 <!-- Card 1: Seguridad -->
                 <rect x="22" y="44" width="228" height="100" rx="10" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.4" />
                 <text x="136" y="64" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Seguridad</text>
-                <text x="136" y="92" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="21" font-weight="700">45%</text>
+                <text x="136" y="92" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="21" font-weight="700">45 %</text>
                 <text x="136" y="108" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">muestras fallan pruebas de seguridad</text>
                 <text x="136" y="132" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">Veracode, 2025</text>
 
                 <!-- Card 2: Memoria escasa -->
                 <rect x="270" y="44" width="228" height="100" rx="10" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.4" />
                 <text x="384" y="64" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Memoria escasa</text>
-                <text x="384" y="92" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="21" font-weight="700">14,8%</text>
+                <text x="384" y="92" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="21" font-weight="700">14,8 %</text>
                 <text x="384" y="108" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">de context files cubre seguridad</text>
                 <text x="384" y="132" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">Chatlatanagulchai et al., 2025</text>
 
                 <!-- Card 3: Desconexion -->
                 <rect x="22" y="156" width="228" height="100" rx="10" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.4" />
                 <text x="136" y="176" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Código desconectado</text>
-                <text x="136" y="203" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="16" font-weight="700">24,1%&rarr;9,5%</text>
+                <text x="136" y="203" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="16" font-weight="700">24,1 %&rarr;9,5 %</text>
                 <text x="136" y="219" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">líneas movidas, proxy de refactor (2020&ndash;24)</text>
                 <text x="136" y="243" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">GitClear, 2025</text>
 
                 <!-- Card 4: Deuda tecnica -->
                 <rect x="270" y="156" width="228" height="100" rx="10" fill="#FFFFFF" stroke="#C55A7B" stroke-width="1.4" />
                 <text x="384" y="176" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="11.5" font-weight="600">Deuda técnica</text>
-                <text x="384" y="204" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="21" font-weight="700">88%</text>
+                <text x="384" y="204" text-anchor="middle" fill="#A83A59" font-family="Space Grotesk,sans-serif" font-size="21" font-weight="700">88 %</text>
                 <text x="384" y="220" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">reporta impacto negativo</text>
                 <text x="384" y="244" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="7.5">Sonar, 2026</text>
 
@@ -4171,7 +4171,7 @@
                   ahorro al acotarlo con él.
                 </li>
                 <li>
-                  <strong>Hipótesis:</strong> −40% a −80% en tokens por tarea,
+                  <strong>Hipótesis:</strong> −40 % a −80 % en tokens por tarea,
                   según el tamaño del proyecto; la caché solo abarata el
                   prefijo repetido, no reduce tokens <cite>(Anthropic, s. f.-f)</cite>. Se
                   validará con un A/B real.
@@ -4222,7 +4222,7 @@
                 <text x="260" y="333" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9">tamaño del código →</text>
 
                 <!-- Reducción estimada -->
-                <text x="260" y="352" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="800">−40% a −80% <tspan fill="#5B6472" font-weight="400">· caché de lectura ≈ 0,1× · se validará con A/B real</tspan></text>
+                <text x="260" y="352" text-anchor="middle" fill="#4F6B23" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="800">−40 % a −80 % <tspan fill="#5B6472" font-weight="400">· caché de lectura ≈ 0,1× · se validará con A/B real</tspan></text>
               </svg>
             </figure>
           </article>
@@ -5066,7 +5066,7 @@
                   <strong>Derivación 1:1 de pruebas:</strong> SpecWeaver toma cada escenario Given/When/Then del contrato (<code>spec.md</code>) y deriva directamente la suite de pruebas real en <code>registroSolicitudCredito.test.js</code>.
                 </li>
                 <li>
-                  <strong>Pruebas reales, no simuladas:</strong> <code>node --test</code> ejecutado contra el código real (<code>src/solicitud-credito/...</code>) verifica el 100% de los criterios del contrato con 0 fallos.
+                  <strong>Pruebas reales, no simuladas:</strong> <code>node --test</code> ejecutado contra el código real (<code>src/solicitud-credito/...</code>) verifica el 100 % de los criterios del contrato con 0 fallos.
                 </li>
               </ul>
 
@@ -5453,7 +5453,7 @@
                 <li>
                   <strong>La referencia de Fly:</strong> una sesi&oacute;n de 4
                   horas con un agente de c&oacute;digo &mdash;picos de 8
-                  n&uacute;cleos y 8 GB, promedio de 30% de 2 n&uacute;cleos y 1,5 GB&mdash; cuesta
+                  n&uacute;cleos y 8 GB, promedio de 30 % de 2 n&uacute;cleos y 1,5 GB&mdash; cuesta
                   <strong>US$0,23</strong> <cite>(Fly.io, s. f.-e)</cite>.
                 </li>
                 <li>
@@ -5517,7 +5517,7 @@
                 <text x="260" y="294" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">memoria del proyecto, mapa del c&oacute;digo y specs en disco persistente</text>
                 <text x="260" y="309" text-anchor="middle" fill="#454F61" font-family="Space Grotesk,sans-serif" font-size="8.5">&mdash;no en el port&aacute;til de quien las corri&oacute;</text>
 
-                <text x="260" y="342" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" font-style="italic">tarifas publicadas por fly.io, vigentes desde el 1-oct-2026 (&minus;45% procesador, &minus;50% memoria)</text>
+                <text x="260" y="342" text-anchor="middle" fill="#5B6472" font-family="Space Grotesk,sans-serif" font-size="9" font-style="italic">tarifas publicadas por fly.io, vigentes desde el 1-oct-2026 (&minus;45 % procesador, &minus;50 % memoria)</text>
               </svg>
             </figure>
           </article>
@@ -6488,7 +6488,7 @@
                 </li>
                 <li>
                   Tabassi, E. (2023). <em>Artificial intelligence risk management
-                  framework (<abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr> RMF 1.0)</em> (<abbr title="National Institute of Standards and Technology (Instituto Nacional de Estándares y Tecnología (EE. UU.))">NIST</abbr> AI 100-1). National Institute
+                  framework (<abbr title="Artificial Intelligence (inteligencia artificial)">AI</abbr> RMF 1.0)</em> (<abbr title="National Institute of Standards and Technology (Instituto Nacional de Estándares y Tecnología de EE. UU.)">NIST</abbr> AI 100-1). National Institute
                   of Standards and Technology. Marco voluntario.
                   <a href="https://doi.org/10.6028/NIST.AI.100-1"
                     >https://doi.org/10.6028/NIST.AI.100-1</a
