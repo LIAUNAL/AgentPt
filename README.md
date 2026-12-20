@@ -6,7 +6,7 @@ Deck de propuesta y entendimiento sobre la implementación de agentes de <abbr t
 
 ## Qué es
 
-Un <abbr title="HyperText Markup Language (lenguaje de marcado de hipertexto)">HTML</abbr> independiente (<abbr title="HyperText Markup Language (lenguaje de marcado de hipertexto)">HTML</abbr> + <abbr title="Cascading Style Sheets (hojas de estilo en cascada)">CSS</abbr> + <abbr title="JavaScript (lenguaje de programación del navegador)">JS</abbr>, sin build ni dependencias), construido de forma incremental, que desarrolla la propuesta de adopción de agentes en el <abbr title="Software Development Life Cycle (ciclo de vida del desarrollo de software)">SDLC</abbr>: motivación, evidencia con métricas citadas, riesgos y la respuesta metodológica, hasta el stack <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">SPEC-WEAVER</abbr>. 69 slides organizados en 6 módulos (portada + 68 diapositivas).
+Un <abbr title="HyperText Markup Language (lenguaje de marcado de hipertexto)">HTML</abbr> independiente (<abbr title="HyperText Markup Language (lenguaje de marcado de hipertexto)">HTML</abbr> + <abbr title="Cascading Style Sheets (hojas de estilo en cascada)">CSS</abbr> + <abbr title="JavaScript (lenguaje de programación del navegador)">JS</abbr>, sin build ni dependencias), construido de forma incremental, que desarrolla la propuesta de adopción de agentes en el <abbr title="Software Development Life Cycle (ciclo de vida del desarrollo de software)">SDLC</abbr>: motivación, evidencia con métricas citadas, riesgos y la respuesta metodológica, hasta el stack <abbr title="Stack de especificaciones del deck que teje cada etapa del ciclo con su herramienta ('SPEC' = especificaciones, 'WEAVER' = tejedor)">SPEC-WEAVER</abbr>. 70 slides organizados en 6 módulos (portada + 69 diapositivas).
 
 ## Contenido
 
@@ -93,7 +93,7 @@ Con `--base origin/main` comprueba también que el `?v=` cambió si lo hicieron 
 ## Estructura
 
 ```
-index.html             # Deck de la propuesta (69 slides, 6 módulos)
+index.html             # Deck de la propuesta (70 slides, 6 módulos)
 assets/css/styles.css  # Estilos y tema visual
 assets/js/app.js       # Navegación, teclado, gestos táctiles y contador
 assets/fonts/          # Tipografías, servidas desde el propio sitio
